@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-29T19:09:56.389647+08:00",
+  "generated_at": "2026-11-30T01:35:19.075384+08:00",
   "status": "degraded",
   "watch_list": {
     "monitored_goods": 30,
     "extra_goods": 66,
     "total_goods": 96,
-    "top30_snapshot_age_days": 1.56,
+    "top30_snapshot_age_days": 1.83,
     "top30_snapshot_generated_at": "2026-11-27T21:46:47.299748+00:00",
     "extra_goods_updated_at": "2026-11-18T00:00:00+08:00",
-    "extra_goods_age_days": 11.8,
+    "extra_goods_age_days": 12.07,
     "has_whitelist": true
   },
   "pool": {
@@ -16,7 +16,7 @@
     "scanned_whales": 866,
     "newest_scan": "2026-11-28T20:38:56+00:00",
     "oldest_scan": "2026-11-18T20:56:08+00:00",
-    "median_scan_age_days": 5.45,
+    "median_scan_age_days": 5.72,
     "max_whales_per_round": 80,
     "estimated_rotation_days": 11.0
   },
@@ -26,147 +26,147 @@
       "good_id": "19521",
       "whales": 237,
       "latest_event": "2026-11-26T02:44:49+08:00",
-      "age_days": 3.68
+      "age_days": 3.95
     },
     {
       "item": "变革武器箱",
       "good_id": "16283",
       "whales": 235,
       "latest_event": "2026-11-25T16:40:39+08:00",
-      "age_days": 4.1
+      "age_days": 4.37
     },
     {
       "item": "手套武器箱",
       "good_id": "1182",
       "whales": 225,
       "latest_event": "2026-11-26T19:18:04+08:00",
-      "age_days": 2.99
+      "age_days": 3.26
     },
     {
       "item": "梦魇武器箱",
       "good_id": "14675",
       "whales": 217,
       "latest_event": "2026-11-27T03:14:31+08:00",
-      "age_days": 2.66
+      "age_days": 2.93
     },
     {
       "item": "USP消音版 | 次时代 (崭新出厂)",
       "good_id": "6543",
       "whales": 203,
       "latest_event": "2026-11-26T18:21:43+08:00",
-      "age_days": 3.03
+      "age_days": 3.3
     },
     {
       "item": "封装的创世终端机",
       "good_id": "23870",
       "whales": 175,
       "latest_event": "2026-11-27T03:36:05+08:00",
-      "age_days": 2.65
+      "age_days": 2.92
     },
     {
       "item": "AK-47 | 抽象派 1337 (久经沙场)",
       "good_id": "13575",
       "whales": 156,
       "latest_event": "2026-11-28T17:39:56+08:00",
-      "age_days": 1.06
+      "age_days": 1.33
     },
     {
       "item": "格洛克18型 | 核子花园 (崭新出厂)",
       "good_id": "9618",
       "whales": 153,
       "latest_event": "2026-11-28T14:04:35+08:00",
-      "age_days": 1.21
+      "age_days": 1.48
     },
     {
       "item": "法玛斯 | 机械工业 (崭新出厂)",
       "good_id": "769",
       "whales": 145,
       "latest_event": "2026-11-27T17:24:33+08:00",
-      "age_days": 2.07
+      "age_days": 2.34
     },
     {
       "item": "M4A4 | 喧嚣杀戮 (崭新出厂)",
       "good_id": "1295",
       "whales": 126,
       "latest_event": "2026-11-27T03:38:03+08:00",
-      "age_days": 2.65
+      "age_days": 2.91
     },
     {
       "item": "M4A1消音版 | 闪回 (崭新出厂)",
       "good_id": "1238",
       "whales": 124,
       "latest_event": "2026-11-28T03:17:40+08:00",
-      "age_days": 1.66
+      "age_days": 1.93
     },
     {
       "item": "AWP | 冥界之河 (崭新出厂)",
       "good_id": "9563",
       "whales": 122,
       "latest_event": "2026-11-23T08:04:15+08:00",
-      "age_days": 6.46
+      "age_days": 6.73
     },
     {
       "item": "AK-47 | 抽象派 1337 (略有磨损)",
       "good_id": "13363",
       "whales": 119,
       "latest_event": "2026-11-28T14:04:35+08:00",
-      "age_days": 1.21
+      "age_days": 1.48
     },
     {
       "item": "沙漠之鹰 | 午夜凶匪 (崭新出厂)",
       "good_id": "12884",
       "whales": 113,
       "latest_event": "2026-11-23T19:01:29+08:00",
-      "age_days": 6.01
+      "age_days": 6.27
     },
     {
       "item": "沙漠之鹰 | 午夜风暴 (崭新出厂)",
       "good_id": "582",
       "whales": 113,
       "latest_event": "2026-11-23T19:01:29+08:00",
-      "age_days": 6.01
+      "age_days": 6.27
     },
     {
       "item": "M4A4 | 合纵 (久经沙场)",
       "good_id": "13366",
       "whales": 112,
       "latest_event": "2026-11-28T14:04:35+08:00",
-      "age_days": 1.21
+      "age_days": 1.48
     },
     {
       "item": "封装的毁灭之手终端机",
       "good_id": "25098",
       "whales": 112,
       "latest_event": "2026-11-18T16:55:45+08:00",
-      "age_days": 11.09
+      "age_days": 11.36
     },
     {
       "item": "AWP | 复古流行 (崭新出厂)",
       "good_id": "13463",
       "whales": 111,
       "latest_event": "2026-11-28T14:04:35+08:00",
-      "age_days": 1.21
+      "age_days": 1.48
     },
     {
       "item": "M4A4 | 喧嚣杀戮 (久经沙场)",
       "good_id": "1296",
       "whales": 110,
       "latest_event": "2026-11-28T17:39:56+08:00",
-      "age_days": 1.06
+      "age_days": 1.33
     },
     {
       "item": "MP7 | 渐变之色 (崭新出厂)",
       "good_id": "9583",
       "whales": 106,
       "latest_event": "2026-11-28T16:42:55+08:00",
-      "age_days": 1.1
+      "age_days": 1.37
     }
   ],
   "item_count": 8269,
   "alerts": [
-    "监控白名单已 11.8 天没更新。",
+    "监控白名单已 12.07 天没更新。",
     "鲸鱼池 880 只、每轮 80 只，轮转周期约 11.0 天；单只鲸鱼的“最近”可能已经过去这么久。",
-    "标的 封装的毁灭之手终端机 最近一次事件在 11.09 天前（112 只鲸鱼有记录）。"
+    "标的 封装的毁灭之手终端机 最近一次事件在 11.36 天前（112 只鲸鱼有记录）。"
   ],
   "basis": "只读本地状态；CD_RECOVER 为回库事件，不是成交确认。"
 }
