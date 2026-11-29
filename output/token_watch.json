@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-11-30T01:35:19.413902+08:00",
+  "generated_at": "2026-11-30T05:09:35.671629+08:00",
   "ttl_days": 10,
   "remind_days": 7,
   "sources": {
     "quotes": {
       "label": "报价/在售（悠悠）",
       "status": "expired",
-      "age_days": 30.4,
+      "age_days": 30.6,
       "last_success": "2026-10-30T15:29:33.904667+08:00",
-      "reminder": "报价/在售（悠悠）：距上次成功采集已 30.4 天，超过 10 天有效期，token 很可能已失效——请更新 YP_RAW_HEADERS / 报价采集凭据 并重新采集。"
+      "reminder": "报价/在售（悠悠）：距上次成功采集已 30.6 天，超过 10 天有效期，token 很可能已失效——请更新 YP_RAW_HEADERS / 报价采集凭据 并重新采集。"
     },
     "demand": {
       "label": "求购与大户求购排行",
       "status": "expired",
-      "age_days": 31.1,
+      "age_days": 31.2,
       "last_success": "2026-10-30",
-      "reminder": "求购与大户求购排行：距上次成功采集已 31.1 天，超过 10 天有效期，token 很可能已失效——请更新 YP_RAW_HEADERS / 求购采集凭据 并重新采集。"
+      "reminder": "求购与大户求购排行：距上次成功采集已 31.2 天，超过 10 天有效期，token 很可能已失效——请更新 YP_RAW_HEADERS / 求购采集凭据 并重新采集。"
     },
     "whale": {
       "label": "CSQAQ Whale（索塔）",
       "status": "ok",
-      "age_days": 0.9,
-      "last_success": "2026-11-28T20:38:56+00:00",
-      "reminder": "CSQAQ Whale（索塔）：0.9 天前成功采集，在 10 天有效期内。"
+      "age_days": 0.0,
+      "last_success": "2026-11-29T21:09:35+00:00",
+      "reminder": "CSQAQ Whale（索塔）：0.0 天前成功采集，在 10 天有效期内。"
     }
   },
   "alerts": [
-    "报价/在售（悠悠）：距上次成功采集已 30.4 天，超过 10 天有效期，token 很可能已失效——请更新 YP_RAW_HEADERS / 报价采集凭据 并重新采集。",
-    "求购与大户求购排行：距上次成功采集已 31.1 天，超过 10 天有效期，token 很可能已失效——请更新 YP_RAW_HEADERS / 求购采集凭据 并重新采集。"
+    "报价/在售（悠悠）：距上次成功采集已 30.6 天，超过 10 天有效期，token 很可能已失效——请更新 YP_RAW_HEADERS / 报价采集凭据 并重新采集。",
+    "求购与大户求购排行：距上次成功采集已 31.2 天，超过 10 天有效期，token 很可能已失效——请更新 YP_RAW_HEADERS / 求购采集凭据 并重新采集。"
   ],
   "all_ok": false
 }
