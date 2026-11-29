@@ -1,18 +1,19 @@
 {
   "version": "regime-multifactor-v1",
-  "generated_at": "2026-11-28T18:29:49.025297+08:00",
-  "asof": "2026-11-27",
+  "generated_at": "2026-11-29T18:31:02.408282+08:00",
+  "asof": "2026-11-28",
   "items_requested": 773,
   "items_loaded": 717,
-  "rows": 949926,
-  "daily_rows": 633,
+  "rows": 950607,
+  "daily_rows": 613,
   "scoring_pool_status_counts": {
-    "可评分": 633,
-    "量能条件不足": 49,
+    "可评分": 613,
+    "量能条件不足": 42,
     "历史不足": 56,
+    "最新日K缺失": 36,
     "研究品类排除": 43,
-    "平价或数据条件不满足": 5,
-    "低于价格门槛": 30
+    "平价或数据条件不满足": 1,
+    "低于价格门槛": 25
   },
   "failures": [
     {
@@ -148,11 +149,11 @@
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "★ Driver Gloves | Dragon Fists (Field-Tested)",
+      "name": "★ Driver Gloves | Plum Quill (Field-Tested)",
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "★ Driver Gloves | Plum Quill (Field-Tested)",
+      "name": "★ Driver Gloves | Dragon Fists (Field-Tested)",
       "error": "Less than 300 valid history rows"
     },
     {
@@ -244,8 +245,8 @@
   "daily_mode": true,
   "validation_asof": "2026-10-22",
   "parameter_search_runs": 0,
-  "calibration_start": "2026-03-02",
-  "validation_start": "2026-08-29",
+  "calibration_start": "2026-03-03",
+  "validation_start": "2026-08-30",
   "profiles": {
     "环境适配": {
       "熊市": [
@@ -337,8 +338,8 @@
     "I3": "强势缩量回踩",
     "I4": "过程结构再启动"
   },
-  "rolling_signal_start": "2026-07-29",
-  "rolling_signal_end": "2026-10-27",
+  "rolling_signal_start": "2026-07-30",
+  "rolling_signal_end": "2026-10-28",
   "total_search_combinations_including_rolling": 0,
   "results": [
     {
