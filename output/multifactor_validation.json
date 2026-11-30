@@ -1,19 +1,19 @@
 {
   "version": "regime-multifactor-v1",
-  "generated_at": "2026-11-29T18:31:02.408282+08:00",
-  "asof": "2026-11-28",
+  "generated_at": "2026-11-30T19:46:31.472975+08:00",
+  "asof": "2026-11-29",
   "items_requested": 773,
-  "items_loaded": 717,
-  "rows": 950607,
-  "daily_rows": 613,
+  "items_loaded": 724,
+  "rows": 953444,
+  "daily_rows": 631,
   "scoring_pool_status_counts": {
-    "可评分": 613,
+    "可评分": 631,
     "量能条件不足": 42,
-    "历史不足": 56,
-    "最新日K缺失": 36,
+    "历史不足": 49,
+    "最新日K缺失": 16,
     "研究品类排除": 43,
-    "平价或数据条件不满足": 1,
-    "低于价格门槛": 25
+    "平价或数据条件不满足": 3,
+    "低于价格门槛": 32
   },
   "failures": [
     {
@@ -70,10 +70,6 @@
     },
     {
       "name": "★ Specialist Gloves | Sunburst (Minimal Wear)",
-      "error": "Less than 300 valid history rows"
-    },
-    {
-      "name": "AK-47 | Aphrodite (Factory New)",
       "error": "Less than 300 valid history rows"
     },
     {
@@ -177,14 +173,6 @@
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "AWP | The End (Factory New)",
-      "error": "Less than 300 valid history rows"
-    },
-    {
-      "name": "M4A1-S | Party Animal (Factory New)",
-      "error": "Less than 300 valid history rows"
-    },
-    {
       "name": "AWP | Black Box (Factory New)",
       "error": "Less than 300 valid history rows"
     },
@@ -213,23 +201,7 @@
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "AK-47 | Breakthrough (Factory New)",
-      "error": "Less than 300 valid history rows"
-    },
-    {
-      "name": "AWP | Exothermic (Factory New)",
-      "error": "Less than 300 valid history rows"
-    },
-    {
-      "name": "USP-S | Sleeping Potion (Factory New)",
-      "error": "Less than 300 valid history rows"
-    },
-    {
       "name": "M4A4 | Dark Operative (Factory New)",
-      "error": "Less than 300 valid history rows"
-    },
-    {
-      "name": "Glock-18 | Trace Lock (Factory New)",
       "error": "Less than 300 valid history rows"
     },
     {
@@ -245,8 +217,8 @@
   "daily_mode": true,
   "validation_asof": "2026-10-22",
   "parameter_search_runs": 0,
-  "calibration_start": "2026-03-03",
-  "validation_start": "2026-08-30",
+  "calibration_start": "2026-03-04",
+  "validation_start": "2026-08-31",
   "profiles": {
     "环境适配": {
       "熊市": [
@@ -338,8 +310,8 @@
     "I3": "强势缩量回踩",
     "I4": "过程结构再启动"
   },
-  "rolling_signal_start": "2026-07-30",
-  "rolling_signal_end": "2026-10-28",
+  "rolling_signal_start": "2026-07-31",
+  "rolling_signal_end": "2026-10-29",
   "total_search_combinations_including_rolling": 0,
   "results": [
     {
