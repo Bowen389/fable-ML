@@ -1,8 +1,8 @@
 {
   "version": "daily-coil-v1",
-  "asof": "2026-12-01",
-  "generated_at": "2026-12-02T03:26:18.340427+08:00",
-  "expected_completed_date": "2026-12-01",
+  "asof": "2026-12-02",
+  "generated_at": "2026-12-03T08:37:54.386157+08:00",
+  "expected_completed_date": "2026-12-02",
   "status": "ok",
   "loaded": 773,
   "requested": 775,
@@ -16,7 +16,7 @@
       "error": "[Errno 2] No such file or directory: '/home/runner/work/fable-ML/fable-ML/research_cache/8244171592052627335.json.gz'"
     }
   ],
-  "daily_rows": 641,
+  "daily_rows": 650,
   "market_ok": false,
   "buy_validated": false,
   "production_scoring_modified": false,
@@ -27,126 +27,126 @@
   "lists": {
     "sequence": [
       {
-        "name": "MP7 | Powercore (Factory New)",
-        "cn": "MP7 | 权力之心 (崭新出厂)",
-        "close": 54.0,
-        "sequence": 61.7776596752545,
-        "bear_start": 72.222019218013,
-        "early_coil": 53.52375235684215,
+        "name": "FAMAS | Macabre (Factory New)",
+        "cn": "法玛斯 | 死亡之舞 (崭新出厂)",
+        "close": 62.9,
+        "sequence": 69.2333158210457,
+        "bear_start": 64.68491881939109,
+        "early_coil": 66.68162885876498,
+        "shape_state": "蓄势后量能激活代理",
+        "coverage": 1.0,
+        "penalty": 10.0,
+        "reasons": "持续放量17.9分；前期参与代理17.1分；量价台阶15.0分"
+      },
+      {
+        "name": "Five-SeveN | Case Hardened (Factory New)",
+        "cn": "FN57 | 表面淬火 (崭新出厂)",
+        "close": 193.5,
+        "sequence": 64.00829936975892,
+        "bear_start": 74.33048490754155,
+        "early_coil": 59.71329209739682,
         "shape_state": "蓄势后量能激活代理",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "持续放量18.2分；支撑与空间12.7分；量价台阶8.9分"
-      },
-      {
-        "name": "FAMAS | Doomkitty (Minimal Wear)",
-        "cn": "法玛斯 | 厄运之喵 (略有磨损)",
-        "close": 57.34,
-        "sequence": 57.561279764266985,
-        "bear_start": 53.703225125153516,
-        "early_coil": 69.53650289568756,
-        "shape_state": "蓄势观察代理",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "前期参与代理19.7分；支撑与空间12.3分；量价台阶8.9分"
-      },
-      {
-        "name": "SSG 08 | Parallax (Factory New)",
-        "cn": "SSG 08 | 抖枪 (崭新出厂)",
-        "close": 81.79,
-        "sequence": 56.40818548115753,
-        "bear_start": 67.84703650609785,
-        "early_coil": 50.80911611312772,
-        "shape_state": "蓄势后量能激活代理",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "持续放量18.2分；缩量洗盘代理11.4分；前期参与代理10.4分"
+        "reasons": "持续放量19.5分；前期参与代理16.4分；支撑与空间12.8分"
       },
       {
         "name": "Five-SeveN | Retrobution (Factory New)",
         "cn": "FN57 | 朝枪夕拾 (崭新出厂)",
-        "close": 80.0,
-        "sequence": 54.367616256540984,
-        "bear_start": 39.0009125149113,
-        "early_coil": 63.813133559504124,
+        "close": 82.9,
+        "sequence": 56.516636570340026,
+        "bear_start": 48.76290615038785,
+        "early_coil": 65.7231736163272,
         "shape_state": "蓄势观察代理",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "量价台阶13.5分；支撑与空间13.0分；前期参与代理13.0分"
+        "reasons": "量价台阶14.9分；前期参与代理13.5分；支撑与空间11.4分"
       },
       {
-        "name": "M4A4 | Royal Paladin (Factory New)",
-        "cn": "M4A4 | 皇家圣骑士 (崭新出厂)",
-        "close": 1060.0,
-        "sequence": 53.13187835934629,
-        "bear_start": 39.88235568827009,
-        "early_coil": 60.870326141494054,
+        "name": "M4A4 | Turbine (Factory New)",
+        "cn": "M4A4 | 涡轮 (崭新出厂)",
+        "close": 89.0,
+        "sequence": 54.286593679559715,
+        "bear_start": 66.86544115654368,
+        "early_coil": 54.797798572229034,
         "shape_state": "蓄势观察代理",
         "coverage": 1.0,
-        "penalty": 1.6442048517520214,
-        "reasons": "前期参与代理15.2分；支撑与空间15.0分；量价台阶15.0分"
+        "penalty": 0.0,
+        "reasons": "前期参与代理14.4分；持续放量11.2分；相对同类领先10.0分"
+      },
+      {
+        "name": "Five-SeveN | Monkey Business (Minimal Wear)",
+        "cn": "FN57 | 耍猴把戏 (略有磨损)",
+        "close": 163.88,
+        "sequence": 54.14952413099959,
+        "bear_start": 44.42268847517357,
+        "early_coil": 65.25741605272931,
+        "shape_state": "蓄势观察代理",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "前期参与代理18.5分；支撑与空间14.0分；量价台阶9.4分"
       }
     ],
     "early_coil": [
       {
-        "name": "FAMAS | Doomkitty (Minimal Wear)",
-        "cn": "法玛斯 | 厄运之喵 (略有磨损)",
-        "close": 57.34,
-        "sequence": 57.561279764266985,
-        "bear_start": 53.703225125153516,
-        "early_coil": 69.53650289568756,
+        "name": "FAMAS | Macabre (Factory New)",
+        "cn": "法玛斯 | 死亡之舞 (崭新出厂)",
+        "close": 62.9,
+        "sequence": 69.2333158210457,
+        "bear_start": 64.68491881939109,
+        "early_coil": 66.68162885876498,
+        "shape_state": "蓄势后量能激活代理",
+        "coverage": 1.0,
+        "penalty": 10.0,
+        "reasons": "持续放量17.9分；前期参与代理17.1分；量价台阶15.0分"
+      },
+      {
+        "name": "P2000 | Pathfinder (Factory New)",
+        "cn": "P2000 | 寻路者 (崭新出厂)",
+        "close": 84.79,
+        "sequence": 53.29873931510326,
+        "bear_start": 45.352730016074474,
+        "early_coil": 65.96374264905603,
         "shape_state": "蓄势观察代理",
         "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "前期参与代理19.7分；支撑与空间12.3分；量价台阶8.9分"
+        "penalty": 10.0,
+        "reasons": "缩量洗盘代理17.4分；前期参与代理16.6分；支撑与空间15.0分"
       },
       {
         "name": "Five-SeveN | Retrobution (Factory New)",
         "cn": "FN57 | 朝枪夕拾 (崭新出厂)",
-        "close": 80.0,
-        "sequence": 54.367616256540984,
-        "bear_start": 39.0009125149113,
-        "early_coil": 63.813133559504124,
+        "close": 82.9,
+        "sequence": 56.516636570340026,
+        "bear_start": 48.76290615038785,
+        "early_coil": 65.7231736163272,
         "shape_state": "蓄势观察代理",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "量价台阶13.5分；支撑与空间13.0分；前期参与代理13.0分"
+        "reasons": "量价台阶14.9分；前期参与代理13.5分；支撑与空间11.4分"
       },
       {
-        "name": "M4A4 | Royal Paladin (Factory New)",
-        "cn": "M4A4 | 皇家圣骑士 (崭新出厂)",
-        "close": 1060.0,
-        "sequence": 53.13187835934629,
-        "bear_start": 39.88235568827009,
-        "early_coil": 60.870326141494054,
-        "shape_state": "蓄势观察代理",
-        "coverage": 1.0,
-        "penalty": 1.6442048517520214,
-        "reasons": "前期参与代理15.2分；支撑与空间15.0分；量价台阶15.0分"
-      },
-      {
-        "name": "MP9 | Stained Glass (Factory New)",
-        "cn": "MP9 | 彩绘玻璃 (崭新出厂)",
-        "close": 756.0,
-        "sequence": 47.56878023311977,
-        "bear_start": 51.69960419657731,
-        "early_coil": 59.40165391657784,
+        "name": "Five-SeveN | Monkey Business (Minimal Wear)",
+        "cn": "FN57 | 耍猴把戏 (略有磨损)",
+        "close": 163.88,
+        "sequence": 54.14952413099959,
+        "bear_start": 44.42268847517357,
+        "early_coil": 65.25741605272931,
         "shape_state": "蓄势观察代理",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "前期参与代理17.8分；缩量洗盘代理11.7分；相对同类领先9.4分"
+        "reasons": "前期参与代理18.5分；支撑与空间14.0分；量价台阶9.4分"
       },
       {
         "name": "MP9 | Food Chain (Factory New)",
         "cn": "MP9 | 爆裂食物链 (崭新出厂)",
-        "close": 84.0,
-        "sequence": 48.01367059754003,
-        "bear_start": 42.44163981074954,
-        "early_coil": 58.173104098655315,
+        "close": 83.75,
+        "sequence": 51.92118951841152,
+        "bear_start": 50.98373973300282,
+        "early_coil": 62.39072133342762,
         "shape_state": "局部形态，链条未完整",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "前期参与代理18.4分；支撑与空间10.7分；量价台阶9.2分"
+        "reasons": "前期参与代理19.2分；支撑与空间10.7分；量价台阶10.1分"
       }
     ]
   }
