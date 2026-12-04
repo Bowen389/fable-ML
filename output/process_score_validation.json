@@ -1,7 +1,7 @@
 {
   "version": "leader-process-score-v1",
-  "asof": "2026-12-02",
-  "generated_at": "2026-12-03T08:34:22.087795+08:00",
+  "asof": "2026-12-03",
+  "generated_at": "2026-12-04T11:19:55.141385+08:00",
   "training_runs": 0,
   "validation_asof": "2026-10-22",
   "daily_mode": true,
@@ -9,7 +9,7 @@
   "price_basis": "youpin daily OHLC",
   "volume_basis": "all-platform proxy",
   "items_requested": 773,
-  "items_loaded": 685,
+  "items_loaded": 686,
   "failures": [
     {
       "name": "★ Sport Gloves | Ultra Violent (Minimal Wear)",
@@ -36,10 +36,6 @@
       "error": "ValueError: Less than 300 valid history rows"
     },
     {
-      "name": "★ Moto Gloves | Boom! (Field-Tested)",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
       "name": "AWP | Silk Tiger (Factory New)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
@@ -48,11 +44,15 @@
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
-      "name": "★ Specialist Gloves | Blackbook (Minimal Wear)",
-      "error": "ValueError: Less than 300 valid history rows"
+      "name": "★ Moto Gloves | Boom! (Field-Tested)",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "★ Sport Gloves | Occult (Field-Tested)",
+      "error": "ValueError: Less than 300 valid history rows"
+    },
+    {
+      "name": "★ Specialist Gloves | Blackbook (Minimal Wear)",
       "error": "ValueError: Less than 300 valid history rows"
     },
     {
@@ -88,16 +88,16 @@
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
-      "name": "AK-47 | Neon Revolution (Factory New)",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
       "name": "★ Driver Gloves | Snow Leopard (Field-Tested)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
-      "name": "★ Specialist Gloves | Blackbook (Field-Tested)",
+      "name": "AK-47 | Neon Revolution (Factory New)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "★ Specialist Gloves | Blackbook (Field-Tested)",
+      "error": "ValueError: Less than 300 valid history rows"
     },
     {
       "name": "★ Specialist Gloves | Lime Polycam (Field-Tested)",
@@ -144,19 +144,15 @@
       "error": "ValueError: Less than 300 valid history rows"
     },
     {
+      "name": "★ Specialist Gloves | Tiger Strike (Field-Tested)",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
       "name": "★ Moto Gloves | POW! (Minimal Wear)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Galil AR | Phoenix Blacklight (Factory New)",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "name": "FAMAS | Waters of Nephthys (Factory New)",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "name": "M4A1-S | Vaporwave (Factory New)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
@@ -176,20 +172,20 @@
       "error": "ValueError: Less than 300 valid history rows"
     },
     {
+      "name": "★ Driver Gloves | Queen Jaguar (Minimal Wear)",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "Desert Eagle | Directive (Factory New)",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
       "name": "★ Moto Gloves | Polygon (Field-Tested)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
-      "name": "★ Specialist Gloves | Lt. Commander (Field-Tested)",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "name": "USP-S | Blueprint (Factory New)",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
       "name": "★ Driver Gloves | Hand Sweaters (Field-Tested)",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": "ValueError: Less than 300 valid history rows"
     },
     {
       "name": "★ Driver Gloves | Plum Quill (Field-Tested)",
@@ -212,15 +208,15 @@
       "error": "ValueError: Less than 300 valid history rows"
     },
     {
-      "name": "★ Moto Gloves | 3rd Commando Company (Minimal Wear)",
+      "name": "Desert Eagle | Printstream (Factory New)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
-      "name": "MP7 | Bloodsport (Factory New)",
+      "name": "AUG | Lil' Pig (Factory New)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
-      "name": "M4A1-S | Guardian (Factory New)",
+      "name": "★ Hand Wraps | Giraffe (Minimal Wear)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
@@ -232,15 +228,27 @@
       "error": "ValueError: Less than 300 valid history rows"
     },
     {
-      "name": "USP-S | Ancient Visions (Factory New)",
+      "name": "★ Driver Gloves | Queen Jaguar (Field-Tested)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
-      "name": "USP-S | Stainless (Factory New)",
+      "name": "Number K | The Professionals",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
-      "name": "M4A1-S | Decimator (Factory New)",
+      "name": "FAMAS | Afterimage (Factory New)",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "SCAR-20 | Emerald (Factory New)",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "AWP | Green Energy (Factory New)",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "★ Hydra Gloves | Emerald (Field-Tested)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
@@ -248,31 +256,19 @@
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
-      "name": "Tec-9 | Remote Control (Factory New)",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "name": "M4A1-S | Basilisk (Factory New)",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
       "name": "AWP | Black Box (Factory New)",
       "error": "ValueError: Less than 300 valid history rows"
+    },
+    {
+      "name": "P250 | Muertos (Factory New)",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Galil AR | Blue Titanium (Factory New)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
-      "name": "MP7 | Astrolabe (Factory New)",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "name": "P250 | Epicenter (Factory New)",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "name": "P250 | Kintsugi (Factory New)",
+      "name": "Glock-18 | Shinobu (Factory New)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
@@ -280,19 +276,23 @@
       "error": "ValueError: Less than 300 valid history rows"
     },
     {
+      "name": "P250 | Kintsugi (Factory New)",
+      "error": "ValueError: Less than 300 valid history rows"
+    },
+    {
       "name": "AUG | Lapis Lazuli (Factory New)",
       "error": "ValueError: Less than 300 valid history rows"
     },
     {
-      "name": "P2000 | Wicked Sick (Factory New)",
+      "name": "AK-47 | Emerald Pinstripe (Factory New)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
-      "name": "CZ75-Auto | Slalom (Factory New)",
+      "name": "Five-SeveN | Anodized Gunmetal (Factory New)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
-      "name": "USP-S | Lead Conduit (Factory New)",
+      "name": "AK-47 | Ice Coaled (Factory New)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
@@ -304,7 +304,15 @@
       "error": "ValueError: Less than 300 valid history rows"
     },
     {
-      "name": "G3SG1 | High Seas (Factory New)",
+      "name": "FAMAS | Macabre (Factory New)",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "P250 | Contaminant (Factory New)",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "AK-47 | Steel Delta (Factory New)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
@@ -312,27 +320,19 @@
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
-      "name": "Dual Berettas | Urban Shock (Factory New)",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
       "name": "CZ75-Auto | Hydraulics (Factory New)",
       "error": "ValueError: Less than 300 valid history rows"
     },
     {
+      "name": "FAMAS | Neural Net (Factory New)",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "Tec-9 | Blast From the Past (Factory New)",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
       "name": "P250 | Iron Clad (Factory New)",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "name": "Tec-9 | Bamboozle (Factory New)",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "name": "P2000 | Granite Marbleized (Factory New)",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "name": "PP-Bizon | Antique (Factory New)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
@@ -348,19 +348,15 @@
       "error": "ValueError: Less than 300 valid history rows"
     },
     {
-      "name": "SG 553 | Pulse (Minimal Wear)",
+      "name": "P2000 | Panther Camo (Factory New)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
-      "name": "FAMAS | Survivor Z (Factory New)",
+      "name": "AUG | Radiation Hazard (Factory New)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
-      "name": "Galil AR | Kami (Factory New)",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "name": "Five-SeveN | Kami (Factory New)",
+      "name": "M4A1-S | Glitched Paint (Factory New)",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     }
   ],
@@ -599,10 +595,10 @@
     "validation_asof": "2026-10-22"
   },
   "evidence_score_bands": [],
-  "daily_rows": 598,
-  "historical_rows": 904033,
+  "daily_rows": 615,
+  "historical_rows": 906613,
   "earliest_price_date": "2023-01-18",
-  "expected_completed_date": "2026-12-02",
+  "expected_completed_date": "2026-12-03",
   "data_stale": false,
   "target": "次日收盘代理入场；第7至30自然日净收盘收益先达到+20%再达到-10%；完整31日真实报价窗口",
   "limitations": [
