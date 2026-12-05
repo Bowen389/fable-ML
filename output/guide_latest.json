@@ -82,9 +82,9 @@
   ],
   "coil_candidates": {
     "version": "daily-coil-v1",
-    "asof": "2026-12-03",
-    "generated_at": "2026-12-04T11:23:00.002887+08:00",
-    "expected_completed_date": "2026-12-03",
+    "asof": "2026-12-04",
+    "generated_at": "2026-12-05T18:55:30.073981+08:00",
+    "expected_completed_date": "2026-12-04",
     "status": "ok",
     "loaded": 773,
     "requested": 775,
@@ -98,8 +98,8 @@
         "error": "[Errno 2] No such file or directory: '/home/runner/work/fable-ML/fable-ML/research_cache/8244171592052627335.json.gz'"
       }
     ],
-    "daily_rows": 672,
-    "market_ok": false,
+    "daily_rows": 676,
+    "market_ok": true,
     "buy_validated": false,
     "production_scoring_modified": false,
     "new_requests": 0,
@@ -109,126 +109,126 @@
     "lists": {
       "sequence": [
         {
-          "name": "Five-SeveN | Retrobution (Factory New)",
-          "cn": "FN57 | 朝枪夕拾 (崭新出厂)",
-          "close": 83.0,
-          "sequence": 77.9079639305942,
-          "bear_start": 82.22788497399986,
-          "early_coil": 74.91615355449301,
+          "name": "FAMAS | Macabre (Factory New)",
+          "cn": "法玛斯 | 死亡之舞 (崭新出厂)",
+          "close": 66.89,
+          "sequence": 70.65303864526736,
+          "bear_start": 80.7102978316286,
+          "early_coil": 63.68876009777588,
           "shape_state": "蓄势后量能激活代理",
           "coverage": 1.0,
           "penalty": 0.0,
-          "reasons": "持续放量17.4分；前期参与代理14.6分；量价台阶14.6分"
-        },
-        {
-          "name": "★ Moto Gloves | Cool Mint (Minimal Wear)",
-          "cn": "摩托手套（★） | 清凉薄荷 (略有磨损)",
-          "close": 6770.0,
-          "sequence": 66.96123294200343,
-          "bear_start": 58.039441706484936,
-          "early_coil": 63.82728784989381,
-          "shape_state": "蓄势后量能激活代理",
-          "coverage": 1.0,
-          "penalty": 0.0,
-          "reasons": "持续放量17.2分；前期参与代理16.3分；支撑与空间14.6分"
-        },
-        {
-          "name": "M4A4 | Turbine (Factory New)",
-          "cn": "M4A4 | 涡轮 (崭新出厂)",
-          "close": 86.56,
-          "sequence": 61.022832005955976,
-          "bear_start": 73.9625579759246,
-          "early_coil": 58.811266116288735,
-          "shape_state": "蓄势后量能激活代理",
-          "coverage": 1.0,
-          "penalty": 0.0,
-          "reasons": "持续放量14.6分；前期参与代理14.2分；相对同类领先10.0分"
+          "reasons": "持续放量20.0分；支撑与空间14.4分；前期参与代理12.1分"
         },
         {
           "name": "AK-47 | Safari Mesh (Factory New)",
           "cn": "AK-47 | 狩猎网格 (崭新出厂)",
-          "close": 32.0,
-          "sequence": 60.394521958914744,
-          "bear_start": 57.486428065824285,
-          "early_coil": 59.57473960963683,
+          "close": 34.9,
+          "sequence": 69.18500052685128,
+          "bear_start": 74.3821292646143,
+          "early_coil": 63.74468741530529,
           "shape_state": "局部形态，链条未完整",
           "coverage": 1.0,
           "penalty": 0.0,
-          "reasons": "前期参与代理17.6分；量价台阶13.2分；持续放量12.8分"
+          "reasons": "持续放量20.0分；前期参与代理19.1分；量价台阶12.9分"
         },
         {
-          "name": "FAMAS | Doomkitty (Minimal Wear)",
-          "cn": "法玛斯 | 厄运之喵 (略有磨损)",
-          "close": 57.99,
-          "sequence": 58.984309195835344,
-          "bear_start": 55.206847847263994,
-          "early_coil": 69.03465248317043,
+          "name": "Five-SeveN | Retrobution (Factory New)",
+          "cn": "FN57 | 朝枪夕拾 (崭新出厂)",
+          "close": 90.9,
+          "sequence": 66.0286494936796,
+          "bear_start": 70.0351135920844,
+          "early_coil": 67.8640200055207,
           "shape_state": "蓄势观察代理",
           "coverage": 1.0,
-          "penalty": 1.9047619047619044,
-          "reasons": "前期参与代理15.1分；量价台阶14.7分；支撑与空间11.8分"
+          "penalty": 0.0,
+          "reasons": "前期参与代理16.0分；量价台阶14.1分；持续放量10.9分"
+        },
+        {
+          "name": "FAMAS | Night Borre (Factory New)",
+          "cn": "法玛斯 | 暗夜锁链 (崭新出厂)",
+          "close": 66.89,
+          "sequence": 61.53152523388922,
+          "bear_start": 60.0563418302502,
+          "early_coil": 61.62241729959175,
+          "shape_state": "局部形态，链条未完整",
+          "coverage": 1.0,
+          "penalty": 5.714285714285613,
+          "reasons": "前期参与代理18.2分；量价台阶13.5分；持续放量13.3分"
+        },
+        {
+          "name": "Five-SeveN | Case Hardened (Factory New)",
+          "cn": "FN57 | 表面淬火 (崭新出厂)",
+          "close": 220.0,
+          "sequence": 60.696911738320054,
+          "bear_start": 77.32890888280502,
+          "early_coil": 53.76805381130549,
+          "shape_state": "局部形态，链条未完整",
+          "coverage": 1.0,
+          "penalty": 0.0,
+          "reasons": "持续放量20.0分；前期参与代理16.1分；相对同类领先10.0分"
         }
       ],
       "early_coil": [
         {
           "name": "Five-SeveN | Retrobution (Factory New)",
           "cn": "FN57 | 朝枪夕拾 (崭新出厂)",
-          "close": 83.0,
-          "sequence": 77.9079639305942,
-          "bear_start": 82.22788497399986,
-          "early_coil": 74.91615355449301,
-          "shape_state": "蓄势后量能激活代理",
+          "close": 90.9,
+          "sequence": 66.0286494936796,
+          "bear_start": 70.0351135920844,
+          "early_coil": 67.8640200055207,
+          "shape_state": "蓄势观察代理",
           "coverage": 1.0,
           "penalty": 0.0,
-          "reasons": "持续放量17.4分；前期参与代理14.6分；量价台阶14.6分"
+          "reasons": "前期参与代理16.0分；量价台阶14.1分；持续放量10.9分"
         },
         {
           "name": "P2000 | Pathfinder (Factory New)",
           "cn": "P2000 | 寻路者 (崭新出厂)",
-          "close": 84.69,
-          "sequence": 57.65951236322094,
-          "bear_start": 42.89777791265634,
-          "early_coil": 70.00999631856699,
+          "close": 84.58,
+          "sequence": 54.66337867193781,
+          "bear_start": 41.10297022833953,
+          "early_coil": 67.30393590724015,
           "shape_state": "蓄势观察代理",
           "coverage": 1.0,
           "penalty": 10.0,
-          "reasons": "前期参与代理16.6分；缩量洗盘代理16.2分；支撑与空间15.0分"
+          "reasons": "缩量洗盘代理17.5分；前期参与代理16.5分；支撑与空间15.0分"
         },
         {
-          "name": "FAMAS | Doomkitty (Minimal Wear)",
-          "cn": "法玛斯 | 厄运之喵 (略有磨损)",
-          "close": 57.99,
-          "sequence": 58.984309195835344,
-          "bear_start": 55.206847847263994,
-          "early_coil": 69.03465248317043,
-          "shape_state": "蓄势观察代理",
-          "coverage": 1.0,
-          "penalty": 1.9047619047619044,
-          "reasons": "前期参与代理15.1分；量价台阶14.7分；支撑与空间11.8分"
-        },
-        {
-          "name": "FAMAS | Night Borre (Factory New)",
-          "cn": "法玛斯 | 暗夜锁链 (崭新出厂)",
-          "close": 66.9,
-          "sequence": 56.41666912424301,
-          "bear_start": 51.82651720913457,
-          "early_coil": 65.13013135171009,
-          "shape_state": "局部形态，链条未完整",
-          "coverage": 1.0,
-          "penalty": 1.344537815126052,
-          "reasons": "前期参与代理19.9分；量价台阶13.5分；支撑与空间11.5分"
-        },
-        {
-          "name": "AK-47 | Green Laminate (Factory New)",
-          "cn": "AK-47 | 绿色层压板 (崭新出厂)",
-          "close": 258.0,
-          "sequence": 57.92692207459335,
-          "bear_start": 60.788995400262266,
-          "early_coil": 64.64043150344153,
+          "name": "Desert Eagle | Eastern Enigma (Factory New)",
+          "cn": "沙漠之鹰 | 东方之谜 (崭新出厂)",
+          "close": 338.0,
+          "sequence": 57.80977727662104,
+          "bear_start": 63.38646025396913,
+          "early_coil": 64.46034257928557,
           "shape_state": "局部形态，链条未完整",
           "coverage": 1.0,
           "penalty": 0.0,
-          "reasons": "前期参与代理18.0分；量价台阶13.3分；支撑与空间10.4分"
+          "reasons": "前期参与代理18.5分；支撑与空间11.8分；相对同类领先10.0分"
+        },
+        {
+          "name": "AK-47 | Safari Mesh (Factory New)",
+          "cn": "AK-47 | 狩猎网格 (崭新出厂)",
+          "close": 34.9,
+          "sequence": 69.18500052685128,
+          "bear_start": 74.3821292646143,
+          "early_coil": 63.74468741530529,
+          "shape_state": "局部形态，链条未完整",
+          "coverage": 1.0,
+          "penalty": 0.0,
+          "reasons": "持续放量20.0分；前期参与代理19.1分；量价台阶12.9分"
+        },
+        {
+          "name": "FAMAS | Macabre (Factory New)",
+          "cn": "法玛斯 | 死亡之舞 (崭新出厂)",
+          "close": 66.89,
+          "sequence": 70.65303864526736,
+          "bear_start": 80.7102978316286,
+          "early_coil": 63.68876009777588,
+          "shape_state": "蓄势后量能激活代理",
+          "coverage": 1.0,
+          "penalty": 0.0,
+          "reasons": "持续放量20.0分；支撑与空间14.4分；前期参与代理12.1分"
         }
       ]
     }
