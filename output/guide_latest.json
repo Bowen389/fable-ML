@@ -82,9 +82,9 @@
   ],
   "coil_candidates": {
     "version": "daily-coil-v1",
-    "asof": "2026-12-06",
-    "generated_at": "2026-12-07T19:44:50.848068+08:00",
-    "expected_completed_date": "2026-12-06",
+    "asof": "2026-12-07",
+    "generated_at": "2026-12-08T21:24:30.404091+08:00",
+    "expected_completed_date": "2026-12-07",
     "status": "ok",
     "loaded": 773,
     "requested": 775,
@@ -98,7 +98,7 @@
         "error": "[Errno 2] No such file or directory: '/home/runner/work/fable-ML/fable-ML/research_cache/8244171592052627335.json.gz'"
       }
     ],
-    "daily_rows": 666,
+    "daily_rows": 688,
     "market_ok": true,
     "buy_validated": false,
     "production_scoring_modified": false,
@@ -109,126 +109,126 @@
     "lists": {
       "sequence": [
         {
-          "name": "FAMAS | Night Borre (Factory New)",
-          "cn": "法玛斯 | 暗夜锁链 (崭新出厂)",
-          "close": 71.0,
-          "sequence": 60.77294890025661,
-          "bear_start": 62.0994949357454,
-          "early_coil": 60.765230549043665,
-          "shape_state": "局部形态，链条未完整",
-          "coverage": 1.0,
-          "penalty": 0.0,
-          "reasons": "前期参与代理16.3分；量价台阶15.0分；持续放量11.7分"
-        },
-        {
-          "name": "FAMAS | Doomkitty (Minimal Wear)",
-          "cn": "法玛斯 | 厄运之喵 (略有磨损)",
-          "close": 64.99,
-          "sequence": 60.67235391750661,
-          "bear_start": 61.51663715142283,
-          "early_coil": 66.06271712626244,
-          "shape_state": "蓄势观察代理",
-          "coverage": 1.0,
-          "penalty": 0.0,
-          "reasons": "量价台阶14.9分；前期参与代理14.1分；相对同类领先10.0分"
-        },
-        {
-          "name": "MP9 | Stained Glass (Factory New)",
-          "cn": "MP9 | 彩绘玻璃 (崭新出厂)",
-          "close": 745.0,
-          "sequence": 57.24162507229158,
-          "bear_start": 44.58065425742862,
-          "early_coil": 64.65180774551928,
-          "shape_state": "局部形态，链条未完整",
-          "coverage": 1.0,
-          "penalty": 0.0,
-          "reasons": "缩量洗盘代理18.5分；量价台阶15.0分；支撑与空间13.5分"
-        },
-        {
-          "name": "AK-47 | Safari Mesh (Factory New)",
-          "cn": "AK-47 | 狩猎网格 (崭新出厂)",
-          "close": 36.0,
-          "sequence": 56.29331668173874,
-          "bear_start": 59.62775009801496,
-          "early_coil": 56.449566681738744,
-          "shape_state": "局部形态，链条未完整",
-          "coverage": 1.0,
-          "penalty": 0.0,
-          "reasons": "前期参与代理18.6分；持续放量12.2分；量价台阶10.1分"
-        },
-        {
-          "name": "Dual Berettas | Dezastre (Factory New)",
-          "cn": "双持贝瑞塔 | 灾难 (崭新出厂)",
-          "close": 88.0,
-          "sequence": 56.187037783401195,
-          "bear_start": 70.88088155424552,
-          "early_coil": 52.2531030713738,
+          "name": "FAMAS | Waters of Nephthys (Factory New)",
+          "cn": "法玛斯 | 奈芙蒂斯之河 (崭新出厂)",
+          "close": 805.0,
+          "sequence": 61.90359013157166,
+          "bear_start": 70.73435210806419,
+          "early_coil": 62.693124031495636,
           "shape_state": "蓄势后量能激活代理",
           "coverage": 1.0,
           "penalty": 0.0,
-          "reasons": "持续放量15.0分；缩量洗盘代理13.1分；支撑与空间11.1分"
+          "reasons": "前期参与代理19.3分；持续放量15.1分；缩量洗盘代理9.9分"
+        },
+        {
+          "name": "M4A4 | Dark Blossom (Factory New)",
+          "cn": "M4A4 | 暗之绽放 (崭新出厂)",
+          "close": 316.5,
+          "sequence": 60.34969538925166,
+          "bear_start": 67.31688439978322,
+          "early_coil": 57.181390665045235,
+          "shape_state": "局部形态，链条未完整",
+          "coverage": 1.0,
+          "penalty": 0.037950664136623034,
+          "reasons": "前期参与代理16.4分；持续放量16.0分；量价台阶13.3分"
+        },
+        {
+          "name": "Tec-9 | Isaac (Factory New)",
+          "cn": "Tec-9 | 艾萨克 (崭新出厂)",
+          "close": 106.0,
+          "sequence": 59.48454610806184,
+          "bear_start": 71.98526317694169,
+          "early_coil": 51.61228599933066,
+          "shape_state": "局部形态，链条未完整",
+          "coverage": 1.0,
+          "penalty": 0.1515151515151525,
+          "reasons": "持续放量17.2分；量价台阶14.5分；相对同类领先10.0分"
+        },
+        {
+          "name": "AUG | Eye of Zapems (Factory New)",
+          "cn": "AUG | 扎佩姆斯之眼 (崭新出厂)",
+          "close": 37.9,
+          "sequence": 57.721008014322635,
+          "bear_start": 71.94349073502873,
+          "early_coil": 53.60495432808274,
+          "shape_state": "蓄势后量能激活代理",
+          "coverage": 1.0,
+          "penalty": 0.0,
+          "reasons": "持续放量17.4分；前期参与代理12.6分；缩量洗盘代理10.4分"
+        },
+        {
+          "name": "Five-SeveN | Monkey Business (Minimal Wear)",
+          "cn": "FN57 | 耍猴把戏 (略有磨损)",
+          "close": 157.61,
+          "sequence": 56.34575741590907,
+          "bear_start": 33.581513700184914,
+          "early_coil": 67.19349126409342,
+          "shape_state": "蓄势观察代理",
+          "coverage": 1.0,
+          "penalty": 0.0,
+          "reasons": "前期参与代理19.3分；量价台阶15.0分；支撑与空间14.3分"
         }
       ],
       "early_coil": [
         {
-          "name": "FAMAS | Doomkitty (Minimal Wear)",
-          "cn": "法玛斯 | 厄运之喵 (略有磨损)",
-          "close": 64.99,
-          "sequence": 60.67235391750661,
-          "bear_start": 61.51663715142283,
-          "early_coil": 66.06271712626244,
+          "name": "Five-SeveN | Monkey Business (Minimal Wear)",
+          "cn": "FN57 | 耍猴把戏 (略有磨损)",
+          "close": 157.61,
+          "sequence": 56.34575741590907,
+          "bear_start": 33.581513700184914,
+          "early_coil": 67.19349126409342,
           "shape_state": "蓄势观察代理",
           "coverage": 1.0,
           "penalty": 0.0,
-          "reasons": "量价台阶14.9分；前期参与代理14.1分；相对同类领先10.0分"
-        },
-        {
-          "name": "MP9 | Stained Glass (Factory New)",
-          "cn": "MP9 | 彩绘玻璃 (崭新出厂)",
-          "close": 745.0,
-          "sequence": 57.24162507229158,
-          "bear_start": 44.58065425742862,
-          "early_coil": 64.65180774551928,
-          "shape_state": "局部形态，链条未完整",
-          "coverage": 1.0,
-          "penalty": 0.0,
-          "reasons": "缩量洗盘代理18.5分；量价台阶15.0分；支撑与空间13.5分"
-        },
-        {
-          "name": "MP9 | Food Chain (Factory New)",
-          "cn": "MP9 | 爆裂食物链 (崭新出厂)",
-          "close": 82.42,
-          "sequence": 50.003432455759665,
-          "bear_start": 40.366401532994374,
-          "early_coil": 60.880585252908574,
-          "shape_state": "局部形态，链条未完整",
-          "coverage": 1.0,
-          "penalty": 0.0,
-          "reasons": "前期参与代理19.8分；支撑与空间10.2分；量价台阶10.1分"
-        },
-        {
-          "name": "FAMAS | Night Borre (Factory New)",
-          "cn": "法玛斯 | 暗夜锁链 (崭新出厂)",
-          "close": 71.0,
-          "sequence": 60.77294890025661,
-          "bear_start": 62.0994949357454,
-          "early_coil": 60.765230549043665,
-          "shape_state": "局部形态，链条未完整",
-          "coverage": 1.0,
-          "penalty": 0.0,
-          "reasons": "前期参与代理16.3分；量价台阶15.0分；持续放量11.7分"
+          "reasons": "前期参与代理19.3分；量价台阶15.0分；支撑与空间14.3分"
         },
         {
           "name": "MP9 | Setting Sun (Factory New)",
           "cn": "MP9 | 落日 (崭新出厂)",
-          "close": 184.5,
-          "sequence": 48.64639245484868,
-          "bear_start": 44.06136496267596,
-          "early_coil": 60.56481207807984,
+          "close": 190.0,
+          "sequence": 50.715053654415605,
+          "bear_start": 45.21024335984182,
+          "early_coil": 63.24369383776167,
           "shape_state": "蓄势观察代理",
           "coverage": 1.0,
-          "penalty": 1.9047619047619044,
-          "reasons": "缩量洗盘代理16.6分；前期参与代理15.5分；支撑与空间12.7分"
+          "penalty": 0.0,
+          "reasons": "缩量洗盘代理17.3分；前期参与代理16.4分；支撑与空间11.3分"
+        },
+        {
+          "name": "FAMAS | Waters of Nephthys (Factory New)",
+          "cn": "法玛斯 | 奈芙蒂斯之河 (崭新出厂)",
+          "close": 805.0,
+          "sequence": 61.90359013157166,
+          "bear_start": 70.73435210806419,
+          "early_coil": 62.693124031495636,
+          "shape_state": "蓄势后量能激活代理",
+          "coverage": 1.0,
+          "penalty": 0.0,
+          "reasons": "前期参与代理19.3分；持续放量15.1分；缩量洗盘代理9.9分"
+        },
+        {
+          "name": "P250 | Epicenter (Factory New)",
+          "cn": "P250 | 震中 (崭新出厂)",
+          "close": 102.0,
+          "sequence": 52.37322766259902,
+          "bear_start": 40.6322878316453,
+          "early_coil": 60.7324765956224,
+          "shape_state": "局部形态，链条未完整",
+          "coverage": 1.0,
+          "penalty": 0.0,
+          "reasons": "前期参与代理19.7分；量价台阶14.8分；支撑与空间12.3分"
+        },
+        {
+          "name": "MP9 | Food Chain (Factory New)",
+          "cn": "MP9 | 爆裂食物链 (崭新出厂)",
+          "close": 82.52,
+          "sequence": 48.798467478568895,
+          "bear_start": 33.7068294087252,
+          "early_coil": 58.88246989453762,
+          "shape_state": "蓄势观察代理",
+          "coverage": 1.0,
+          "penalty": 0.0,
+          "reasons": "前期参与代理19.3分；量价台阶10.3分；支撑与空间10.2分"
         }
       ]
     }
