@@ -1,0 +1,117 @@
+name: Temporary Whale three-item scan
+on:
+  push:
+    branches: [temporary/whale-three-skins-20261208]
+    paths: [.github/workflows/temporary-whale-three.yml]
+permissions:
+  contents: read
+concurrency:
+  group: unified-cs2-system
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh three ranks and target accounts
+        env:
+          CSQAQ_TOKEN: ${{ secrets.CSQAQ_TOKEN }}
+          WHALE_ROOT: ${{ runner.temp }}/targeted-whale
+          WHALE_FIRST_SCAN_DYNAMICS_PAGES: '10'
+          WHALE_EVENT_START_DATE: '2026-11-24'
+          WHALE_TZ_OFFSET: '8'
+        run: |
+          python3 -u - <<'PY'
+          import collections
+          import json
+          import os
+          from datetime import datetime, timedelta, timezone
+          from pathlib import Path
+          
+          from integrations.whale import monitor_v7 as whale
+          
+          goods = {"1168": "水灵", "6365": "碎蛋白石", "20512": "星盘"}
+          state = Path("state/whale_monitor")
+          pool = whale.load_pool(state)
+          snapshot = whale.read_json(state / "data/whale_snapshots.json", {})["whales"]
+          cfg = whale.Config.from_env()
+          client = whale.CSQAQClient(whale.load_token(), cfg)
+          now = datetime.now(timezone(timedelta(hours=8)))
+          since = (now.date() - timedelta(days=13)).isoformat()
+          result = {"asof": now.isoformat(), "since": since, "rank": {}, "early": {}, "scan": {}, "events": {}, "errors": {}}
+          selected = {}
+          for gid in goods:
+              historical = []
+              for sid, keys in snapshot.items():
+                  dates = [parts[2] for key in keys if len(parts := key.split(whale.SEP)) == 3 and parts[1] == gid]
+                  if dates and sid in pool:
+                      historical.append((min(dates), sid))
+              result["early"][gid] = [
+                  {"time": earliest, "sid": sid, "name": pool[sid]["steam_name"]}
+                  for earliest, sid in sorted(historical)[:5]
+              ]
+              for item in result["early"][gid]:
+                  selected[item["sid"]] = pool[item["sid"]]
+          
+          def save():
+              Path("targeted-whale.json").write_text(json.dumps(result, ensure_ascii=False, indent=2))
+          
+          try:
+              client.bind_ip()
+              for gid in goods:
+                  try:
+                      data = client.post(whale.RANK_PATH, {"good_id": gid}).get("data")
+                      if isinstance(data, dict):
+                          data = next((data[k] for k in ("list", "rows", "records", "items") if isinstance(data.get(k), list)), None)
+                      if not isinstance(data, list) or not data:
+                          raise whale.APIError("empty or unexpected rank response")
+                      top = []
+                      for position, row in enumerate(data[:5], 1):
+                          sid = str(whale.pick(row, ("steam_id", "steamid64", "steamid", "steamId"), "")).strip()
+                          if not sid:
+                              continue
+                          name = str(whale.pick(row, ("steam_name", "nickname"), pool.get(sid, {}).get("steam_name", sid)))
+                          task = whale.pick(row, ("task_id", "monitor_id", "id"), pool.get(sid, {}).get("task_id"))
+                          measures = {k: v for k, v in row.items() if any(t in k.lower() for t in ("count", "num", "quantity", "amount", "time")) and isinstance(v, (str, int, float))}
+                          top.append({"rank": position, "sid": sid, "name": name, "measures": measures})
+                          selected[sid] = {"steam_id": sid, "steam_name": name, "task_id": task}
+                      result["rank"][gid] = top
+                      print("TARGET_RANK", gid, json.dumps(top, ensure_ascii=False), flush=True)
+                  except whale.APIError as exc:
+                      result["errors"]["rank:" + gid] = str(exc)
+              save()
+              for sid, account in selected.items():
+                  try:
+                      rows, coverage = whale.fetch_whale(client, account, None, cfg)
+                      result["scan"][sid] = coverage
+                      events = []
+                      for raw in rows:
+                          event = whale.normalize_row(raw, cfg)
+                          if event and event["event_ts"] is not None:
+                              timestamp = datetime.fromtimestamp(event["event_ts"], now.tzinfo)
+                              events.append([event["good_id"], event["item"], timestamp.isoformat(), event["unit_quantity"]])
+                      result["events"][sid] = events
+                  except whale.APIError as exc:
+                      result["errors"][sid] = str(exc)
+                  save()
+              for kind in ("early", "rank"):
+                  grouped = collections.defaultdict(list)
+                  for group, accounts in result[kind].items():
+                      for account in accounts:
+                          for gid, item, day, qty in result["events"].get(account["sid"], []):
+                              if day[:10] >= since:
+                                  grouped[gid or item].append((group, account["sid"], account["name"], item, day, qty))
+                  matches = [rows for rows in grouped.values() if len({row[0] for row in rows}) >= 2 and len({row[1] for row in rows}) >= 2 and any(a[0] != b[0] and a[1] != b[1] for a in rows for b in rows)]
+                  result[kind + "_overlap"] = matches
+                  print("TARGET_OVERLAP", kind, json.dumps(matches, ensure_ascii=False), flush=True)
+          finally:
+              save()
+              print("TARGET_STATUS", json.dumps({"errors": result["errors"], "scans": result["scan"], "early": result["early"]}, ensure_ascii=False), flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-whale
+          path: targeted-whale.json
+          retention-days: 7
