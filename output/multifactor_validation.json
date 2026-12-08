@@ -1,18 +1,19 @@
 {
   "version": "regime-multifactor-v1",
-  "generated_at": "2026-12-07T19:43:00.384958+08:00",
-  "asof": "2026-12-06",
+  "generated_at": "2026-12-08T21:23:15.275998+08:00",
+  "asof": "2026-12-07",
   "items_requested": 773,
   "items_loaded": 724,
-  "rows": 958493,
-  "daily_rows": 614,
+  "rows": 959218,
+  "daily_rows": 626,
   "scoring_pool_status_counts": {
-    "可评分": 614,
+    "可评分": 626,
     "历史不足": 49,
-    "最新日K缺失": 35,
-    "量能条件不足": 38,
+    "最新日K缺失": 31,
+    "量能条件不足": 35,
     "研究品类排除": 43,
-    "低于价格门槛": 37
+    "平价或数据条件不满足": 1,
+    "低于价格门槛": 31
   },
   "failures": [
     {
@@ -24,11 +25,11 @@
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "★ Sport Gloves | Ultra Violent (Field-Tested)",
+      "name": "★ Sport Gloves | Occult (Minimal Wear)",
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "★ Sport Gloves | Occult (Minimal Wear)",
+      "name": "★ Sport Gloves | Ultra Violent (Field-Tested)",
       "error": "Less than 300 valid history rows"
     },
     {
@@ -108,11 +109,11 @@
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "★ Driver Gloves | Brocade Crane (Field-Tested)",
+      "name": "Glock-18 | Fully Tuned (Factory New)",
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "Glock-18 | Fully Tuned (Factory New)",
+      "name": "★ Driver Gloves | Brocade Crane (Field-Tested)",
       "error": "Less than 300 valid history rows"
     },
     {
@@ -176,11 +177,11 @@
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "P250 | Kintsugi (Factory New)",
+      "name": "P90 | Deathgaze (Factory New)",
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "P90 | Deathgaze (Factory New)",
+      "name": "P250 | Kintsugi (Factory New)",
       "error": "Less than 300 valid history rows"
     },
     {
@@ -216,8 +217,8 @@
   "daily_mode": true,
   "validation_asof": "2026-10-22",
   "parameter_search_runs": 0,
-  "calibration_start": "2026-03-11",
-  "validation_start": "2026-09-07",
+  "calibration_start": "2026-03-12",
+  "validation_start": "2026-09-08",
   "profiles": {
     "环境适配": {
       "熊市": [
@@ -309,8 +310,8 @@
     "I3": "强势缩量回踩",
     "I4": "过程结构再启动"
   },
-  "rolling_signal_start": "2026-08-07",
-  "rolling_signal_end": "2026-11-05",
+  "rolling_signal_start": "2026-08-08",
+  "rolling_signal_end": "2026-11-06",
   "total_search_combinations_including_rolling": 0,
   "results": [
     {
