@@ -1,8 +1,8 @@
 {
   "version": "daily-coil-v1",
-  "asof": "2026-12-10",
-  "generated_at": "2026-12-11T01:03:40.204369+08:00",
-  "expected_completed_date": "2026-12-10",
+  "asof": "2026-12-11",
+  "generated_at": "2026-12-12T02:20:26.229692+08:00",
+  "expected_completed_date": "2026-12-11",
   "status": "ok",
   "loaded": 773,
   "requested": 775,
@@ -16,7 +16,7 @@
       "error": "[Errno 2] No such file or directory: '/home/runner/work/fable-ML/fable-ML/research_cache/8244171592052627335.json.gz'"
     }
   ],
-  "daily_rows": 674,
+  "daily_rows": 693,
   "market_ok": false,
   "buy_validated": false,
   "production_scoring_modified": false,
@@ -27,126 +27,126 @@
   "lists": {
     "sequence": [
       {
-        "name": "MP9 | Hydra (Factory New)",
-        "cn": "MP9 | 九头蛇 (崭新出厂)",
-        "close": 265.9,
-        "sequence": 60.46318795656223,
-        "bear_start": 75.99189016972245,
-        "early_coil": 57.53363861209666,
-        "shape_state": "蓄势后量能激活代理",
-        "coverage": 1.0,
-        "penalty": 1.4174454828660403,
-        "reasons": "持续放量20.0分；前期参与代理19.3分；相对同类领先10.0分"
-      },
-      {
-        "name": "★ Hand Wraps | Badlands (Minimal Wear)",
-        "cn": "裹手（★） | 恶土 (略有磨损)",
-        "close": 3180.0,
-        "sequence": 59.068233641028044,
-        "bear_start": 63.41918997307979,
-        "early_coil": 53.0172194267909,
+        "name": "M4A4 | Royal Paladin (Factory New)",
+        "cn": "M4A4 | 皇家圣骑士 (崭新出厂)",
+        "close": 1420.0,
+        "sequence": 61.220166398285265,
+        "bear_start": 72.16247125313674,
+        "early_coil": 56.67425213749751,
         "shape_state": "局部形态，链条未完整",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "持续放量18.7分；前期参与代理14.7分；量价台阶12.3分"
+        "reasons": "持续放量18.6分；前期参与代理17.5分；量价台阶12.4分"
+      },
+      {
+        "name": "Dual Berettas | Anodized Navy (Factory New)",
+        "cn": "双持贝瑞塔 | 深蓝电镀处理 (崭新出厂)",
+        "close": 159.0,
+        "sequence": 58.28224360305739,
+        "bear_start": 71.72384954614327,
+        "early_coil": 50.17154863842984,
+        "shape_state": "局部形态，链条未完整",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "持续放量20.0分；量价台阶14.5分；前期参与代理13.8分"
+      },
+      {
+        "name": "P2000 | Scorpion (Factory New)",
+        "cn": "P2000 | 致命红蝎 (崭新出厂)",
+        "close": 434.5,
+        "sequence": 54.68712290676463,
+        "bear_start": 70.1425067485322,
+        "early_coil": 45.42752024559658,
+        "shape_state": "局部形态，链条未完整",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "持续放量20.0分；量价台阶13.2分；前期参与代理11.5分"
       },
       {
         "name": "★ Hand Wraps | Spruce DDPAT (Field-Tested)",
         "cn": "裹手（★） | 云杉 DDPAT (久经沙场)",
-        "close": 2234.0,
-        "sequence": 58.81095413329075,
-        "bear_start": 69.0531344519991,
-        "early_coil": 52.587595988274735,
+        "close": 2295.0,
+        "sequence": 52.32521229442656,
+        "bear_start": 62.49466505896715,
+        "early_coil": 48.59460446389273,
+        "shape_state": "局部形态，链条未完整",
+        "coverage": 1.0,
+        "penalty": 0.28571428571428437,
+        "reasons": "量价台阶14.9分；持续放量14.0分；前期参与代理13.2分"
+      },
+      {
+        "name": "AK-47 | Baroque Purple (Factory New)",
+        "cn": "AK-47 | 巴洛克之紫 (崭新出厂)",
+        "close": 362.0,
+        "sequence": 52.07184895756554,
+        "bear_start": 69.72068878854708,
+        "early_coil": 44.03976309594626,
         "shape_state": "局部形态，链条未完整",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "持续放量18.0分；量价台阶14.9分；前期参与代理13.3分"
-      },
-      {
-        "name": "P2000 | Pathfinder (Factory New)",
-        "cn": "P2000 | 寻路者 (崭新出厂)",
-        "close": 84.37,
-        "sequence": 57.869706407908794,
-        "bear_start": 34.69684832458329,
-        "early_coil": 70.18383943439127,
-        "shape_state": "蓄势观察代理",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "前期参与代理16.8分；缩量洗盘代理15.6分；支撑与空间15.0分"
-      },
-      {
-        "name": "M4A1-S | Leaded Glass (Factory New)",
-        "cn": "M4A1消音版 | 破碎铅秋 (崭新出厂)",
-        "close": 229.0,
-        "sequence": 57.5242473036242,
-        "bear_start": 70.77133660199881,
-        "early_coil": 51.25848181882202,
-        "shape_state": "局部形态，链条未完整",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "持续放量17.8分；前期参与代理13.7分；量价台阶12.5分"
+        "reasons": "持续放量20.0分；前期参与代理13.7分；相对同类领先10.0分"
       }
     ],
     "early_coil": [
       {
-        "name": "P2000 | Pathfinder (Factory New)",
-        "cn": "P2000 | 寻路者 (崭新出厂)",
-        "close": 84.37,
-        "sequence": 57.869706407908794,
-        "bear_start": 34.69684832458329,
-        "early_coil": 70.18383943439127,
-        "shape_state": "蓄势观察代理",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "前期参与代理16.8分；缩量洗盘代理15.6分；支撑与空间15.0分"
-      },
-      {
         "name": "MP9 | Food Chain (Factory New)",
         "cn": "MP9 | 爆裂食物链 (崭新出厂)",
-        "close": 81.5,
-        "sequence": 52.86038084019528,
-        "bear_start": 36.892012659700896,
-        "early_coil": 58.578696795885165,
+        "close": 83.85,
+        "sequence": 51.14026195866606,
+        "bear_start": 35.38463894774441,
+        "early_coil": 57.16089372957446,
         "shape_state": "蓄势观察代理",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "前期参与代理19.2分；量价台阶10.3分；支撑与空间9.8分"
-      },
-      {
-        "name": "M4A4 | Royal Paladin (Factory New)",
-        "cn": "M4A4 | 皇家圣骑士 (崭新出厂)",
-        "close": 1299.0,
-        "sequence": 56.281273593279366,
-        "bear_start": 59.11541358329299,
-        "early_coil": 58.40510626537033,
-        "shape_state": "局部形态，链条未完整",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "前期参与代理19.3分；量价台阶13.2分；持续放量11.3分"
+        "reasons": "前期参与代理18.6分；支撑与空间10.6分；量价台阶10.2分"
       },
       {
         "name": "Desert Eagle | Sputnik (Factory New)",
         "cn": "沙漠之鹰 | 人造卫星 (崭新出厂)",
-        "close": 58.99,
-        "sequence": 47.57211584962572,
-        "bear_start": 26.818608975455874,
-        "early_coil": 57.90606621738408,
+        "close": 60.65,
+        "sequence": 46.83445497492562,
+        "bear_start": 26.046480722632452,
+        "early_coil": 56.96711805926036,
         "shape_state": "局部形态，链条未完整",
         "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "前期参与代理19.4分；量价台阶14.7分；支撑与空间11.0分"
+        "penalty": 1.3348946135831439,
+        "reasons": "前期参与代理19.0分；量价台阶15.0分；支撑与空间11.6分"
       },
       {
-        "name": "MP7 | Vault Heist (Factory New)",
-        "cn": "MP7 | 金库悍匪 (崭新出厂)",
-        "close": 73.4,
-        "sequence": 54.70516988516251,
-        "bear_start": 41.63151306263275,
-        "early_coil": 57.56321493086124,
+        "name": "M4A4 | Royal Paladin (Factory New)",
+        "cn": "M4A4 | 皇家圣骑士 (崭新出厂)",
+        "close": 1420.0,
+        "sequence": 61.220166398285265,
+        "bear_start": 72.16247125313674,
+        "early_coil": 56.67425213749751,
         "shape_state": "局部形态，链条未完整",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "前期参与代理19.9分；量价台阶14.9分；支撑与空间9.5分"
+        "reasons": "持续放量18.6分；前期参与代理17.5分；量价台阶12.4分"
+      },
+      {
+        "name": "Five-SeveN | Monkey Business (Minimal Wear)",
+        "cn": "FN57 | 耍猴把戏 (略有磨损)",
+        "close": 163.88,
+        "sequence": 46.29373017033095,
+        "bear_start": 26.733243809799774,
+        "early_coil": 56.31179705969736,
+        "shape_state": "局部形态，链条未完整",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "前期参与代理18.2分；量价台阶12.9分；支撑与空间11.5分"
+      },
+      {
+        "name": "FAMAS | Doomkitty (Minimal Wear)",
+        "cn": "法玛斯 | 厄运之喵 (略有磨损)",
+        "close": 63.0,
+        "sequence": 46.885160638151746,
+        "bear_start": 25.759703274705707,
+        "early_coil": 56.29110084690983,
+        "shape_state": "蓄势观察代理",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "前期参与代理15.4分；量价台阶15.0分；支撑与空间9.6分"
       }
     ]
   }
