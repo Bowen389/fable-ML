@@ -1,19 +1,19 @@
 {
   "version": "regime-multifactor-v1",
-  "generated_at": "2026-12-12T02:18:59.437703+08:00",
-  "asof": "2026-12-11",
+  "generated_at": "2026-12-13T01:06:35.648656+08:00",
+  "asof": "2026-12-12",
   "items_requested": 773,
   "items_loaded": 724,
-  "rows": 962082,
-  "daily_rows": 634,
+  "rows": 962849,
+  "daily_rows": 641,
   "scoring_pool_status_counts": {
-    "可评分": 634,
+    "可评分": 641,
+    "量能条件不足": 38,
     "历史不足": 49,
-    "最新日K缺失": 36,
-    "量能条件不足": 34,
+    "最新日K缺失": 23,
     "研究品类排除": 43,
-    "平价或数据条件不满足": 3,
-    "低于价格门槛": 17
+    "平价或数据条件不满足": 2,
+    "低于价格门槛": 20
   },
   "failures": [
     {
@@ -217,8 +217,8 @@
   "daily_mode": true,
   "validation_asof": "2026-10-22",
   "parameter_search_runs": 0,
-  "calibration_start": "2026-03-16",
-  "validation_start": "2026-09-12",
+  "calibration_start": "2026-03-17",
+  "validation_start": "2026-09-13",
   "profiles": {
     "环境适配": {
       "熊市": [
@@ -310,8 +310,8 @@
     "I3": "强势缩量回踩",
     "I4": "过程结构再启动"
   },
-  "rolling_signal_start": "2026-08-12",
-  "rolling_signal_end": "2026-11-10",
+  "rolling_signal_start": "2026-08-13",
+  "rolling_signal_end": "2026-11-11",
   "total_search_combinations_including_rolling": 0,
   "results": [
     {
