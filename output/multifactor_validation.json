@@ -1,16 +1,15 @@
 {
   "version": "regime-multifactor-v1",
-  "generated_at": "2026-12-13T01:06:35.648656+08:00",
+  "generated_at": "2026-12-13T23:57:13.759634+08:00",
   "asof": "2026-12-12",
   "items_requested": 773,
   "items_loaded": 724,
-  "rows": 962849,
-  "daily_rows": 641,
+  "rows": 962872,
+  "daily_rows": 659,
   "scoring_pool_status_counts": {
-    "可评分": 641,
-    "量能条件不足": 38,
+    "可评分": 659,
+    "量能条件不足": 43,
     "历史不足": 49,
-    "最新日K缺失": 23,
     "研究品类排除": 43,
     "平价或数据条件不满足": 2,
     "低于价格门槛": 20
@@ -25,11 +24,11 @@
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "★ Sport Gloves | Occult (Minimal Wear)",
+      "name": "★ Sport Gloves | Ultra Violent (Field-Tested)",
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "★ Sport Gloves | Ultra Violent (Field-Tested)",
+      "name": "★ Sport Gloves | Occult (Minimal Wear)",
       "error": "Less than 300 valid history rows"
     },
     {
@@ -85,11 +84,11 @@
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "★ Sport Gloves | Violet Beadwork (Field-Tested)",
+      "name": "AWP | Queen's Gambit (Factory New)",
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "AWP | Queen's Gambit (Factory New)",
+      "name": "★ Sport Gloves | Violet Beadwork (Field-Tested)",
       "error": "Less than 300 valid history rows"
     },
     {
