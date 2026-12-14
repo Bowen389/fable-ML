@@ -1,113 +1,113 @@
 {
-  "asof": "2026-12-07",
+  "asof": "2026-12-14",
   "status": "observational_only",
   "fee": "sell 1%; buy 0; no slippage",
   "entry": "process: next day open; decision potential: published quote",
   "exit": "entry date + 7/14 calendar days close",
   "results": [
     {
-      "n": 32,
-      "mean": -0.07184033889743788,
-      "median": -0.0740165851499231,
-      "win_rate": 0.15625,
+      "n": 50,
+      "mean": 0.0270770562608401,
+      "median": -0.03850836120401335,
+      "win_rate": 0.38,
       "version": "decision-potential-decision-v1",
       "top": 3,
       "horizon": 7,
+      "expected": 54,
+      "coverage": 0.9259259259259259,
+      "signal_days": 18,
+      "pool_day_equal_mean": 0.007898926453316038
+    },
+    {
+      "n": 32,
+      "mean": 0.06268672111512227,
+      "median": 0.004506526931785437,
+      "win_rate": 0.53125,
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 14,
       "expected": 36,
       "coverage": 0.8888888888888888,
       "signal_days": 12,
-      "pool_day_equal_mean": -0.05411274929596957
+      "pool_day_equal_mean": 0.022279423347842327
     },
     {
-      "n": 23,
-      "mean": 0.02621373125984796,
-      "median": -0.0084723420949393,
-      "win_rate": 0.4782608695652174,
+      "n": 84,
+      "mean": 0.014881791808711234,
+      "median": -0.031758609420319495,
+      "win_rate": 0.38095238095238093,
       "version": "decision-potential-decision-v1",
-      "top": 3,
-      "horizon": 14,
-      "expected": 24,
-      "coverage": 0.9583333333333334,
-      "signal_days": 8,
-      "pool_day_equal_mean": -0.010795557938263697
+      "top": 5,
+      "horizon": 7,
+      "expected": 90,
+      "coverage": 0.9333333333333333,
+      "signal_days": 18,
+      "pool_day_equal_mean": 0.007898926453316038
     },
     {
       "n": 54,
-      "mean": -0.06435633004951843,
-      "median": -0.06640830247515106,
-      "win_rate": 0.2037037037037037,
+      "mean": 0.04065175918971656,
+      "median": -0.0026982662166391558,
+      "win_rate": 0.5,
       "version": "decision-potential-decision-v1",
       "top": 5,
-      "horizon": 7,
+      "horizon": 14,
       "expected": 60,
       "coverage": 0.9,
       "signal_days": 12,
-      "pool_day_equal_mean": -0.05411274929596957
+      "pool_day_equal_mean": 0.022279423347842327
     },
     {
-      "n": 39,
-      "mean": 0.004983257183913356,
-      "median": -0.02384615384615396,
-      "win_rate": 0.38461538461538464,
-      "version": "decision-potential-decision-v1",
-      "top": 5,
-      "horizon": 14,
-      "expected": 40,
-      "coverage": 0.975,
-      "signal_days": 8,
-      "pool_day_equal_mean": -0.010795557938263697
+      "n": 135,
+      "mean": -0.03349066999002252,
+      "median": -0.051830985915493066,
+      "win_rate": 0.2518518518518518,
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 7,
+      "expected": 138,
+      "coverage": 0.9782608695652174,
+      "signal_days": 46,
+      "pool_day_equal_mean": -0.009281900337731512
     },
     {
       "n": 117,
-      "mean": -0.04619548780692841,
-      "median": -0.06005617977528088,
-      "win_rate": 0.21367521367521367,
+      "mean": -0.0476384289074876,
+      "median": -0.06856338028169018,
+      "win_rate": 0.20512820512820512,
       "version": "leader-process-score-v1",
       "top": 3,
-      "horizon": 7,
+      "horizon": 14,
       "expected": 120,
       "coverage": 0.975,
       "signal_days": 40,
-      "pool_day_equal_mean": -0.02852899823436428
+      "pool_day_equal_mean": -0.014025576399195163
     },
     {
-      "n": 96,
-      "mean": -0.05868557386071201,
-      "median": -0.0735600559881025,
-      "win_rate": 0.1875,
-      "version": "leader-process-score-v1",
-      "top": 3,
-      "horizon": 14,
-      "expected": 99,
-      "coverage": 0.9696969696969697,
-      "signal_days": 33,
-      "pool_day_equal_mean": -0.03848834983070503
-    },
-    {
-      "n": 195,
-      "mean": -0.03985748345751575,
-      "median": -0.05292382671480145,
-      "win_rate": 0.20512820512820512,
+      "n": 225,
+      "mean": -0.02897886113634366,
+      "median": -0.04575706940874047,
+      "win_rate": 0.24,
       "version": "leader-process-score-v1",
       "top": 5,
       "horizon": 7,
-      "expected": 200,
-      "coverage": 0.975,
-      "signal_days": 40,
-      "pool_day_equal_mean": -0.02852899823436428
+      "expected": 230,
+      "coverage": 0.9782608695652174,
+      "signal_days": 46,
+      "pool_day_equal_mean": -0.009281900337731512
     },
     {
-      "n": 160,
-      "mean": -0.05248631421651754,
-      "median": -0.07421999387630124,
-      "win_rate": 0.175,
+      "n": 195,
+      "mean": -0.03924429713511033,
+      "median": -0.06584615384615389,
+      "win_rate": 0.21025641025641026,
       "version": "leader-process-score-v1",
       "top": 5,
       "horizon": 14,
-      "expected": 165,
-      "coverage": 0.9696969696969697,
-      "signal_days": 33,
-      "pool_day_equal_mean": -0.03848834983070503
+      "expected": 200,
+      "coverage": 0.975,
+      "signal_days": 40,
+      "pool_day_equal_mean": -0.014025576399195163
     }
   ],
   "details": [
@@ -1162,6 +1162,30 @@
     {
       "signal": "2026-11-26",
       "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "FAMAS | Meltdown (Factory New)",
+      "net": -0.11066140177690031
+    },
+    {
+      "signal": "2026-11-26",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "USP-S | Blueprint (Factory New)",
+      "net": 0.02960000000000007
+    },
+    {
+      "signal": "2026-11-26",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "M4A4 | Hellish (Factory New)",
+      "net": 0.3163128491620113
+    },
+    {
+      "signal": "2026-11-26",
+      "version": "decision-potential-decision-v1",
       "top": 5,
       "horizon": 7,
       "name": "FAMAS | Meltdown (Factory New)",
@@ -1200,6 +1224,46 @@
       "net": -0.10913075661475502
     },
     {
+      "signal": "2026-11-26",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "FAMAS | Meltdown (Factory New)",
+      "net": -0.11066140177690031
+    },
+    {
+      "signal": "2026-11-26",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "USP-S | Blueprint (Factory New)",
+      "net": 0.02960000000000007
+    },
+    {
+      "signal": "2026-11-26",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "M4A4 | Hellish (Factory New)",
+      "net": 0.3163128491620113
+    },
+    {
+      "signal": "2026-11-26",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "USP-S | Pathfinder (Factory New)",
+      "net": 0.08378947368421064
+    },
+    {
+      "signal": "2026-11-26",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "M4A4 | X-Ray (Factory New)",
+      "net": 0.005087301702491942
+    },
+    {
       "signal": "2026-11-27",
       "version": "decision-potential-decision-v1",
       "top": 3,
@@ -1222,6 +1286,30 @@
       "horizon": 7,
       "name": "FAMAS | Meltdown (Factory New)",
       "net": -0.15652
+    },
+    {
+      "signal": "2026-11-27",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "M4A4 | Hellish (Factory New)",
+      "net": 0.38064864864864867
+    },
+    {
+      "signal": "2026-11-27",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "AWP | POP AWP (Factory New)",
+      "net": -0.08392153358058885
+    },
+    {
+      "signal": "2026-11-27",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "FAMAS | Meltdown (Factory New)",
+      "net": -0.013959999999999972
     },
     {
       "signal": "2026-11-27",
@@ -1264,6 +1352,46 @@
       "net": -0.125
     },
     {
+      "signal": "2026-11-27",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "M4A4 | Hellish (Factory New)",
+      "net": 0.38064864864864867
+    },
+    {
+      "signal": "2026-11-27",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "AWP | POP AWP (Factory New)",
+      "net": -0.08392153358058885
+    },
+    {
+      "signal": "2026-11-27",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "FAMAS | Meltdown (Factory New)",
+      "net": -0.013959999999999972
+    },
+    {
+      "signal": "2026-11-27",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "Five-SeveN | Case Hardened (Factory New)",
+      "net": 0.1957099376781486
+    },
+    {
+      "signal": "2026-11-27",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "M4A4 | Bullet Rain (Factory New)",
+      "net": 0.22750000000000004
+    },
+    {
       "signal": "2026-11-28",
       "version": "decision-potential-decision-v1",
       "top": 3,
@@ -1286,6 +1414,30 @@
       "horizon": 7,
       "name": "M4A4 | Hellish (Factory New)",
       "net": 0.08281249999999996
+    },
+    {
+      "signal": "2026-11-28",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "★ Hand Wraps | Spruce DDPAT (Minimal Wear)",
+      "net": 0.04444112372982656
+    },
+    {
+      "signal": "2026-11-28",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "Galil AR | Vandal (Factory New)",
+      "net": 0.3158227848101265
+    },
+    {
+      "signal": "2026-11-28",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "M4A4 | Hellish (Factory New)",
+      "net": 0.5247767857142858
     },
     {
       "signal": "2026-11-28",
@@ -1328,12 +1480,52 @@
       "net": -0.17658349328214973
     },
     {
+      "signal": "2026-11-28",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "★ Hand Wraps | Spruce DDPAT (Minimal Wear)",
+      "net": 0.04444112372982656
+    },
+    {
+      "signal": "2026-11-28",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "Galil AR | Vandal (Factory New)",
+      "net": 0.3158227848101265
+    },
+    {
+      "signal": "2026-11-28",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "M4A4 | Hellish (Factory New)",
+      "net": 0.5247767857142858
+    },
+    {
+      "signal": "2026-11-28",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "★ Moto Gloves | Eclipse (Minimal Wear)",
+      "net": 0.0639169675090252
+    },
+    {
+      "signal": "2026-11-28",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "★ Driver Gloves | Convoy (Minimal Wear)",
+      "net": 0.02178502879078703
+    },
+    {
       "signal": "2026-11-29",
       "version": "decision-potential-decision-v1",
       "top": 3,
       "horizon": 7,
       "name": "Galil AR | Vandal (Factory New)",
-      "net": null
+      "net": -0.1417582417582418
     },
     {
       "signal": "2026-11-29",
@@ -1341,13 +1533,37 @@
       "top": 3,
       "horizon": 7,
       "name": "Tec-9 | Remote Control (Factory New)",
-      "net": null
+      "net": -0.13799325463743672
     },
     {
       "signal": "2026-11-29",
       "version": "decision-potential-decision-v1",
       "top": 3,
       "horizon": 7,
+      "name": "USP-S | Road Rash (Factory New)",
+      "net": 0.19848235294117655
+    },
+    {
+      "signal": "2026-11-29",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "Galil AR | Vandal (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-11-29",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "Tec-9 | Remote Control (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-11-29",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 14,
       "name": "USP-S | Road Rash (Factory New)",
       "net": null
     },
@@ -1357,7 +1573,7 @@
       "top": 5,
       "horizon": 7,
       "name": "Galil AR | Vandal (Factory New)",
-      "net": null
+      "net": -0.1417582417582418
     },
     {
       "signal": "2026-11-29",
@@ -1365,7 +1581,7 @@
       "top": 5,
       "horizon": 7,
       "name": "Tec-9 | Remote Control (Factory New)",
-      "net": null
+      "net": -0.13799325463743672
     },
     {
       "signal": "2026-11-29",
@@ -1373,7 +1589,7 @@
       "top": 5,
       "horizon": 7,
       "name": "USP-S | Road Rash (Factory New)",
-      "net": null
+      "net": 0.19848235294117655
     },
     {
       "signal": "2026-11-29",
@@ -1381,7 +1597,7 @@
       "top": 5,
       "horizon": 7,
       "name": "MP9 | Setting Sun (Factory New)",
-      "net": null
+      "net": -0.029978757302177472
     },
     {
       "signal": "2026-11-29",
@@ -1389,6 +1605,430 @@
       "top": 5,
       "horizon": 7,
       "name": "MAC-10 | Nuclear Garden (Factory New)",
+      "net": -0.12756250000000002
+    },
+    {
+      "signal": "2026-11-29",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "Galil AR | Vandal (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-11-29",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "Tec-9 | Remote Control (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-11-29",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "USP-S | Road Rash (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-11-29",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "MP9 | Setting Sun (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-11-29",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "MAC-10 | Nuclear Garden (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-11-30",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "FAMAS | Afterimage (Factory New)",
+      "net": 0.021122023409121393
+    },
+    {
+      "signal": "2026-11-30",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "Tec-9 | Remote Control (Factory New)",
+      "net": -0.04347826086956519
+    },
+    {
+      "signal": "2026-11-30",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "★ Hand Wraps | Spruce DDPAT (Minimal Wear)",
+      "net": 0.05953522300958736
+    },
+    {
+      "signal": "2026-11-30",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "FAMAS | Afterimage (Factory New)",
+      "net": 0.021122023409121393
+    },
+    {
+      "signal": "2026-11-30",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "Tec-9 | Remote Control (Factory New)",
+      "net": -0.04347826086956519
+    },
+    {
+      "signal": "2026-11-30",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "★ Hand Wraps | Spruce DDPAT (Minimal Wear)",
+      "net": 0.05953522300958736
+    },
+    {
+      "signal": "2026-11-30",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "USP-S | Road Rash (Factory New)",
+      "net": 0.2557592352289908
+    },
+    {
+      "signal": "2026-11-30",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "SSG 08 | Dark Water (Minimal Wear)",
+      "net": -0.1774792292734665
+    },
+    {
+      "signal": "2026-12-02",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "FAMAS | Doomkitty (Minimal Wear)",
+      "net": 0.05164835164835169
+    },
+    {
+      "signal": "2026-12-02",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "M4A4 | Desert-Strike (Factory New)",
+      "net": 0.04225865168539311
+    },
+    {
+      "signal": "2026-12-02",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "MAC-10 | Nuclear Garden (Factory New)",
+      "net": 0.08997393967033673
+    },
+    {
+      "signal": "2026-12-02",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "FAMAS | Doomkitty (Minimal Wear)",
+      "net": 0.05164835164835169
+    },
+    {
+      "signal": "2026-12-02",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "M4A4 | Desert-Strike (Factory New)",
+      "net": 0.04225865168539311
+    },
+    {
+      "signal": "2026-12-02",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "MAC-10 | Nuclear Garden (Factory New)",
+      "net": 0.08997393967033673
+    },
+    {
+      "signal": "2026-12-02",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "MP7 | Powercore (Factory New)",
+      "net": 0.1861666666666666
+    },
+    {
+      "signal": "2026-12-02",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "MP9 | Stained Glass (Factory New)",
+      "net": -0.017857142857142794
+    },
+    {
+      "signal": "2026-12-03",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "FAMAS | Macabre (Factory New)",
+      "net": 0.9744533106960951
+    },
+    {
+      "signal": "2026-12-03",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "Five-SeveN | Case Hardened (Factory New)",
+      "net": 0.35571162790697675
+    },
+    {
+      "signal": "2026-12-03",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "M4A4 | Desert-Strike (Factory New)",
+      "net": 0.07672354948805471
+    },
+    {
+      "signal": "2026-12-03",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "FAMAS | Macabre (Factory New)",
+      "net": 0.9744533106960951
+    },
+    {
+      "signal": "2026-12-03",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "Five-SeveN | Case Hardened (Factory New)",
+      "net": 0.35571162790697675
+    },
+    {
+      "signal": "2026-12-03",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "M4A4 | Desert-Strike (Factory New)",
+      "net": 0.07672354948805471
+    },
+    {
+      "signal": "2026-12-03",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "P2000 | Handgun (Factory New)",
+      "net": 0.0255840821566109
+    },
+    {
+      "signal": "2026-12-03",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "P2000 | Pathfinder (Factory New)",
+      "net": -0.014903880174548911
+    },
+    {
+      "signal": "2026-12-04",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "Five-SeveN | Retrobution (Factory New)",
+      "net": 0.6759842519685038
+    },
+    {
+      "signal": "2026-12-04",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "P2000 | Pathfinder (Factory New)",
+      "net": -0.013740701381508957
+    },
+    {
+      "signal": "2026-12-04",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "★ Moto Gloves | Cool Mint (Minimal Wear)",
+      "net": 0.07608695652173902
+    },
+    {
+      "signal": "2026-12-04",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "Five-SeveN | Retrobution (Factory New)",
+      "net": 0.6759842519685038
+    },
+    {
+      "signal": "2026-12-04",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "P2000 | Pathfinder (Factory New)",
+      "net": -0.013740701381508957
+    },
+    {
+      "signal": "2026-12-04",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "★ Moto Gloves | Cool Mint (Minimal Wear)",
+      "net": 0.07608695652173902
+    },
+    {
+      "signal": "2026-12-04",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "FAMAS | Doomkitty (Minimal Wear)",
+      "net": 0.07534482758620697
+    },
+    {
+      "signal": "2026-12-04",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "AK-47 | Green Laminate (Factory New)",
+      "net": 0.1876271186440679
+    },
+    {
+      "signal": "2026-12-05",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "Five-SeveN | Retrobution (Factory New)",
+      "net": 0.8570063340371155
+    },
+    {
+      "signal": "2026-12-05",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "AK-47 | Safari Mesh (Factory New)",
+      "net": 0.24809677419354847
+    },
+    {
+      "signal": "2026-12-05",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "FAMAS | Night Borre (Factory New)",
+      "net": 0.26263076923076945
+    },
+    {
+      "signal": "2026-12-05",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "Five-SeveN | Retrobution (Factory New)",
+      "net": 0.8570063340371155
+    },
+    {
+      "signal": "2026-12-05",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "AK-47 | Safari Mesh (Factory New)",
+      "net": 0.24809677419354847
+    },
+    {
+      "signal": "2026-12-05",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "FAMAS | Night Borre (Factory New)",
+      "net": 0.26263076923076945
+    },
+    {
+      "signal": "2026-12-05",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "FAMAS | Macabre (Factory New)",
+      "net": 0.45109402882635563
+    },
+    {
+      "signal": "2026-12-05",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "Five-SeveN | Case Hardened (Factory New)",
+      "net": 0.2587742273441591
+    },
+    {
+      "signal": "2026-12-06",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "AUG | Carved Jade (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-12-06",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "Five-SeveN | Retrobution (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-12-06",
+      "version": "decision-potential-decision-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "FAMAS | Macabre (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-12-06",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "AUG | Carved Jade (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-12-06",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "Five-SeveN | Retrobution (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-12-06",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "FAMAS | Macabre (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-12-06",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "Tec-9 | Cracked Opal (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-12-06",
+      "version": "decision-potential-decision-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "AK-47 | Safari Mesh (Factory New)",
       "net": null
     },
     {
@@ -5517,7 +6157,7 @@
       "top": 3,
       "horizon": 14,
       "name": "Galil AR | Crimson Tsunami (Factory New)",
-      "net": null
+      "net": -0.1969733656174334
     },
     {
       "signal": "2026-11-21",
@@ -5525,7 +6165,7 @@
       "top": 3,
       "horizon": 14,
       "name": "Galil AR | Black Sand (Factory New)",
-      "net": null
+      "net": -0.041259460737937514
     },
     {
       "signal": "2026-11-21",
@@ -5533,7 +6173,7 @@
       "top": 3,
       "horizon": 14,
       "name": "M4A4 | Asiimov (Field-Tested)",
-      "net": null
+      "net": 0.10489957139255379
     },
     {
       "signal": "2026-11-21",
@@ -5581,7 +6221,7 @@
       "top": 5,
       "horizon": 14,
       "name": "Galil AR | Crimson Tsunami (Factory New)",
-      "net": null
+      "net": -0.1969733656174334
     },
     {
       "signal": "2026-11-21",
@@ -5589,7 +6229,7 @@
       "top": 5,
       "horizon": 14,
       "name": "Galil AR | Black Sand (Factory New)",
-      "net": null
+      "net": -0.041259460737937514
     },
     {
       "signal": "2026-11-21",
@@ -5597,7 +6237,7 @@
       "top": 5,
       "horizon": 14,
       "name": "M4A4 | Asiimov (Field-Tested)",
-      "net": null
+      "net": 0.10489957139255379
     },
     {
       "signal": "2026-11-21",
@@ -5605,7 +6245,7 @@
       "top": 5,
       "horizon": 14,
       "name": "MP9 | Mount Fuji (Factory New)",
-      "net": null
+      "net": -0.033810126582278555
     },
     {
       "signal": "2026-11-21",
@@ -5613,7 +6253,7 @@
       "top": 5,
       "horizon": 14,
       "name": "FAMAS | Mecha Industries (Factory New)",
-      "net": null
+      "net": -0.17992047713717696
     },
     {
       "signal": "2026-11-22",
@@ -5638,6 +6278,30 @@
       "horizon": 7,
       "name": "M4A4 | Asiimov (Field-Tested)",
       "net": 0.1428193717277486
+    },
+    {
+      "signal": "2026-11-22",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "AUG | Carved Jade (Factory New)",
+      "net": 0.626173285198556
+    },
+    {
+      "signal": "2026-11-22",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "M4A1-S | Fizzy POP (Factory New)",
+      "net": 0.15274430379746828
+    },
+    {
+      "signal": "2026-11-22",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "M4A4 | Asiimov (Field-Tested)",
+      "net": 0.1783246073298428
     },
     {
       "signal": "2026-11-22",
@@ -5680,6 +6344,46 @@
       "net": -0.04575706940874047
     },
     {
+      "signal": "2026-11-22",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "AUG | Carved Jade (Factory New)",
+      "net": 0.626173285198556
+    },
+    {
+      "signal": "2026-11-22",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "M4A1-S | Fizzy POP (Factory New)",
+      "net": 0.15274430379746828
+    },
+    {
+      "signal": "2026-11-22",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "M4A4 | Asiimov (Field-Tested)",
+      "net": 0.1783246073298428
+    },
+    {
+      "signal": "2026-11-22",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "AWP | PAW (Factory New)",
+      "net": -0.11451247165532885
+    },
+    {
+      "signal": "2026-11-22",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "MP9 | Mount Fuji (Factory New)",
+      "net": 0.02664781491002599
+    },
+    {
       "signal": "2026-11-23",
       "version": "leader-process-score-v1",
       "top": 3,
@@ -5702,6 +6406,30 @@
       "horizon": 7,
       "name": "Galil AR | Crimson Tsunami (Factory New)",
       "net": -0.06838461538461527
+    },
+    {
+      "signal": "2026-11-23",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "UMP-45 | Neo-Noir (Factory New)",
+      "net": 0.045714285714285596
+    },
+    {
+      "signal": "2026-11-23",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "FAMAS | Mecha Industries (Factory New)",
+      "net": -0.06400782740433175
+    },
+    {
+      "signal": "2026-11-23",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "Galil AR | Crimson Tsunami (Factory New)",
+      "net": -0.06584615384615389
     },
     {
       "signal": "2026-11-23",
@@ -5744,6 +6472,46 @@
       "net": -0.018115197551778817
     },
     {
+      "signal": "2026-11-23",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "UMP-45 | Neo-Noir (Factory New)",
+      "net": 0.045714285714285596
+    },
+    {
+      "signal": "2026-11-23",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "FAMAS | Mecha Industries (Factory New)",
+      "net": -0.06400782740433175
+    },
+    {
+      "signal": "2026-11-23",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "Galil AR | Crimson Tsunami (Factory New)",
+      "net": -0.06584615384615389
+    },
+    {
+      "signal": "2026-11-23",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "Galil AR | Black Sand (Factory New)",
+      "net": 0.02692365456821011
+    },
+    {
+      "signal": "2026-11-23",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "★ Hydra Gloves | Emerald (Field-Tested)",
+      "net": -0.03807858352915461
+    },
+    {
       "signal": "2026-11-24",
       "version": "leader-process-score-v1",
       "top": 3,
@@ -5766,6 +6534,30 @@
       "horizon": 7,
       "name": "AWP | Fever Dream (Factory New)",
       "net": -0.08063269230769232
+    },
+    {
+      "signal": "2026-11-24",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "Galil AR | Crimson Tsunami (Factory New)",
+      "net": -0.062380952380952426
+    },
+    {
+      "signal": "2026-11-24",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "Galil AR | Black Sand (Factory New)",
+      "net": -0.06180232558139531
+    },
+    {
+      "signal": "2026-11-24",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "AWP | Fever Dream (Factory New)",
+      "net": -0.05283653846153846
     },
     {
       "signal": "2026-11-24",
@@ -5808,6 +6600,46 @@
       "net": -0.03568396226415094
     },
     {
+      "signal": "2026-11-24",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "Galil AR | Crimson Tsunami (Factory New)",
+      "net": -0.062380952380952426
+    },
+    {
+      "signal": "2026-11-24",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "Galil AR | Black Sand (Factory New)",
+      "net": -0.06180232558139531
+    },
+    {
+      "signal": "2026-11-24",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "AWP | Fever Dream (Factory New)",
+      "net": -0.05283653846153846
+    },
+    {
+      "signal": "2026-11-24",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "SG 553 | Pulse (Minimal Wear)",
+      "net": -0.002882150672085082
+    },
+    {
+      "signal": "2026-11-24",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "Galil AR | Dusk Ruins (Factory New)",
+      "net": 0.22349056603773598
+    },
+    {
       "signal": "2026-11-25",
       "version": "leader-process-score-v1",
       "top": 3,
@@ -5830,6 +6662,30 @@
       "horizon": 7,
       "name": "MP9 | Hot Rod (Factory New)",
       "net": -0.020995940959409598
+    },
+    {
+      "signal": "2026-11-25",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "SG 553 | Pulse (Minimal Wear)",
+      "net": -0.04782686567164185
+    },
+    {
+      "signal": "2026-11-25",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "FAMAS | Mecha Industries (Factory New)",
+      "net": -0.20539473684210519
+    },
+    {
+      "signal": "2026-11-25",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "MP9 | Hot Rod (Factory New)",
+      "net": 0.17338745387453858
     },
     {
       "signal": "2026-11-25",
@@ -5872,6 +6728,46 @@
       "net": -0.0644954128440367
     },
     {
+      "signal": "2026-11-25",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "SG 553 | Pulse (Minimal Wear)",
+      "net": -0.04782686567164185
+    },
+    {
+      "signal": "2026-11-25",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "FAMAS | Mecha Industries (Factory New)",
+      "net": -0.20539473684210519
+    },
+    {
+      "signal": "2026-11-25",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "MP9 | Hot Rod (Factory New)",
+      "net": 0.17338745387453858
+    },
+    {
+      "signal": "2026-11-25",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "USP-S | Para Green (Factory New)",
+      "net": 0.22149148936170193
+    },
+    {
+      "signal": "2026-11-25",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "AWP | POP AWP (Factory New)",
+      "net": -0.04633027522935784
+    },
+    {
       "signal": "2026-11-26",
       "version": "leader-process-score-v1",
       "top": 3,
@@ -5894,6 +6790,30 @@
       "horizon": 7,
       "name": "AWP | PAW (Factory New)",
       "net": -0.026545961002785612
+    },
+    {
+      "signal": "2026-11-26",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "SG 553 | Pulse (Minimal Wear)",
+      "net": -0.03777375565610863
+    },
+    {
+      "signal": "2026-11-26",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "FAMAS | Mecha Industries (Factory New)",
+      "net": -0.19121130551816956
+    },
+    {
+      "signal": "2026-11-26",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "AWP | PAW (Factory New)",
+      "net": -0.026821727019498698
     },
     {
       "signal": "2026-11-26",
@@ -5936,6 +6856,46 @@
       "net": -0.005802017838865248
     },
     {
+      "signal": "2026-11-26",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "SG 553 | Pulse (Minimal Wear)",
+      "net": -0.03777375565610863
+    },
+    {
+      "signal": "2026-11-26",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "FAMAS | Mecha Industries (Factory New)",
+      "net": -0.19121130551816956
+    },
+    {
+      "signal": "2026-11-26",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "AWP | PAW (Factory New)",
+      "net": -0.026821727019498698
+    },
+    {
+      "signal": "2026-11-26",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "USP-S | Para Green (Factory New)",
+      "net": 0.22540460251046035
+    },
+    {
+      "signal": "2026-11-26",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "Five-SeveN | Triumvirate (Factory New)",
+      "net": 0.41862845445240526
+    },
+    {
       "signal": "2026-11-27",
       "version": "leader-process-score-v1",
       "top": 3,
@@ -5958,6 +6918,30 @@
       "horizon": 7,
       "name": "Five-SeveN | Boost Protocol (Factory New)",
       "net": -0.11412068965517241
+    },
+    {
+      "signal": "2026-11-27",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "SG 553 | Pulse (Minimal Wear)",
+      "net": -0.023144236572118282
+    },
+    {
+      "signal": "2026-11-27",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "FAMAS | Mecha Industries (Factory New)",
+      "net": -0.13213845099383148
+    },
+    {
+      "signal": "2026-11-27",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "Five-SeveN | Boost Protocol (Factory New)",
+      "net": -0.011706896551724189
     },
     {
       "signal": "2026-11-27",
@@ -6000,12 +6984,52 @@
       "net": -0.11717975109946677
     },
     {
+      "signal": "2026-11-27",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "SG 553 | Pulse (Minimal Wear)",
+      "net": -0.023144236572118282
+    },
+    {
+      "signal": "2026-11-27",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "FAMAS | Mecha Industries (Factory New)",
+      "net": -0.13213845099383148
+    },
+    {
+      "signal": "2026-11-27",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "Five-SeveN | Boost Protocol (Factory New)",
+      "net": -0.011706896551724189
+    },
+    {
+      "signal": "2026-11-27",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "AK-47 | Emerald Pinstripe (Factory New)",
+      "net": 0.003943661971830936
+    },
+    {
+      "signal": "2026-11-27",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "AWP | Fever Dream (Factory New)",
+      "net": -0.045942734163001875
+    },
+    {
       "signal": "2026-11-28",
       "version": "leader-process-score-v1",
       "top": 3,
       "horizon": 7,
       "name": "M4A1-S | Leaded Glass (Factory New)",
-      "net": null
+      "net": -0.02653937947494034
     },
     {
       "signal": "2026-11-28",
@@ -6013,13 +7037,37 @@
       "top": 3,
       "horizon": 7,
       "name": "P2000 | Scorpion (Factory New)",
-      "net": null
+      "net": 0.19532225805134895
     },
     {
       "signal": "2026-11-28",
       "version": "leader-process-score-v1",
       "top": 3,
       "horizon": 7,
+      "name": "AWP | PAW (Factory New)",
+      "net": -0.05382812499999989
+    },
+    {
+      "signal": "2026-11-28",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "M4A1-S | Leaded Glass (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-11-28",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
+      "name": "P2000 | Scorpion (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-11-28",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 14,
       "name": "AWP | PAW (Factory New)",
       "net": null
     },
@@ -6029,7 +7077,7 @@
       "top": 5,
       "horizon": 7,
       "name": "M4A1-S | Leaded Glass (Factory New)",
-      "net": null
+      "net": -0.02653937947494034
     },
     {
       "signal": "2026-11-28",
@@ -6037,7 +7085,7 @@
       "top": 5,
       "horizon": 7,
       "name": "P2000 | Scorpion (Factory New)",
-      "net": null
+      "net": 0.19532225805134895
     },
     {
       "signal": "2026-11-28",
@@ -6045,7 +7093,7 @@
       "top": 5,
       "horizon": 7,
       "name": "AWP | PAW (Factory New)",
-      "net": null
+      "net": -0.05382812499999989
     },
     {
       "signal": "2026-11-28",
@@ -6053,7 +7101,7 @@
       "top": 5,
       "horizon": 7,
       "name": "Five-SeveN | Boost Protocol (Factory New)",
-      "net": null
+      "net": -0.11235593220338991
     },
     {
       "signal": "2026-11-28",
@@ -6061,6 +7109,430 @@
       "top": 5,
       "horizon": 7,
       "name": "SG 553 | Pulse (Minimal Wear)",
+      "net": -0.03959239130434766
+    },
+    {
+      "signal": "2026-11-28",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "M4A1-S | Leaded Glass (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-11-28",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "P2000 | Scorpion (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-11-28",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "AWP | PAW (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-11-28",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "Five-SeveN | Boost Protocol (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-11-28",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 14,
+      "name": "SG 553 | Pulse (Minimal Wear)",
+      "net": null
+    },
+    {
+      "signal": "2026-11-29",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "USP-S | Road Rash (Factory New)",
+      "net": 0.24685303608789688
+    },
+    {
+      "signal": "2026-11-29",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "AWP | Acheron (Factory New)",
+      "net": -0.11263542300669505
+    },
+    {
+      "signal": "2026-11-29",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "AWP | Fever Dream (Factory New)",
+      "net": -0.03838000000000008
+    },
+    {
+      "signal": "2026-11-29",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "USP-S | Road Rash (Factory New)",
+      "net": 0.24685303608789688
+    },
+    {
+      "signal": "2026-11-29",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "AWP | Acheron (Factory New)",
+      "net": -0.11263542300669505
+    },
+    {
+      "signal": "2026-11-29",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "AWP | Fever Dream (Factory New)",
+      "net": -0.03838000000000008
+    },
+    {
+      "signal": "2026-11-29",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "M4A4 | Royal Paladin (Factory New)",
+      "net": -0.002355478260869459
+    },
+    {
+      "signal": "2026-11-29",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "P250 | Undertow (Factory New)",
+      "net": 0.044960285435161174
+    },
+    {
+      "signal": "2026-11-30",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "AWP | Acheron (Factory New)",
+      "net": -0.09041553560242221
+    },
+    {
+      "signal": "2026-11-30",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "M4A4 | Asiimov (Field-Tested)",
+      "net": 0.07014891526192457
+    },
+    {
+      "signal": "2026-11-30",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "SG 553 | Pulse (Minimal Wear)",
+      "net": -0.04113587786259543
+    },
+    {
+      "signal": "2026-11-30",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "AWP | Acheron (Factory New)",
+      "net": -0.09041553560242221
+    },
+    {
+      "signal": "2026-11-30",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "M4A4 | Asiimov (Field-Tested)",
+      "net": 0.07014891526192457
+    },
+    {
+      "signal": "2026-11-30",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "SG 553 | Pulse (Minimal Wear)",
+      "net": -0.04113587786259543
+    },
+    {
+      "signal": "2026-11-30",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "UMP-45 | Blaze (Factory New)",
+      "net": -0.045486956521739064
+    },
+    {
+      "signal": "2026-11-30",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "Five-SeveN | Boost Protocol (Factory New)",
+      "net": -0.04305799648506148
+    },
+    {
+      "signal": "2026-12-02",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "MP9 | Hot Rod (Factory New)",
+      "net": 0.16621801031298356
+    },
+    {
+      "signal": "2026-12-02",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "SG 553 | Pulse (Minimal Wear)",
+      "net": -0.003193749999999995
+    },
+    {
+      "signal": "2026-12-02",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "Glock-18 | Franklin (Factory New)",
+      "net": 0.13433962264150945
+    },
+    {
+      "signal": "2026-12-02",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "MP9 | Hot Rod (Factory New)",
+      "net": 0.16621801031298356
+    },
+    {
+      "signal": "2026-12-02",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "SG 553 | Pulse (Minimal Wear)",
+      "net": -0.003193749999999995
+    },
+    {
+      "signal": "2026-12-02",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "Glock-18 | Franklin (Factory New)",
+      "net": 0.13433962264150945
+    },
+    {
+      "signal": "2026-12-02",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "★ Sport Gloves | Bronze Morph (Minimal Wear)",
+      "net": -0.005025125628140614
+    },
+    {
+      "signal": "2026-12-02",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "Galil AR | Phoenix Blacklight (Factory New)",
+      "net": 0.12124479731864457
+    },
+    {
+      "signal": "2026-12-03",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "Glock-18 | Franklin (Factory New)",
+      "net": 0.09817880794701983
+    },
+    {
+      "signal": "2026-12-03",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "★ Sport Gloves | Bronze Morph (Minimal Wear)",
+      "net": -0.025652335164835227
+    },
+    {
+      "signal": "2026-12-03",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "SG 553 | Cyrex (Factory New)",
+      "net": -0.03171803742726853
+    },
+    {
+      "signal": "2026-12-03",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "Glock-18 | Franklin (Factory New)",
+      "net": 0.09817880794701983
+    },
+    {
+      "signal": "2026-12-03",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "★ Sport Gloves | Bronze Morph (Minimal Wear)",
+      "net": -0.025652335164835227
+    },
+    {
+      "signal": "2026-12-03",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "SG 553 | Cyrex (Factory New)",
+      "net": -0.03171803742726853
+    },
+    {
+      "signal": "2026-12-03",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "MP9 | Hot Rod (Factory New)",
+      "net": 0.18139482816523
+    },
+    {
+      "signal": "2026-12-03",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "M4A1-S | Fizzy POP (Factory New)",
+      "net": 0.021428571428571574
+    },
+    {
+      "signal": "2026-12-04",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "Glock-18 | Franklin (Factory New)",
+      "net": 0.06772753164556966
+    },
+    {
+      "signal": "2026-12-04",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "M4A4 | Poseidon (Factory New)",
+      "net": 0.15511802575107292
+    },
+    {
+      "signal": "2026-12-04",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "MP9 | Hot Rod (Factory New)",
+      "net": 0.17322388059701477
+    },
+    {
+      "signal": "2026-12-04",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "Glock-18 | Franklin (Factory New)",
+      "net": 0.06772753164556966
+    },
+    {
+      "signal": "2026-12-04",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "M4A4 | Poseidon (Factory New)",
+      "net": 0.15511802575107292
+    },
+    {
+      "signal": "2026-12-04",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "MP9 | Hot Rod (Factory New)",
+      "net": 0.17322388059701477
+    },
+    {
+      "signal": "2026-12-04",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "★ Sport Gloves | Bronze Morph (Minimal Wear)",
+      "net": -0.028904358353510795
+    },
+    {
+      "signal": "2026-12-04",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "★ Driver Gloves | Convoy (Field-Tested)",
+      "net": 0.27608365019011405
+    },
+    {
+      "signal": "2026-12-05",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "Desert Eagle | Midnight Storm (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-12-05",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "AK-47 | Fuel Injector (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-12-05",
+      "version": "leader-process-score-v1",
+      "top": 3,
+      "horizon": 7,
+      "name": "Desert Eagle | Sunset Storm 弐 (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-12-05",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "Desert Eagle | Midnight Storm (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-12-05",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "AK-47 | Fuel Injector (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-12-05",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "Desert Eagle | Sunset Storm 弐 (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-12-05",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "MP5-SD | Agent (Factory New)",
+      "net": null
+    },
+    {
+      "signal": "2026-12-05",
+      "version": "leader-process-score-v1",
+      "top": 5,
+      "horizon": 7,
+      "name": "P90 | Trigon (Minimal Wear)",
       "net": null
     }
   ],
