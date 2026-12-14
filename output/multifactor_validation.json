@@ -1,18 +1,19 @@
 {
   "version": "regime-multifactor-v1",
-  "generated_at": "2026-12-13T23:57:13.759634+08:00",
-  "asof": "2026-12-12",
+  "generated_at": "2026-12-15T01:33:08.651309+08:00",
+  "asof": "2026-12-14",
   "items_requested": 773,
   "items_loaded": 724,
-  "rows": 962872,
-  "daily_rows": 659,
+  "rows": 964248,
+  "daily_rows": 622,
   "scoring_pool_status_counts": {
-    "可评分": 659,
-    "量能条件不足": 43,
+    "可评分": 622,
     "历史不足": 49,
+    "最新日K缺失": 36,
+    "量能条件不足": 42,
     "研究品类排除": 43,
     "平价或数据条件不满足": 2,
-    "低于价格门槛": 20
+    "低于价格门槛": 22
   },
   "failures": [
     {
@@ -24,11 +25,11 @@
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "★ Sport Gloves | Ultra Violent (Field-Tested)",
+      "name": "★ Sport Gloves | Occult (Minimal Wear)",
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "★ Sport Gloves | Occult (Minimal Wear)",
+      "name": "★ Sport Gloves | Ultra Violent (Field-Tested)",
       "error": "Less than 300 valid history rows"
     },
     {
@@ -84,11 +85,11 @@
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "AWP | Queen's Gambit (Factory New)",
+      "name": "★ Sport Gloves | Violet Beadwork (Field-Tested)",
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "★ Sport Gloves | Violet Beadwork (Field-Tested)",
+      "name": "AWP | Queen's Gambit (Factory New)",
       "error": "Less than 300 valid history rows"
     },
     {
@@ -216,8 +217,8 @@
   "daily_mode": true,
   "validation_asof": "2026-10-22",
   "parameter_search_runs": 0,
-  "calibration_start": "2026-03-17",
-  "validation_start": "2026-09-13",
+  "calibration_start": "2026-03-19",
+  "validation_start": "2026-09-15",
   "profiles": {
     "环境适配": {
       "熊市": [
@@ -309,8 +310,8 @@
     "I3": "强势缩量回踩",
     "I4": "过程结构再启动"
   },
-  "rolling_signal_start": "2026-08-13",
-  "rolling_signal_end": "2026-11-11",
+  "rolling_signal_start": "2026-08-15",
+  "rolling_signal_end": "2026-11-13",
   "total_search_combinations_including_rolling": 0,
   "results": [
     {
