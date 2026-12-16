@@ -3,13 +3,12 @@
   "asof": "2026-12-15",
   "research_universe_rows": 816,
   "status_counts": {
-    "可评分": 616,
+    "可评分": 654,
     "历史不足": 49,
-    "最新日K缺失": 43,
-    "量能条件不足": 41,
+    "量能条件不足": 42,
     "研究品类排除": 43,
-    "平价或数据条件不满足": 1,
-    "低于价格门槛": 23
+    "平价或数据条件不满足": 2,
+    "低于价格门槛": 26
   },
   "items": [
     {
@@ -1283,17 +1282,21 @@
       "cn": "摩托手套（★） | *嘣！* (久经沙场)",
       "firepulse_id": "7647258798953006198",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-12",
-      "last_close": 3180.0,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 2914.5,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1402,
-        "valid90": 87,
-        "valid20": 17
+        "current_exists": true,
+        "history_count": 1405,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 2914.5,
+        "volume": 94.0,
+        "rv": 2.825870646766169,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -1301,17 +1304,21 @@
       "cn": "AWP | 锦虎 (崭新出厂)",
       "firepulse_id": "4341392277769385152",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-12",
-      "last_close": 3146.0,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 3091.99,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1401,
-        "valid90": 87,
-        "valid20": 17
+        "current_exists": true,
+        "history_count": 1404,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 3091.99,
+        "volume": 66.0,
+        "rv": 2.0952380952380953,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -1319,17 +1326,21 @@
       "cn": "格洛克18型 | 暮光星系 (崭新出厂)",
       "firepulse_id": "1434383242967982928",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-12",
-      "last_close": 4215.0,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 3887.48,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1401,
-        "valid90": 87,
-        "valid20": 17
+        "current_exists": true,
+        "history_count": 1404,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 3887.48,
+        "volume": 39.0,
+        "rv": 1.3222222222222222,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -2604,17 +2615,21 @@
       "cn": "AK-47 | 霓虹革命 (崭新出厂)",
       "firepulse_id": "7622984351908169719",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-12",
-      "last_close": 1320.0,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 1155.0,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1402,
-        "valid90": 87,
-        "valid20": 17
+        "current_exists": true,
+        "history_count": 1405,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 1155.0,
+        "volume": 119.0,
+        "rv": 1.6950904392764856,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -2622,17 +2637,21 @@
       "cn": "驾驶手套（★） | 雪豹 (久经沙场)",
       "firepulse_id": "556654165543985115",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-12",
-      "last_close": 1383.31,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 1375.09,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1402,
-        "valid90": 87,
-        "valid20": 17
+        "current_exists": true,
+        "history_count": 1405,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 1375.09,
+        "volume": 60.0,
+        "rv": 0.9688249400479616,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -2653,17 +2672,21 @@
       "cn": "M4A4 | 皇帝 (崭新出厂)",
       "firepulse_id": "6403983282620502272",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 1376.87,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 1249.0,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1404,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1405,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 1249.0,
+        "volume": 47.0,
+        "rv": 1.2393162393162394,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -3894,17 +3917,21 @@
       "cn": "加利尔AR | 凤凰冥灯 (崭新出厂)",
       "firepulse_id": "2394129738866243563",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-12",
-      "last_close": 860.0,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 840.0,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1401,
-        "valid90": 87,
-        "valid20": 17
+        "current_exists": true,
+        "history_count": 1404,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 840.0,
+        "volume": 84.0,
+        "rv": 2.0888888888888886,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -3912,17 +3939,21 @@
       "cn": "法玛斯 | 奈芙蒂斯之河 (崭新出厂)",
       "firepulse_id": "5318664418102756260",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 804.0,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 744.89,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1298,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1299,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 744.89,
+        "volume": 29.0,
+        "rv": 1.8771929824561402,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -3930,17 +3961,21 @@
       "cn": "M4A1消音版 | 蒸汽波 (崭新出厂)",
       "firepulse_id": "7623124741420754876",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 769.0,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 742.0,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 775,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 776,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 742.0,
+        "volume": 53.0,
+        "rv": 1.082437275985663,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -3948,17 +3983,21 @@
       "cn": "摩托手套（★） | 终点线 (略有磨损)",
       "firepulse_id": "6520063150048134432",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 797.05,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 756.0,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1404,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1405,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 756.0,
+        "volume": 16.0,
+        "rv": 1.0980392156862746,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -5254,17 +5293,21 @@
       "cn": "专业手套（★） | 陆军少尉长官 (久经沙场)",
       "firepulse_id": "673164707318755051",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 450.0,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 460.0,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1403,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1404,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 460.0,
+        "volume": 57.0,
+        "rv": 0.8820512820512821,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -5272,17 +5315,21 @@
       "cn": "USP消音版 | 蓝图 (崭新出厂)",
       "firepulse_id": "6453424254961959333",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 660.0,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 639.5,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1404,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1405,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 639.5,
+        "volume": 12.0,
+        "rv": 1.0370370370370372,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -5303,17 +5350,21 @@
       "cn": "法玛斯 | 冥界之憎 (崭新出厂)",
       "firepulse_id": "3341498963101901358",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 820.0,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 806.0,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1404,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1405,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 806.0,
+        "volume": 119.0,
+        "rv": 1.064896755162242,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -6626,17 +6677,21 @@
       "cn": "摩托手套（★） | 第三特种兵连 (略有磨损)",
       "firepulse_id": "5450477007205777239",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 516.0,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 528.98,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1404,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1405,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 528.98,
+        "volume": 25.0,
+        "rv": 1.049019607843137,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -6644,17 +6699,21 @@
       "cn": "M4A1消音版 | 守护者 (崭新出厂)",
       "firepulse_id": "4605388886781943472",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 312.0,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 298.9,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1404,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1405,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 298.9,
+        "volume": 81.0,
+        "rv": 1.6933333333333334,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -6662,17 +6721,21 @@
       "cn": "沙漠之鹰 | 大佬龙 (崭新出厂)",
       "firepulse_id": "3052205644820456305",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 408.88,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 384.5,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1403,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1404,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 384.5,
+        "volume": 83.0,
+        "rv": 2.1159420289855073,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -6680,17 +6743,21 @@
       "cn": "裹手（★） | 森林色调 (略有磨损)",
       "firepulse_id": "2420441938182419833",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 305.88,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 300.4,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1403,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1404,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 300.4,
+        "volume": 19.0,
+        "rv": 0.7816091954022989,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -8025,17 +8092,21 @@
       "cn": "M4A1消音版 | 毁灭者 2000 (崭新出厂)",
       "firepulse_id": "5306481188328231607",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 218.5,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 208.99,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1404,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1405,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 208.99,
+        "volume": 105.0,
+        "rv": 1.348747591522158,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -8043,17 +8114,21 @@
       "cn": "九头蛇手套（★） | 翡翠色调 (略有磨损)",
       "firepulse_id": "2915330153696249716",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 252.0,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 251.0,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1401,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1402,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 251.0,
+        "volume": 14.0,
+        "rv": 0.6666666666666666,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -8061,17 +8136,21 @@
       "cn": "P90 | 冷血杀手 (崭新出厂)",
       "firepulse_id": "3615396824156451414",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 209.22,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 208.82,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1404,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1405,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 208.82,
+        "volume": 10.0,
+        "rv": 0.8421052631578947,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -8079,17 +8158,21 @@
       "cn": "FN57 | 热火朝天 (崭新出厂)",
       "firepulse_id": "1686307473853227500",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 274.9,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 260.0,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1401,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1402,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 260.0,
+        "volume": 16.0,
+        "rv": 3.4444444444444446,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -9451,17 +9534,21 @@
       "cn": "残酷的达里尔（穷鬼）| 专业人士",
       "firepulse_id": "3149674099895047508",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 152.2,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 149.0,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1396,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1397,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 149.0,
+        "volume": 101.0,
+        "rv": 1.0481283422459893,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -9469,17 +9556,21 @@
       "cn": "法玛斯 | 电子脉冲 (崭新出厂)",
       "firepulse_id": "6172381957816371369",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 189.39,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 178.99,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1404,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1405,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 178.99,
+        "volume": 104.0,
+        "rv": 0.9381818181818182,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -9487,17 +9578,21 @@
       "cn": "精锐捕兽者索尔曼 | 游击队",
       "firepulse_id": "7849747513860052071",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 146.0,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 135.0,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1397,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1398,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 135.0,
+        "volume": 114.0,
+        "rv": 1.0596491228070175,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -9505,17 +9600,21 @@
       "cn": "USP消音版 | 脑洞大开 (崭新出厂)",
       "firepulse_id": "4041538357959687730",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 210.0,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 193.4,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1403,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1404,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 193.4,
+        "volume": 120.0,
+        "rv": 1.282051282051282,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -10891,17 +10990,21 @@
       "cn": "化学防害上尉| 法国宪兵特勤队",
       "firepulse_id": "329550869453367964",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 96.5,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 94.3,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1397,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1398,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 94.3,
+        "volume": 87.0,
+        "rv": 1.1346578366445916,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -10909,17 +11012,23 @@
       "cn": "MP5-SD | 秋季方巾 (崭新出厂)",
       "firepulse_id": "7868319829527037033",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
+      "scoring_status": "平价或数据条件不满足",
       "reasons": [
-        "评分日没有真实有效日K，暂不评分"
+        "近14日平价占比超过50%"
       ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 79.9,
+      "last_bar_date": "2026-12-15",
+      "last_close": 79.89,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1404,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1405,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 79.89,
+        "volume": 1.0,
+        "rv": 0.8888888888888888,
+        "flat_14": 0.6428571428571429,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -10927,17 +11036,21 @@
       "cn": "遗忘者克拉斯沃特 | 游击队",
       "firepulse_id": "2273704737021400557",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 91.57,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 89.0,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1398,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1399,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 89.0,
+        "volume": 37.0,
+        "rv": 0.807909604519774,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -12332,17 +12445,21 @@
       "cn": "UMP-45 | K.O.工厂 (崭新出厂)",
       "firepulse_id": "5938324781685006496",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 73.3,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 72.0,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 603,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 604,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 72.0,
+        "volume": 21.0,
+        "rv": 1.3535353535353534,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -12363,17 +12480,21 @@
       "cn": "SCAR-20 | 大宪章 (崭新出厂)",
       "firepulse_id": "1993489514276669651",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 62.53,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 59.99,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1386,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1387,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 59.99,
+        "volume": 2.0,
+        "rv": 1.0,
+        "flat_14": 0.35714285714285715,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -12381,17 +12502,23 @@
       "cn": "Tec-9 | 锈叶 (崭新出厂)",
       "firepulse_id": "9131104793593093553",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
+      "scoring_status": "量能条件不足",
       "reasons": [
-        "评分日没有真实有效日K，暂不评分"
+        "量能窗口不足或相对量分母无效"
       ],
-      "last_bar_date": "2026-12-14",
+      "last_bar_date": "2026-12-15",
       "last_close": 67.38,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1397,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1398,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 67.38,
+        "volume": 1.0,
+        "rv": null,
+        "flat_14": 0.07142857142857142,
+        "eligible": true,
+        "volume_ok": false
       }
     },
     {
@@ -12399,17 +12526,21 @@
       "cn": "P90 | 攻击向量 (崭新出厂)",
       "firepulse_id": "4197040755894832288",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 81.81,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 76.79,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 775,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 776,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 76.79,
+        "volume": 22.0,
+        "rv": 1.1724137931034482,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -13805,17 +13936,21 @@
       "cn": "M4A1消音版 | 液化 (崭新出厂)",
       "firepulse_id": "6202206683518657542",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 51.56,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 52.0,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 423,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 424,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 52.0,
+        "volume": 73.0,
+        "rv": 1.296,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -13823,17 +13958,21 @@
       "cn": "双持贝瑞塔 | 暗网总机 (崭新出厂)",
       "firepulse_id": "5706074862268065741",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 34.99,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 32.34,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1403,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1404,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 32.34,
+        "volume": 2.0,
+        "rv": 0.9333333333333333,
+        "flat_14": 0.14285714285714285,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -13841,17 +13980,21 @@
       "cn": "生物防害专家 | 特警",
       "firepulse_id": "8115007716632359464",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 53.78,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 51.9,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1396,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1397,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 51.9,
+        "volume": 46.0,
+        "rv": 0.9281045751633987,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -15327,17 +15470,21 @@
       "cn": "AWP | 猫猫狗狗 (崭新出厂)",
       "firepulse_id": "6157226567561727185",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 35.59,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 35.07,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1404,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1405,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 35.07,
+        "volume": 69.0,
+        "rv": 1.0781893004115226,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -15345,17 +15492,21 @@
       "cn": "AUG | 湖怪鸟 (崭新出厂)",
       "firepulse_id": "3209253236059518581",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 58.0,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 52.0,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1404,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1405,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 52.0,
+        "volume": 16.0,
+        "rv": 1.494949494949495,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -15363,17 +15514,21 @@
       "cn": "P2000 | 乳白象牙 (崭新出厂)",
       "firepulse_id": "635992029756947267",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 44.8,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 44.99,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1402,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1403,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 44.99,
+        "volume": 3.0,
+        "rv": 1.0666666666666667,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -15381,17 +15536,21 @@
       "cn": "格洛克18型 | 格林线 (崭新出厂)",
       "firepulse_id": "202257973742428548",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 53.9,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 49.0,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 603,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 604,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 49.0,
+        "volume": 237.0,
+        "rv": 0.8039906103286385,
+        "flat_14": 0.0,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {
@@ -16913,17 +17072,23 @@
       "cn": "德拉戈米尔 | 军刀",
       "firepulse_id": "9013163858592731210",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
+      "scoring_status": "低于价格门槛",
       "reasons": [
-        "评分日没有真实有效日K，暂不评分"
+        "评分日价格低于30元研究门槛"
       ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 26.39,
+      "last_bar_date": "2026-12-15",
+      "last_close": 25.8,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1396,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1397,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 25.8,
+        "volume": 126.0,
+        "rv": 1.0938967136150235,
+        "flat_14": 0.0,
+        "eligible": false,
+        "volume_ok": true
       }
     },
     {
@@ -16931,17 +17096,23 @@
       "cn": "马克西姆斯 | 军刀",
       "firepulse_id": "3102849882599066881",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
+      "scoring_status": "低于价格门槛",
       "reasons": [
-        "评分日没有真实有效日K，暂不评分"
+        "评分日价格低于30元研究门槛"
       ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 25.3,
+      "last_bar_date": "2026-12-15",
+      "last_close": 24.3,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1396,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1397,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 24.3,
+        "volume": 152.0,
+        "rv": 0.9431438127090301,
+        "flat_14": 0.0,
+        "eligible": false,
+        "volume_ok": true
       }
     },
     {
@@ -16949,17 +17120,23 @@
       "cn": "MP5-SD | 探员 (崭新出厂)",
       "firepulse_id": "8967928578382024027",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
+      "scoring_status": "低于价格门槛",
       "reasons": [
-        "评分日没有真实有效日K，暂不评分"
+        "评分日价格低于30元研究门槛"
       ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 29.18,
+      "last_bar_date": "2026-12-15",
+      "last_close": 29.19,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1404,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1405,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 29.19,
+        "volume": 9.0,
+        "rv": 2.444444444444444,
+        "flat_14": 0.07142857142857142,
+        "eligible": false,
+        "volume_ok": true
       }
     },
     {
@@ -16967,17 +17144,21 @@
       "cn": "UMP-45 | 支架 (崭新出厂)",
       "firepulse_id": "3613410602402811804",
       "asof": "2026-12-15",
-      "scoring_status": "最新日K缺失",
-      "reasons": [
-        "评分日没有真实有效日K，暂不评分"
-      ],
-      "last_bar_date": "2026-12-14",
-      "last_close": 31.0,
+      "scoring_status": "可评分",
+      "reasons": [],
+      "last_bar_date": "2026-12-15",
+      "last_close": 30.99,
       "diagnostics": {
-        "current_exists": false,
-        "history_count": 1401,
-        "valid90": 89,
-        "valid20": 19
+        "current_exists": true,
+        "history_count": 1402,
+        "valid90": 90,
+        "valid20": 20,
+        "close": 30.99,
+        "volume": 1.0,
+        "rv": 4.0,
+        "flat_14": 0.07142857142857142,
+        "eligible": true,
+        "volume_ok": true
       }
     },
     {

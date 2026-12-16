@@ -1,19 +1,18 @@
 {
   "version": "regime-multifactor-v1",
-  "generated_at": "2026-12-16T05:49:47.301321+08:00",
+  "generated_at": "2026-12-16T21:30:35.173268+08:00",
   "asof": "2026-12-15",
   "items_requested": 773,
   "items_loaded": 724,
-  "rows": 964989,
-  "daily_rows": 616,
+  "rows": 965044,
+  "daily_rows": 654,
   "scoring_pool_status_counts": {
-    "可评分": 616,
+    "可评分": 654,
     "历史不足": 49,
-    "最新日K缺失": 43,
-    "量能条件不足": 41,
+    "量能条件不足": 42,
     "研究品类排除": 43,
-    "平价或数据条件不满足": 1,
-    "低于价格门槛": 23
+    "平价或数据条件不满足": 2,
+    "低于价格门槛": 26
   },
   "failures": [
     {
@@ -153,11 +152,11 @@
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "★ Specialist Gloves | Chocolate Chesterfield (Field-Tested)",
+      "name": "★ Sport Gloves | Creme Pinstripe (Field-Tested)",
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "★ Sport Gloves | Creme Pinstripe (Field-Tested)",
+      "name": "★ Specialist Gloves | Chocolate Chesterfield (Field-Tested)",
       "error": "Less than 300 valid history rows"
     },
     {
@@ -177,11 +176,11 @@
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "P90 | Deathgaze (Factory New)",
+      "name": "P250 | Kintsugi (Factory New)",
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "P250 | Kintsugi (Factory New)",
+      "name": "P90 | Deathgaze (Factory New)",
       "error": "Less than 300 valid history rows"
     },
     {
