@@ -1,8 +1,8 @@
 {
   "version": "daily-coil-v1",
-  "asof": "2026-12-15",
-  "generated_at": "2026-12-16T21:32:00.093220+08:00",
-  "expected_completed_date": "2026-12-15",
+  "asof": "2026-12-16",
+  "generated_at": "2026-12-17T16:38:28.624076+08:00",
+  "expected_completed_date": "2026-12-16",
   "status": "ok",
   "loaded": 773,
   "requested": 775,
@@ -16,7 +16,7 @@
       "error": "[Errno 2] No such file or directory: '/home/runner/work/fable-ML/fable-ML/research_cache/8244171592052627335.json.gz'"
     }
   ],
-  "daily_rows": 712,
+  "daily_rows": 680,
   "market_ok": false,
   "buy_validated": false,
   "production_scoring_modified": false,
@@ -27,126 +27,126 @@
   "lists": {
     "sequence": [
       {
-        "name": "M4A4 | Eye of Horus (Factory New)",
-        "cn": "M4A4 | 荷鲁斯之眼 (崭新出厂)",
-        "close": 3699.0,
-        "sequence": 58.881624046444166,
-        "bear_start": 49.43165713421135,
-        "early_coil": 58.64896359275318,
+        "name": "★ Driver Gloves | Black Tie (Minimal Wear)",
+        "cn": "驾驶手套（★） | 西装革履 (略有磨损)",
+        "close": 1477.0,
+        "sequence": 61.23445610684834,
+        "bear_start": 56.14274617091729,
+        "early_coil": 61.34953672616251,
         "shape_state": "蓄势观察代理",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "量价台阶15.0分；支撑与空间15.0分；前期参与代理11.5分"
+        "reasons": "支撑与空间14.6分；量价台阶13.0分；前期参与代理11.8分"
       },
       {
-        "name": "Tec-9 | Whiteout (Factory New)",
-        "cn": "Tec-9 | 银装素裹 (崭新出厂)",
-        "close": 979.47,
-        "sequence": 55.83604436401457,
-        "bear_start": 52.60527576825959,
-        "early_coil": 55.747241007056274,
+        "name": "P250 | Mint Kimono (Factory New)",
+        "cn": "P250 | 日式薄荷涂装 (崭新出厂)",
+        "close": 82.0,
+        "sequence": 60.17147225872006,
+        "bear_start": 65.17125064993922,
+        "early_coil": 58.5243174541575,
+        "shape_state": "局部形态，链条未完整",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "前期参与代理17.7分；持续放量14.0分；支撑与空间13.3分"
+      },
+      {
+        "name": "★ Driver Gloves | Garden (Minimal Wear)",
+        "cn": "驾驶手套（★） | 花园 (略有磨损)",
+        "close": 2148.0,
+        "sequence": 59.60018211783326,
+        "bear_start": 55.56321202006511,
+        "early_coil": 57.78796751656701,
         "shape_state": "蓄势后量能激活代理",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "前期参与代理15.6分；支撑与空间15.0分；持续放量13.2分"
+        "reasons": "持续放量12.5分；量价台阶12.2分；支撑与空间11.8分"
       },
       {
-        "name": "USP-S | Para Green (Factory New)",
-        "cn": "USP消音版 | 绿色伞兵 (崭新出厂)",
-        "close": 267.88,
-        "sequence": 53.801110002092734,
-        "bear_start": 43.14303087430085,
-        "early_coil": 56.07313434914754,
+        "name": "M4A1-S | Control Panel (Factory New)",
+        "cn": "M4A1消音版 | 控制台 (崭新出厂)",
+        "close": 904.88,
+        "sequence": 57.58769644571317,
+        "bear_start": 68.57549927015941,
+        "early_coil": 54.942152435508504,
         "shape_state": "局部形态，链条未完整",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "前期参与代理15.1分；量价台阶15.0分；支撑与空间15.0分"
+        "reasons": "前期参与代理14.9分；持续放量14.4分；量价台阶11.0分"
       },
       {
-        "name": "AWP | Silk Tiger (Factory New)",
-        "cn": "AWP | 锦虎 (崭新出厂)",
-        "close": 3091.99,
-        "sequence": 53.35683420856661,
-        "bear_start": 54.63571098855488,
-        "early_coil": 51.886261333503214,
-        "shape_state": "局部形态，链条未完整",
+        "name": "M4A4 | Poseidon (Factory New)",
+        "cn": "M4A4 | 波塞冬 (崭新出厂)",
+        "close": 9796.5,
+        "sequence": 56.50625610354922,
+        "bear_start": 47.39579754108712,
+        "early_coil": 61.821302841460394,
+        "shape_state": "蓄势观察代理",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "支撑与空间13.5分；量价台阶12.3分；前期参与代理11.3分"
-      },
-      {
-        "name": "Desert Eagle | Fennec Fox (Factory New)",
-        "cn": "沙漠之鹰 | 沙漠之狐 (崭新出厂)",
-        "close": 2048.88,
-        "sequence": 53.21189208648731,
-        "bear_start": 52.49660534924543,
-        "early_coil": 52.43966769862885,
-        "shape_state": "局部形态，链条未完整",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "支撑与空间15.0分；前期参与代理12.7分；持续放量10.6分"
+        "reasons": "量价台阶14.4分；支撑与空间12.7分；前期参与代理11.4分"
       }
     ],
     "early_coil": [
       {
-        "name": "M4A4 | Eye of Horus (Factory New)",
-        "cn": "M4A4 | 荷鲁斯之眼 (崭新出厂)",
-        "close": 3699.0,
-        "sequence": 58.881624046444166,
-        "bear_start": 49.43165713421135,
-        "early_coil": 58.64896359275318,
+        "name": "M4A4 | Poseidon (Factory New)",
+        "cn": "M4A4 | 波塞冬 (崭新出厂)",
+        "close": 9796.5,
+        "sequence": 56.50625610354922,
+        "bear_start": 47.39579754108712,
+        "early_coil": 61.821302841460394,
         "shape_state": "蓄势观察代理",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "量价台阶15.0分；支撑与空间15.0分；前期参与代理11.5分"
+        "reasons": "量价台阶14.4分；支撑与空间12.7分；前期参与代理11.4分"
       },
       {
         "name": "Five-SeveN | Monkey Business (Minimal Wear)",
         "cn": "FN57 | 耍猴把戏 (略有磨损)",
-        "close": 167.48,
-        "sequence": 46.978063790568044,
-        "bear_start": 40.84254105804699,
-        "early_coil": 56.85906392837421,
+        "close": 171.9,
+        "sequence": 51.349756961501484,
+        "bear_start": 44.365887815311474,
+        "early_coil": 61.486346295991055,
         "shape_state": "局部形态，链条未完整",
         "coverage": 1.0,
-        "penalty": 7.6780428873452395,
-        "reasons": "前期参与代理19.4分；量价台阶13.5分；支撑与空间11.2分"
+        "penalty": 0.0,
+        "reasons": "前期参与代理19.1分；量价台阶13.5分；支撑与空间10.0分"
       },
       {
         "name": "★ Driver Gloves | Black Tie (Minimal Wear)",
         "cn": "驾驶手套（★） | 西装革履 (略有磨损)",
-        "close": 1468.69,
-        "sequence": 50.32723546352196,
-        "bear_start": 44.838743150159395,
-        "early_coil": 56.5624005589282,
+        "close": 1477.0,
+        "sequence": 61.23445610684834,
+        "bear_start": 56.14274617091729,
+        "early_coil": 61.34953672616251,
         "shape_state": "蓄势观察代理",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "支撑与空间14.9分；前期参与代理11.5分；量价台阶10.1分"
+        "reasons": "支撑与空间14.6分；量价台阶13.0分；前期参与代理11.8分"
+      },
+      {
+        "name": "AK-47 | X-Ray (Factory New)",
+        "cn": "AK-47 | X 射线 (崭新出厂)",
+        "close": 12700.0,
+        "sequence": 54.27094527371558,
+        "bear_start": 46.653409909469914,
+        "early_coil": 60.71063491012653,
+        "shape_state": "蓄势观察代理",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "量价台阶14.9分；支撑与空间12.5分；前期参与代理11.9分"
       },
       {
         "name": "USP-S | Para Green (Factory New)",
         "cn": "USP消音版 | 绿色伞兵 (崭新出厂)",
-        "close": 267.88,
-        "sequence": 53.801110002092734,
-        "bear_start": 43.14303087430085,
-        "early_coil": 56.07313434914754,
+        "close": 273.49,
+        "sequence": 54.51401207167555,
+        "bear_start": 48.682510077585135,
+        "early_coil": 59.76505078161837,
         "shape_state": "局部形态，链条未完整",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "前期参与代理15.1分；量价台阶15.0分；支撑与空间15.0分"
-      },
-      {
-        "name": "Tec-9 | Whiteout (Factory New)",
-        "cn": "Tec-9 | 银装素裹 (崭新出厂)",
-        "close": 979.47,
-        "sequence": 55.83604436401457,
-        "bear_start": 52.60527576825959,
-        "early_coil": 55.747241007056274,
-        "shape_state": "蓄势后量能激活代理",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "前期参与代理15.6分；支撑与空间15.0分；持续放量13.2分"
+        "reasons": "前期参与代理16.0分；量价台阶15.0分；支撑与空间14.6分"
       }
     ]
   }
