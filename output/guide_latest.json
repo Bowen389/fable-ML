@@ -82,9 +82,9 @@
   ],
   "coil_candidates": {
     "version": "daily-coil-v1",
-    "asof": "2026-12-16",
-    "generated_at": "2026-12-17T16:38:28.624076+08:00",
-    "expected_completed_date": "2026-12-16",
+    "asof": "2026-12-17",
+    "generated_at": "2026-12-18T16:25:53.100400+08:00",
+    "expected_completed_date": "2026-12-17",
     "status": "ok",
     "loaded": 773,
     "requested": 775,
@@ -98,7 +98,7 @@
         "error": "[Errno 2] No such file or directory: '/home/runner/work/fable-ML/fable-ML/research_cache/8244171592052627335.json.gz'"
       }
     ],
-    "daily_rows": 680,
+    "daily_rows": 696,
     "market_ok": false,
     "buy_validated": false,
     "production_scoring_modified": false,
@@ -109,126 +109,126 @@
     "lists": {
       "sequence": [
         {
-          "name": "★ Driver Gloves | Black Tie (Minimal Wear)",
-          "cn": "驾驶手套（★） | 西装革履 (略有磨损)",
-          "close": 1477.0,
-          "sequence": 61.23445610684834,
-          "bear_start": 56.14274617091729,
-          "early_coil": 61.34953672616251,
-          "shape_state": "蓄势观察代理",
-          "coverage": 1.0,
-          "penalty": 0.0,
-          "reasons": "支撑与空间14.6分；量价台阶13.0分；前期参与代理11.8分"
-        },
-        {
-          "name": "P250 | Mint Kimono (Factory New)",
-          "cn": "P250 | 日式薄荷涂装 (崭新出厂)",
-          "close": 82.0,
-          "sequence": 60.17147225872006,
-          "bear_start": 65.17125064993922,
-          "early_coil": 58.5243174541575,
-          "shape_state": "局部形态，链条未完整",
-          "coverage": 1.0,
-          "penalty": 0.0,
-          "reasons": "前期参与代理17.7分；持续放量14.0分；支撑与空间13.3分"
-        },
-        {
-          "name": "★ Driver Gloves | Garden (Minimal Wear)",
-          "cn": "驾驶手套（★） | 花园 (略有磨损)",
-          "close": 2148.0,
-          "sequence": 59.60018211783326,
-          "bear_start": 55.56321202006511,
-          "early_coil": 57.78796751656701,
+          "name": "P2000 | Pathfinder (Factory New)",
+          "cn": "P2000 | 寻路者 (崭新出厂)",
+          "close": 87.56,
+          "sequence": 73.40476715070496,
+          "bear_start": 69.40471107166628,
+          "early_coil": 74.0011369175364,
           "shape_state": "蓄势后量能激活代理",
           "coverage": 1.0,
           "penalty": 0.0,
-          "reasons": "持续放量12.5分；量价台阶12.2分；支撑与空间11.8分"
+          "reasons": "缩量洗盘代理17.8分；持续放量13.3分；支撑与空间13.3分"
         },
         {
-          "name": "M4A1-S | Control Panel (Factory New)",
-          "cn": "M4A1消音版 | 控制台 (崭新出厂)",
-          "close": 904.88,
-          "sequence": 57.58769644571317,
-          "bear_start": 68.57549927015941,
-          "early_coil": 54.942152435508504,
-          "shape_state": "局部形态，链条未完整",
+          "name": "SSG 08 | Parallax (Factory New)",
+          "cn": "SSG 08 | 抖枪 (崭新出厂)",
+          "close": 110.0,
+          "sequence": 69.41668533068943,
+          "bear_start": 80.90271411444071,
+          "early_coil": 64.79434290528876,
+          "shape_state": "蓄势后量能激活代理",
           "coverage": 1.0,
           "penalty": 0.0,
-          "reasons": "前期参与代理14.9分；持续放量14.4分；量价台阶11.0分"
+          "reasons": "持续放量17.9分；前期参与代理12.8分；支撑与空间10.2分"
         },
         {
           "name": "M4A4 | Poseidon (Factory New)",
           "cn": "M4A4 | 波塞冬 (崭新出厂)",
-          "close": 9796.5,
-          "sequence": 56.50625610354922,
-          "bear_start": 47.39579754108712,
-          "early_coil": 61.821302841460394,
+          "close": 9888.0,
+          "sequence": 55.81726098230301,
+          "bear_start": 55.2794756859153,
+          "early_coil": 55.40776762560077,
+          "shape_state": "局部形态，链条未完整",
+          "coverage": 1.0,
+          "penalty": 7.333721862023749,
+          "reasons": "前期参与代理14.3分；量价台阶14.1分；支撑与空间12.0分"
+        },
+        {
+          "name": "Dual Berettas | Sweet Little Angels (Factory New)",
+          "cn": "双持贝瑞塔 | 小甜使 (崭新出厂)",
+          "close": 45.4,
+          "sequence": 54.690860198841875,
+          "bear_start": 65.36794814703146,
+          "early_coil": 53.69821245296407,
           "shape_state": "蓄势观察代理",
           "coverage": 1.0,
           "penalty": 0.0,
-          "reasons": "量价台阶14.4分；支撑与空间12.7分；前期参与代理11.4分"
+          "reasons": "前期参与代理12.4分；持续放量11.8分；相对同类领先9.8分"
+        },
+        {
+          "name": "AWP | Desert Hydra (Factory New)",
+          "cn": "AWP | 九头金蛇 (崭新出厂)",
+          "close": 8008.88,
+          "sequence": 54.425459809830706,
+          "bear_start": 38.288199577328285,
+          "early_coil": 62.230249633213674,
+          "shape_state": "蓄势观察代理",
+          "coverage": 1.0,
+          "penalty": 0.0,
+          "reasons": "量价台阶13.8分；前期参与代理13.0分；支撑与空间12.5分"
         }
       ],
       "early_coil": [
         {
-          "name": "M4A4 | Poseidon (Factory New)",
-          "cn": "M4A4 | 波塞冬 (崭新出厂)",
-          "close": 9796.5,
-          "sequence": 56.50625610354922,
-          "bear_start": 47.39579754108712,
-          "early_coil": 61.821302841460394,
+          "name": "P2000 | Pathfinder (Factory New)",
+          "cn": "P2000 | 寻路者 (崭新出厂)",
+          "close": 87.56,
+          "sequence": 73.40476715070496,
+          "bear_start": 69.40471107166628,
+          "early_coil": 74.0011369175364,
+          "shape_state": "蓄势后量能激活代理",
+          "coverage": 1.0,
+          "penalty": 0.0,
+          "reasons": "缩量洗盘代理17.8分；持续放量13.3分；支撑与空间13.3分"
+        },
+        {
+          "name": "SSG 08 | Parallax (Factory New)",
+          "cn": "SSG 08 | 抖枪 (崭新出厂)",
+          "close": 110.0,
+          "sequence": 69.41668533068943,
+          "bear_start": 80.90271411444071,
+          "early_coil": 64.79434290528876,
+          "shape_state": "蓄势后量能激活代理",
+          "coverage": 1.0,
+          "penalty": 0.0,
+          "reasons": "持续放量17.9分；前期参与代理12.8分；支撑与空间10.2分"
+        },
+        {
+          "name": "AWP | Desert Hydra (Factory New)",
+          "cn": "AWP | 九头金蛇 (崭新出厂)",
+          "close": 8008.88,
+          "sequence": 54.425459809830706,
+          "bear_start": 38.288199577328285,
+          "early_coil": 62.230249633213674,
           "shape_state": "蓄势观察代理",
           "coverage": 1.0,
           "penalty": 0.0,
-          "reasons": "量价台阶14.4分；支撑与空间12.7分；前期参与代理11.4分"
+          "reasons": "量价台阶13.8分；前期参与代理13.0分；支撑与空间12.5分"
         },
         {
-          "name": "Five-SeveN | Monkey Business (Minimal Wear)",
-          "cn": "FN57 | 耍猴把戏 (略有磨损)",
-          "close": 171.9,
-          "sequence": 51.349756961501484,
-          "bear_start": 44.365887815311474,
-          "early_coil": 61.486346295991055,
+          "name": "USP-S | Blueprint (Factory New)",
+          "cn": "USP消音版 | 蓝图 (崭新出厂)",
+          "close": 657.98,
+          "sequence": 50.56172648188625,
+          "bear_start": 42.814658266251044,
+          "early_coil": 59.728240368228796,
           "shape_state": "局部形态，链条未完整",
           "coverage": 1.0,
           "penalty": 0.0,
-          "reasons": "前期参与代理19.1分；量价台阶13.5分；支撑与空间10.0分"
+          "reasons": "前期参与代理18.3分；支撑与空间14.3分；量价台阶12.9分"
         },
         {
-          "name": "★ Driver Gloves | Black Tie (Minimal Wear)",
-          "cn": "驾驶手套（★） | 西装革履 (略有磨损)",
-          "close": 1477.0,
-          "sequence": 61.23445610684834,
-          "bear_start": 56.14274617091729,
-          "early_coil": 61.34953672616251,
-          "shape_state": "蓄势观察代理",
-          "coverage": 1.0,
-          "penalty": 0.0,
-          "reasons": "支撑与空间14.6分；量价台阶13.0分；前期参与代理11.8分"
-        },
-        {
-          "name": "AK-47 | X-Ray (Factory New)",
-          "cn": "AK-47 | X 射线 (崭新出厂)",
-          "close": 12700.0,
-          "sequence": 54.27094527371558,
-          "bear_start": 46.653409909469914,
-          "early_coil": 60.71063491012653,
-          "shape_state": "蓄势观察代理",
-          "coverage": 1.0,
-          "penalty": 0.0,
-          "reasons": "量价台阶14.9分；支撑与空间12.5分；前期参与代理11.9分"
-        },
-        {
-          "name": "USP-S | Para Green (Factory New)",
-          "cn": "USP消音版 | 绿色伞兵 (崭新出厂)",
-          "close": 273.49,
-          "sequence": 54.51401207167555,
-          "bear_start": 48.682510077585135,
-          "early_coil": 59.76505078161837,
+          "name": "AK-47 | Panthera onca (Factory New)",
+          "cn": "AK-47 | 美洲豹 (崭新出厂)",
+          "close": 2149.5,
+          "sequence": 54.08403671163083,
+          "bear_start": 51.365554724077214,
+          "early_coil": 59.28230996197049,
           "shape_state": "局部形态，链条未完整",
           "coverage": 1.0,
           "penalty": 0.0,
-          "reasons": "前期参与代理16.0分；量价台阶15.0分；支撑与空间14.6分"
+          "reasons": "前期参与代理15.0分；量价台阶14.6分；支撑与空间8.1分"
         }
       ]
     }
