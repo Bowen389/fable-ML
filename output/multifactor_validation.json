@@ -1,19 +1,19 @@
 {
   "version": "regime-multifactor-v1",
-  "generated_at": "2026-12-18T16:24:27.156963+08:00",
-  "asof": "2026-12-17",
+  "generated_at": "2026-12-19T16:04:38.892529+08:00",
+  "asof": "2026-12-18",
   "items_requested": 773,
   "items_loaded": 724,
-  "rows": 966467,
-  "daily_rows": 641,
+  "rows": 967182,
+  "daily_rows": 639,
   "scoring_pool_status_counts": {
-    "可评分": 641,
+    "可评分": 639,
     "历史不足": 49,
-    "量能条件不足": 37,
-    "最新日K缺失": 25,
+    "量能条件不足": 34,
+    "最新日K缺失": 30,
     "研究品类排除": 43,
-    "平价或数据条件不满足": 1,
-    "低于价格门槛": 20
+    "平价或数据条件不满足": 2,
+    "低于价格门槛": 19
   },
   "failures": [
     {
@@ -177,11 +177,11 @@
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "P90 | Deathgaze (Factory New)",
+      "name": "P250 | Kintsugi (Factory New)",
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "P250 | Kintsugi (Factory New)",
+      "name": "P90 | Deathgaze (Factory New)",
       "error": "Less than 300 valid history rows"
     },
     {
@@ -217,8 +217,8 @@
   "daily_mode": true,
   "validation_asof": "2026-10-22",
   "parameter_search_runs": 0,
-  "calibration_start": "2026-03-22",
-  "validation_start": "2026-09-18",
+  "calibration_start": "2026-03-23",
+  "validation_start": "2026-09-19",
   "profiles": {
     "环境适配": {
       "熊市": [
@@ -310,8 +310,8 @@
     "I3": "强势缩量回踩",
     "I4": "过程结构再启动"
   },
-  "rolling_signal_start": "2026-08-18",
-  "rolling_signal_end": "2026-11-16",
+  "rolling_signal_start": "2026-08-19",
+  "rolling_signal_end": "2026-11-17",
   "total_search_combinations_including_rolling": 0,
   "results": [
     {
