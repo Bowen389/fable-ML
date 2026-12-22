@@ -1,8 +1,8 @@
 {
   "version": "daily-coil-v1",
-  "asof": "2026-12-20",
-  "generated_at": "2026-12-21T17:03:32.835935+08:00",
-  "expected_completed_date": "2026-12-20",
+  "asof": "2026-12-21",
+  "generated_at": "2026-12-22T17:03:37.929700+08:00",
+  "expected_completed_date": "2026-12-21",
   "status": "ok",
   "loaded": 773,
   "requested": 775,
@@ -16,7 +16,7 @@
       "error": "[Errno 2] No such file or directory: '/home/runner/work/fable-ML/fable-ML/research_cache/8244171592052627335.json.gz'"
     }
   ],
-  "daily_rows": 701,
+  "daily_rows": 674,
   "market_ok": true,
   "buy_validated": false,
   "production_scoring_modified": false,
@@ -27,126 +27,126 @@
   "lists": {
     "sequence": [
       {
-        "name": "CZ75-Auto | Xiangliu (Factory New)",
-        "cn": "CZ75自动型 | 相柳 (崭新出厂)",
-        "close": 89.62,
-        "sequence": 63.05968240782481,
-        "bear_start": 65.75511466716691,
-        "early_coil": 55.24395989210868,
-        "shape_state": "蓄势后量能激活代理",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "持续放量18.0分；支撑与空间14.6分；缩量洗盘代理10.5分"
-      },
-      {
-        "name": "AUG | Death by Puppy (Factory New)",
-        "cn": "AUG | 汪之萌杀 (崭新出厂)",
-        "close": 43.26,
-        "sequence": 62.89367481889175,
-        "bear_start": 54.33593235831902,
-        "early_coil": 57.80132345551735,
-        "shape_state": "蓄势后量能激活代理",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "持续放量15.7分；量价台阶14.6分；支撑与空间14.1分"
-      },
-      {
-        "name": "FAMAS | Roll Cage (Factory New)",
-        "cn": "法玛斯 | 防滚架 (崭新出厂)",
-        "close": 749.5,
-        "sequence": 61.1508491342883,
-        "bear_start": 59.17186746134224,
-        "early_coil": 58.87743075157318,
-        "shape_state": "蓄势后量能激活代理",
-        "coverage": 1.0,
-        "penalty": 0.14778325123152583,
-        "reasons": "持续放量13.3分；支撑与空间12.8分；前期参与代理11.3分"
-      },
-      {
-        "name": "M4A1-S | Hyper Beast (Factory New)",
-        "cn": "M4A1消音版 | 暴怒野兽 (崭新出厂)",
-        "close": 1579.5,
-        "sequence": 60.42051280550032,
-        "bear_start": 69.08248156157433,
-        "early_coil": 55.534278923716776,
+        "name": "CZ75-Auto | Syndicate (Factory New)",
+        "cn": "CZ75自动型 | 辛迪加 (崭新出厂)",
+        "close": 92.0,
+        "sequence": 65.57113849220335,
+        "bear_start": 77.63835191355062,
+        "early_coil": 59.38338613688707,
         "shape_state": "局部形态，链条未完整",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "持续放量15.8分；量价台阶14.6分；前期参与代理11.9分"
+        "reasons": "持续放量20.0分；前期参与代理17.6分；量价台阶10.8分"
       },
       {
-        "name": "AWP | Chromatic Aberration (Factory New)",
-        "cn": "AWP | 迷人眼 (崭新出厂)",
-        "close": 427.88,
-        "sequence": 58.128320446440625,
-        "bear_start": 74.7241601545598,
-        "early_coil": 48.19452106526393,
+        "name": "MP7 | Bloodsport (Factory New)",
+        "cn": "MP7 | 血腥运动 (崭新出厂)",
+        "close": 409.5,
+        "sequence": 64.20435094988184,
+        "bear_start": 76.76820103053848,
+        "early_coil": 55.37625033462266,
         "shape_state": "蓄势后量能激活代理",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "持续放量19.8分；量价台阶10.0分；相对同类领先10.0分"
+        "reasons": "持续放量20.0分；量价台阶9.8分；支撑与空间9.0分"
+      },
+      {
+        "name": "AK-47 | Panthera onca (Factory New)",
+        "cn": "AK-47 | 美洲豹 (崭新出厂)",
+        "close": 2607.5,
+        "sequence": 63.1430791202587,
+        "bear_start": 74.07153956012935,
+        "early_coil": 56.671386213756215,
+        "shape_state": "局部形态，链条未完整",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "持续放量20.0分；前期参与代理16.0分；量价台阶15.0分"
+      },
+      {
+        "name": "MP7 | Tall Grass (Factory New)",
+        "cn": "MP7 | 绿野迷踪 (崭新出厂)",
+        "close": 32.09,
+        "sequence": 61.571116746049924,
+        "bear_start": 61.65348778295956,
+        "early_coil": 57.611426914390734,
+        "shape_state": "蓄势后量能激活代理",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "持续放量18.9分；前期参与代理17.2分；支撑与空间10.4分"
+      },
+      {
+        "name": "★ Driver Gloves | Diamondback (Minimal Wear)",
+        "cn": "驾驶手套（★） | 菱背蛇纹 (略有磨损)",
+        "close": 3937.5,
+        "sequence": 59.951657731364335,
+        "bear_start": 72.00284796723943,
+        "early_coil": 53.36866006756881,
+        "shape_state": "局部形态，链条未完整",
+        "coverage": 1.0,
+        "penalty": 1.6732814732497197,
+        "reasons": "持续放量20.0分；前期参与代理14.9分；量价台阶12.8分"
       }
     ],
     "early_coil": [
       {
-        "name": "P250 | Epicenter (Factory New)",
-        "cn": "P250 | 震中 (崭新出厂)",
-        "close": 113.86,
-        "sequence": 56.47393011445146,
-        "bear_start": 57.64777459112861,
-        "early_coil": 61.75727321504688,
+        "name": "MP9 | Pandora's Box (Factory New)",
+        "cn": "MP9 | 潘多拉魔盒 (崭新出厂)",
+        "close": 649.0,
+        "sequence": 57.77143613124841,
+        "bear_start": 40.62998738563512,
+        "early_coil": 66.89419978869181,
+        "shape_state": "蓄势观察代理",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "前期参与代理18.6分；支撑与空间13.7分；量价台阶12.7分"
+      },
+      {
+        "name": "CZ75-Auto | Emerald (Factory New)",
+        "cn": "CZ75自动型 | 翡翠色调 (崭新出厂)",
+        "close": 152.28,
+        "sequence": 52.86203260783806,
+        "bear_start": 36.14845839730587,
+        "early_coil": 63.33906930597301,
         "shape_state": "局部形态，链条未完整",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "前期参与代理19.3分；量价台阶13.8分；支撑与空间8.8分"
+        "reasons": "前期参与代理19.2分；量价台阶15.0分；支撑与空间12.8分"
       },
       {
-        "name": "★ Specialist Gloves | Crimson Kimono (Minimal Wear)",
-        "cn": "专业手套（★） | 深红和服 (略有磨损)",
-        "close": 14333.0,
-        "sequence": 57.01673807939075,
-        "bear_start": 52.80935225087751,
-        "early_coil": 60.59923753541392,
-        "shape_state": "蓄势观察代理",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "前期参与代理14.9分；量价台阶14.0分；支撑与空间8.3分"
-      },
-      {
-        "name": "MP9 | Pandora's Box (Factory New)",
-        "cn": "MP9 | 潘多拉魔盒 (崭新出厂)",
-        "close": 648.0,
-        "sequence": 50.29054258477758,
-        "bear_start": 42.56153014271976,
-        "early_coil": 60.21389382195903,
+        "name": "MAC-10 | Amber Fade (Factory New)",
+        "cn": "MAC-10 | 渐变琥珀 (崭新出厂)",
+        "close": 130.5,
+        "sequence": 49.42477231581696,
+        "bear_start": 32.481943471333835,
+        "early_coil": 61.9753983816703,
         "shape_state": "蓄势观察代理",
         "coverage": 1.0,
         "penalty": 10.0,
-        "reasons": "前期参与代理19.7分；支撑与空间13.7分；量价台阶9.7分"
+        "reasons": "缩量洗盘代理16.8分；前期参与代理16.7分；量价台阶12.9分"
       },
       {
-        "name": "★ Driver Gloves | Garden (Minimal Wear)",
-        "cn": "驾驶手套（★） | 花园 (略有磨损)",
-        "close": 2299.0,
-        "sequence": 57.232391796289605,
-        "bear_start": 60.017056488185176,
-        "early_coil": 60.127934764874986,
+        "name": "Five-SeveN | Monkey Business (Minimal Wear)",
+        "cn": "FN57 | 耍猴把戏 (略有磨损)",
+        "close": 199.5,
+        "sequence": 51.94034678412998,
+        "bear_start": 43.37324806669329,
+        "early_coil": 61.62560746589719,
         "shape_state": "蓄势观察代理",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "前期参与代理13.2分；量价台阶13.0分；相对同类领先8.9分"
+        "reasons": "前期参与代理19.6分；量价台阶14.3分；相对同类领先6.3分"
       },
       {
-        "name": "P2000 | Fire Elemental (Factory New)",
-        "cn": "P2000 | 火灵 (崭新出厂)",
-        "close": 514.0,
-        "sequence": 57.94392889961423,
-        "bear_start": 55.54530149856695,
-        "early_coil": 59.90485324295566,
+        "name": "Glock-18 | Fade (Factory New)",
+        "cn": "格洛克18型 | 渐变之色 (崭新出厂)",
+        "close": 8599.0,
+        "sequence": 51.06939918057026,
+        "bear_start": 39.15289717278288,
+        "early_coil": 60.11119064898752,
         "shape_state": "蓄势观察代理",
         "coverage": 1.0,
-        "penalty": 1.3436006372809506,
-        "reasons": "前期参与代理13.5分；量价台阶12.7分；支撑与空间11.7分"
+        "penalty": 0.0,
+        "reasons": "前期参与代理16.7分；量价台阶12.6分；支撑与空间9.7分"
       }
     ]
   }
