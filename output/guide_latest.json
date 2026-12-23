@@ -82,9 +82,9 @@
   ],
   "coil_candidates": {
     "version": "daily-coil-v1",
-    "asof": "2026-12-21",
-    "generated_at": "2026-12-22T17:03:37.929700+08:00",
-    "expected_completed_date": "2026-12-21",
+    "asof": "2026-12-22",
+    "generated_at": "2026-12-23T17:00:17.474106+08:00",
+    "expected_completed_date": "2026-12-22",
     "status": "ok",
     "loaded": 773,
     "requested": 775,
@@ -98,8 +98,8 @@
         "error": "[Errno 2] No such file or directory: '/home/runner/work/fable-ML/fable-ML/research_cache/8244171592052627335.json.gz'"
       }
     ],
-    "daily_rows": 674,
-    "market_ok": true,
+    "daily_rows": 707,
+    "market_ok": false,
     "buy_validated": false,
     "production_scoring_modified": false,
     "new_requests": 0,
@@ -109,126 +109,126 @@
     "lists": {
       "sequence": [
         {
-          "name": "CZ75-Auto | Syndicate (Factory New)",
-          "cn": "CZ75自动型 | 辛迪加 (崭新出厂)",
-          "close": 92.0,
-          "sequence": 65.57113849220335,
-          "bear_start": 77.63835191355062,
-          "early_coil": 59.38338613688707,
-          "shape_state": "局部形态，链条未完整",
-          "coverage": 1.0,
-          "penalty": 0.0,
-          "reasons": "持续放量20.0分；前期参与代理17.6分；量价台阶10.8分"
-        },
-        {
-          "name": "MP7 | Bloodsport (Factory New)",
-          "cn": "MP7 | 血腥运动 (崭新出厂)",
-          "close": 409.5,
-          "sequence": 64.20435094988184,
-          "bear_start": 76.76820103053848,
-          "early_coil": 55.37625033462266,
+          "name": "USP-S | Royal Blue (Factory New)",
+          "cn": "USP消音版 | 宝蓝之色 (崭新出厂)",
+          "close": 446.93,
+          "sequence": 79.53945016431612,
+          "bear_start": 64.40044898885009,
+          "early_coil": 77.7137678530223,
           "shape_state": "蓄势后量能激活代理",
           "coverage": 1.0,
           "penalty": 0.0,
-          "reasons": "持续放量20.0分；量价台阶9.8分；支撑与空间9.0分"
+          "reasons": "持续放量20.0分；前期参与代理19.9分；量价台阶15.0分"
         },
         {
-          "name": "AK-47 | Panthera onca (Factory New)",
-          "cn": "AK-47 | 美洲豹 (崭新出厂)",
-          "close": 2607.5,
-          "sequence": 63.1430791202587,
-          "bear_start": 74.07153956012935,
-          "early_coil": 56.671386213756215,
-          "shape_state": "局部形态，链条未完整",
-          "coverage": 1.0,
-          "penalty": 0.0,
-          "reasons": "持续放量20.0分；前期参与代理16.0分；量价台阶15.0分"
-        },
-        {
-          "name": "MP7 | Tall Grass (Factory New)",
-          "cn": "MP7 | 绿野迷踪 (崭新出厂)",
-          "close": 32.09,
-          "sequence": 61.571116746049924,
-          "bear_start": 61.65348778295956,
-          "early_coil": 57.611426914390734,
+          "name": "MAC-10 | Gold Brick (Factory New)",
+          "cn": "MAC-10 | 金砖 (崭新出厂)",
+          "close": 360.0,
+          "sequence": 73.10869227560427,
+          "bear_start": 67.61952350149278,
+          "early_coil": 69.30172447795674,
           "shape_state": "蓄势后量能激活代理",
           "coverage": 1.0,
           "penalty": 0.0,
-          "reasons": "持续放量18.9分；前期参与代理17.2分；支撑与空间10.4分"
+          "reasons": "持续放量20.0分；前期参与代理18.5分；量价台阶15.0分"
         },
         {
-          "name": "★ Driver Gloves | Diamondback (Minimal Wear)",
-          "cn": "驾驶手套（★） | 菱背蛇纹 (略有磨损)",
-          "close": 3937.5,
-          "sequence": 59.951657731364335,
-          "bear_start": 72.00284796723943,
-          "early_coil": 53.36866006756881,
-          "shape_state": "局部形态，链条未完整",
-          "coverage": 1.0,
-          "penalty": 1.6732814732497197,
-          "reasons": "持续放量20.0分；前期参与代理14.9分；量价台阶12.8分"
-        }
-      ],
-      "early_coil": [
-        {
-          "name": "MP9 | Pandora's Box (Factory New)",
-          "cn": "MP9 | 潘多拉魔盒 (崭新出厂)",
-          "close": 649.0,
-          "sequence": 57.77143613124841,
-          "bear_start": 40.62998738563512,
-          "early_coil": 66.89419978869181,
-          "shape_state": "蓄势观察代理",
+          "name": "M4A1-S | Bright Water (Minimal Wear)",
+          "cn": "M4A1消音版 | 澄澈之水 (略有磨损)",
+          "close": 261.0,
+          "sequence": 66.99061409500129,
+          "bear_start": 72.18975530961981,
+          "early_coil": 61.42929989739662,
+          "shape_state": "蓄势后量能激活代理",
           "coverage": 1.0,
           "penalty": 0.0,
-          "reasons": "前期参与代理18.6分；支撑与空间13.7分；量价台阶12.7分"
+          "reasons": "持续放量19.6分；前期参与代理15.0分；量价台阶13.0分"
+        },
+        {
+          "name": "AK-47 | X-Ray (Factory New)",
+          "cn": "AK-47 | X 射线 (崭新出厂)",
+          "close": 14399.5,
+          "sequence": 65.17277678347486,
+          "bear_start": 76.95152807239322,
+          "early_coil": 60.239012671884495,
+          "shape_state": "蓄势后量能激活代理",
+          "coverage": 1.0,
+          "penalty": 0.0,
+          "reasons": "持续放量19.6分；前期参与代理15.5分；相对同类领先10.0分"
         },
         {
           "name": "CZ75-Auto | Emerald (Factory New)",
           "cn": "CZ75自动型 | 翡翠色调 (崭新出厂)",
-          "close": 152.28,
-          "sequence": 52.86203260783806,
-          "bear_start": 36.14845839730587,
-          "early_coil": 63.33906930597301,
+          "close": 150.99,
+          "sequence": 63.96030101794665,
+          "bear_start": 48.87164981615804,
+          "early_coil": 67.73568556611261,
+          "shape_state": "蓄势观察代理",
+          "coverage": 1.0,
+          "penalty": 5.20737327188908,
+          "reasons": "前期参与代理19.7分；量价台阶15.0分；支撑与空间13.2分"
+        }
+      ],
+      "early_coil": [
+        {
+          "name": "USP-S | Royal Blue (Factory New)",
+          "cn": "USP消音版 | 宝蓝之色 (崭新出厂)",
+          "close": 446.93,
+          "sequence": 79.53945016431612,
+          "bear_start": 64.40044898885009,
+          "early_coil": 77.7137678530223,
+          "shape_state": "蓄势后量能激活代理",
+          "coverage": 1.0,
+          "penalty": 0.0,
+          "reasons": "持续放量20.0分；前期参与代理19.9分；量价台阶15.0分"
+        },
+        {
+          "name": "MAC-10 | Gold Brick (Factory New)",
+          "cn": "MAC-10 | 金砖 (崭新出厂)",
+          "close": 360.0,
+          "sequence": 73.10869227560427,
+          "bear_start": 67.61952350149278,
+          "early_coil": 69.30172447795674,
+          "shape_state": "蓄势后量能激活代理",
+          "coverage": 1.0,
+          "penalty": 0.0,
+          "reasons": "持续放量20.0分；前期参与代理18.5分；量价台阶15.0分"
+        },
+        {
+          "name": "CZ75-Auto | Emerald (Factory New)",
+          "cn": "CZ75自动型 | 翡翠色调 (崭新出厂)",
+          "close": 150.99,
+          "sequence": 63.96030101794665,
+          "bear_start": 48.87164981615804,
+          "early_coil": 67.73568556611261,
+          "shape_state": "蓄势观察代理",
+          "coverage": 1.0,
+          "penalty": 5.20737327188908,
+          "reasons": "前期参与代理19.7分；量价台阶15.0分；支撑与空间13.2分"
+        },
+        {
+          "name": "MP9 | Pandora's Box (Factory New)",
+          "cn": "MP9 | 潘多拉魔盒 (崭新出厂)",
+          "close": 719.0,
+          "sequence": 62.05929949489487,
+          "bear_start": 52.11399057322535,
+          "early_coil": 63.16110448456752,
           "shape_state": "局部形态，链条未完整",
           "coverage": 1.0,
           "penalty": 0.0,
-          "reasons": "前期参与代理19.2分；量价台阶15.0分；支撑与空间12.8分"
+          "reasons": "前期参与代理18.6分；量价台阶14.9分；持续放量12.1分"
         },
         {
           "name": "MAC-10 | Amber Fade (Factory New)",
           "cn": "MAC-10 | 渐变琥珀 (崭新出厂)",
-          "close": 130.5,
-          "sequence": 49.42477231581696,
-          "bear_start": 32.481943471333835,
-          "early_coil": 61.9753983816703,
+          "close": 130.0,
+          "sequence": 53.858265421930675,
+          "bear_start": 36.47441468089502,
+          "early_coil": 62.026859146752095,
           "shape_state": "蓄势观察代理",
           "coverage": 1.0,
-          "penalty": 10.0,
-          "reasons": "缩量洗盘代理16.8分；前期参与代理16.7分；量价台阶12.9分"
-        },
-        {
-          "name": "Five-SeveN | Monkey Business (Minimal Wear)",
-          "cn": "FN57 | 耍猴把戏 (略有磨损)",
-          "close": 199.5,
-          "sequence": 51.94034678412998,
-          "bear_start": 43.37324806669329,
-          "early_coil": 61.62560746589719,
-          "shape_state": "蓄势观察代理",
-          "coverage": 1.0,
-          "penalty": 0.0,
-          "reasons": "前期参与代理19.6分；量价台阶14.3分；相对同类领先6.3分"
-        },
-        {
-          "name": "Glock-18 | Fade (Factory New)",
-          "cn": "格洛克18型 | 渐变之色 (崭新出厂)",
-          "close": 8599.0,
-          "sequence": 51.06939918057026,
-          "bear_start": 39.15289717278288,
-          "early_coil": 60.11119064898752,
-          "shape_state": "蓄势观察代理",
-          "coverage": 1.0,
-          "penalty": 0.0,
-          "reasons": "前期参与代理16.7分；量价台阶12.6分；支撑与空间9.7分"
+          "penalty": 11.904761904761905,
+          "reasons": "前期参与代理17.9分；缩量洗盘代理16.8分；量价台阶12.8分"
         }
       ]
     }
