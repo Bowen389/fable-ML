@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/astar-radar.yml']
+    paths: ['.github/workflows/astar-radar.yml', 'astar_radar.py']
 permissions:
   contents: read
 concurrency:
