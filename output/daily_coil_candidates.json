@@ -1,8 +1,8 @@
 {
   "version": "daily-coil-v1",
-  "asof": "2026-12-22",
-  "generated_at": "2026-12-23T17:00:17.474106+08:00",
-  "expected_completed_date": "2026-12-22",
+  "asof": "2026-12-23",
+  "generated_at": "2026-12-24T17:01:21.028126+08:00",
+  "expected_completed_date": "2026-12-23",
   "status": "ok",
   "loaded": 773,
   "requested": 775,
@@ -16,8 +16,8 @@
       "error": "[Errno 2] No such file or directory: '/home/runner/work/fable-ML/fable-ML/research_cache/8244171592052627335.json.gz'"
     }
   ],
-  "daily_rows": 707,
-  "market_ok": false,
+  "daily_rows": 725,
+  "market_ok": true,
   "buy_validated": false,
   "production_scoring_modified": false,
   "new_requests": 0,
@@ -27,126 +27,126 @@
   "lists": {
     "sequence": [
       {
+        "name": "MAC-10 | Toybox (Factory New)",
+        "cn": "MAC-10 | 玩具盒子 (崭新出厂)",
+        "close": 303.0,
+        "sequence": 65.70652960402299,
+        "bear_start": 64.92389012755234,
+        "early_coil": 59.36145026300033,
+        "shape_state": "蓄势后量能激活代理",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "持续放量20.0分；缩量洗盘代理14.0分；前期参与代理10.3分"
+      },
+      {
+        "name": "Five-SeveN | Monkey Business (Minimal Wear)",
+        "cn": "FN57 | 耍猴把戏 (略有磨损)",
+        "close": 220.0,
+        "sequence": 65.27699731973851,
+        "bear_start": 71.21319685174194,
+        "early_coil": 63.56713438600272,
+        "shape_state": "局部形态，链条未完整",
+        "coverage": 1.0,
+        "penalty": 2.389210019267823,
+        "reasons": "前期参与代理19.6分；持续放量17.3分；量价台阶15.0分"
+      },
+      {
         "name": "USP-S | Royal Blue (Factory New)",
         "cn": "USP消音版 | 宝蓝之色 (崭新出厂)",
-        "close": 446.93,
-        "sequence": 79.53945016431612,
-        "bear_start": 64.40044898885009,
-        "early_coil": 77.7137678530223,
+        "close": 465.0,
+        "sequence": 64.45492550548926,
+        "bear_start": 59.6204121331643,
+        "early_coil": 61.63895481237727,
         "shape_state": "蓄势后量能激活代理",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "持续放量20.0分；前期参与代理19.9分；量价台阶15.0分"
+        "reasons": "持续放量20.0分；前期参与代理18.7分；缩量洗盘代理11.3分"
       },
       {
-        "name": "MAC-10 | Gold Brick (Factory New)",
-        "cn": "MAC-10 | 金砖 (崭新出厂)",
-        "close": 360.0,
-        "sequence": 73.10869227560427,
-        "bear_start": 67.61952350149278,
-        "early_coil": 69.30172447795674,
+        "name": "★ Hand Wraps | Leather (Minimal Wear)",
+        "cn": "裹手（★） | 皮革 (略有磨损)",
+        "close": 3929.0,
+        "sequence": 63.22452479512916,
+        "bear_start": 62.7720459949892,
+        "early_coil": 56.38817150548215,
+        "shape_state": "局部形态，链条未完整",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "持续放量19.4分；量价台阶13.5分；前期参与代理13.0分"
+      },
+      {
+        "name": "UMP-45 | Fade (Factory New)",
+        "cn": "UMP-45 | 渐变之色 (崭新出厂)",
+        "close": 1194.99,
+        "sequence": 62.977147928813324,
+        "bear_start": 51.99875621577668,
+        "early_coil": 62.11080323693818,
         "shape_state": "蓄势后量能激活代理",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "持续放量20.0分；前期参与代理18.5分；量价台阶15.0分"
-      },
-      {
-        "name": "M4A1-S | Bright Water (Minimal Wear)",
-        "cn": "M4A1消音版 | 澄澈之水 (略有磨损)",
-        "close": 261.0,
-        "sequence": 66.99061409500129,
-        "bear_start": 72.18975530961981,
-        "early_coil": 61.42929989739662,
-        "shape_state": "蓄势后量能激活代理",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "持续放量19.6分；前期参与代理15.0分；量价台阶13.0分"
-      },
-      {
-        "name": "AK-47 | X-Ray (Factory New)",
-        "cn": "AK-47 | X 射线 (崭新出厂)",
-        "close": 14399.5,
-        "sequence": 65.17277678347486,
-        "bear_start": 76.95152807239322,
-        "early_coil": 60.239012671884495,
-        "shape_state": "蓄势后量能激活代理",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "持续放量19.6分；前期参与代理15.5分；相对同类领先10.0分"
-      },
-      {
-        "name": "CZ75-Auto | Emerald (Factory New)",
-        "cn": "CZ75自动型 | 翡翠色调 (崭新出厂)",
-        "close": 150.99,
-        "sequence": 63.96030101794665,
-        "bear_start": 48.87164981615804,
-        "early_coil": 67.73568556611261,
-        "shape_state": "蓄势观察代理",
-        "coverage": 1.0,
-        "penalty": 5.20737327188908,
-        "reasons": "前期参与代理19.7分；量价台阶15.0分；支撑与空间13.2分"
+        "reasons": "前期参与代理17.4分；持续放量15.0分；支撑与空间14.2分"
       }
     ],
     "early_coil": [
       {
-        "name": "USP-S | Royal Blue (Factory New)",
-        "cn": "USP消音版 | 宝蓝之色 (崭新出厂)",
-        "close": 446.93,
-        "sequence": 79.53945016431612,
-        "bear_start": 64.40044898885009,
-        "early_coil": 77.7137678530223,
-        "shape_state": "蓄势后量能激活代理",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "持续放量20.0分；前期参与代理19.9分；量价台阶15.0分"
-      },
-      {
-        "name": "MAC-10 | Gold Brick (Factory New)",
-        "cn": "MAC-10 | 金砖 (崭新出厂)",
-        "close": 360.0,
-        "sequence": 73.10869227560427,
-        "bear_start": 67.61952350149278,
-        "early_coil": 69.30172447795674,
-        "shape_state": "蓄势后量能激活代理",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "持续放量20.0分；前期参与代理18.5分；量价台阶15.0分"
-      },
-      {
         "name": "CZ75-Auto | Emerald (Factory New)",
         "cn": "CZ75自动型 | 翡翠色调 (崭新出厂)",
-        "close": 150.99,
-        "sequence": 63.96030101794665,
-        "bear_start": 48.87164981615804,
-        "early_coil": 67.73568556611261,
+        "close": 152.81,
+        "sequence": 60.347614476780194,
+        "bear_start": 38.73247407987311,
+        "early_coil": 71.23050903126375,
         "shape_state": "蓄势观察代理",
-        "coverage": 1.0,
-        "penalty": 5.20737327188908,
-        "reasons": "前期参与代理19.7分；量价台阶15.0分；支撑与空间13.2分"
-      },
-      {
-        "name": "MP9 | Pandora's Box (Factory New)",
-        "cn": "MP9 | 潘多拉魔盒 (崭新出厂)",
-        "close": 719.0,
-        "sequence": 62.05929949489487,
-        "bear_start": 52.11399057322535,
-        "early_coil": 63.16110448456752,
-        "shape_state": "局部形态，链条未完整",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "前期参与代理18.6分；量价台阶14.9分；持续放量12.1分"
+        "reasons": "前期参与代理19.0分；量价台阶15.0分；支撑与空间14.5分"
       },
       {
-        "name": "MAC-10 | Amber Fade (Factory New)",
-        "cn": "MAC-10 | 渐变琥珀 (崭新出厂)",
-        "close": 130.0,
-        "sequence": 53.858265421930675,
-        "bear_start": 36.47441468089502,
-        "early_coil": 62.026859146752095,
+        "name": "Five-SeveN | Monkey Business (Minimal Wear)",
+        "cn": "FN57 | 耍猴把戏 (略有磨损)",
+        "close": 220.0,
+        "sequence": 65.27699731973851,
+        "bear_start": 71.21319685174194,
+        "early_coil": 63.56713438600272,
+        "shape_state": "局部形态，链条未完整",
+        "coverage": 1.0,
+        "penalty": 2.389210019267823,
+        "reasons": "前期参与代理19.6分；持续放量17.3分；量价台阶15.0分"
+      },
+      {
+        "name": "UMP-45 | Fade (Factory New)",
+        "cn": "UMP-45 | 渐变之色 (崭新出厂)",
+        "close": 1194.99,
+        "sequence": 62.977147928813324,
+        "bear_start": 51.99875621577668,
+        "early_coil": 62.11080323693818,
+        "shape_state": "蓄势后量能激活代理",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "前期参与代理17.4分；持续放量15.0分；支撑与空间14.2分"
+      },
+      {
+        "name": "USP-S | Royal Blue (Factory New)",
+        "cn": "USP消音版 | 宝蓝之色 (崭新出厂)",
+        "close": 465.0,
+        "sequence": 64.45492550548926,
+        "bear_start": 59.6204121331643,
+        "early_coil": 61.63895481237727,
+        "shape_state": "蓄势后量能激活代理",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "持续放量20.0分；前期参与代理18.7分；缩量洗盘代理11.3分"
+      },
+      {
+        "name": "MP9 | Setting Sun (Factory New)",
+        "cn": "MP9 | 落日 (崭新出厂)",
+        "close": 293.0,
+        "sequence": 57.52383411956789,
+        "bear_start": 46.81793803536324,
+        "early_coil": 60.8398477013629,
         "shape_state": "蓄势观察代理",
         "coverage": 1.0,
-        "penalty": 11.904761904761905,
-        "reasons": "前期参与代理17.9分；缩量洗盘代理16.8分；量价台阶12.8分"
+        "penalty": 0.0,
+        "reasons": "前期参与代理16.9分；缩量洗盘代理15.0分；持续放量11.9分"
       }
     ]
   }
