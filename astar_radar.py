@@ -1,7 +1,7 @@
 """实时起爆雷达 • astar开发. Read-only market data, no trades."""
 from pathlib import Path
 import concurrent.futures as cf
-import json, os, time, urllib.request
+import gzip, json, os, time, urllib.request
 import numpy as np
 import pandas as pd
 
@@ -27,7 +27,7 @@ def collect(items,day):
     with cf.ThreadPoolExecutor(5) as workers:
         for item in items:
             pending[workers.submit(fetch,item)]=item['name']
-            time.sleep(.42)
+            time.sleep(1.1)
             for job in list(pending):
                 if not job.done():continue
                 name=pending.pop(job)
@@ -37,7 +37,7 @@ def collect(items,day):
                 except Exception:
                     failures+=1
             if failures>=15 and not rows:
-                raise RuntimeError('Firepulse 连续失败，停止扫描')
+                break
             if len(times)%50==0 and times:print('Firepulse',len(times),'失败',failures,flush=True)
         for job,name in pending.items():
             try:
@@ -45,14 +45,17 @@ def collect(items,day):
                 times[name]=clock()
             except Exception:
                 failures+=1
+    return normalize(rows,day),times
+
+def normalize(rows,day):
     raw=pd.DataFrame(rows,columns=['name','ts','o','c','l','h','v'])
     for col in ['ts','o','c','l','h','v']:raw[col]=pd.to_numeric(raw[col],errors='coerce')
     ts=raw.ts.where(raw.ts<1e12,raw.ts/1000)
     raw['date']=pd.to_datetime(ts,unit='s',utc=True,errors='coerce').dt.tz_convert('Asia/Shanghai').dt.tz_localize(None).dt.normalize()
     raw=raw[(raw.date<=day)&(raw.l>0)&(raw.h>=raw[['o','c']].max(axis=1))&(raw.l<=raw[['o','c']].min(axis=1))&(raw.v>=0)].dropna()
-    return raw,times
+    return raw
 
-def scan(raw,day,quotes):
+def scan(raw,day,quotes,prior_day=None,prepare=False):
     raw=raw[raw.date.between(day-pd.Timedelta(days=250),day)]
     dates=pd.date_range(raw.date.min(),day)
     def panel(key):
@@ -135,6 +138,10 @@ def scan(raw,day,quotes):
      price_peak=np.fmax(price_peak,np.where(active,c.shift(lag).values,0))
      band_peak=np.fmax(band_peak,np.where(active,width.shift(lag).values,0))
     strict=recoil&((loc-latest)>=3)&(price_peak>=peak)&(width.shift()<=.8*band_peak)
+    if prepare:
+        eligible=(c.iloc[-2]>=72)&(vol20.iloc[-1]>=10)
+        focus=strict.iloc[-1]|squeeze.iloc[-2]
+        return list(c.columns[eligible&focus]),reg.iloc[-2]
     vol=vol20
     x={'量比':vr,'涨幅':r,'距高':dist,'量能趋势':v.rolling(3).mean()/vol,'7日涨幅':mom,'3日涨幅':c/c.shift(3)-1,'5日涨幅':c/c.shift(5)-1,'7日波动':r.rolling(7).std(),'前量':vol,'带宽':width,'带宽变化':width-width.shift(5),'中轨距离':c/mid-1,'中轨斜率':mid/mid.shift(5)-1,'强度':mom.sub(mom.median(axis=1),axis=0),'四法':old,'收口':squeeze,'前波':first}
     X=pd.DataFrame({k:x[k].iloc[-1] for k in cfg['cols']},dtype=float)
@@ -144,6 +151,7 @@ def scan(raw,day,quotes):
     X=X.clip(cfg['lo'],cfg['hi'],axis=1)
     scores=((X-cfg['mean'])/cfg['std'])@np.array(cfg['w'])+cfg['bias']
     ranks=scores.rank(ascending=False,method='first').nsmallest(10)
+    if prior_day is not None:ranks=ranks.iloc[:0]
     s=c.copy()*np.nan
     s.loc[day,scores.index]=scores
     x.update({'金叉':gold,'合一':ma,'单针':pin,'吞没':engulf,'中轨放量':boll,'V1':pre,'收盘位置':(c-l)/(h-l).replace(0,np.nan),'下影':(floor-l)/c,'上影':upper/c,'涨量配合':r*vr,'原始分':s})
@@ -154,6 +162,8 @@ def scan(raw,day,quotes):
     fresh=c.iloc[-1].notna()&c.iloc[-2].notna()
     coverage=fresh.sum()/max(1,c.iloc[-2].notna().sum())
     stage=reg.iloc[-1] if coverage>=.85 else ''
+    if prior_day is not None:
+        ranks,selected,stage=prior_day
     result=[]
     for n in c.columns:
         price=c.at[day,n]
@@ -187,7 +197,7 @@ def valid_quote(q,now):
             and pd.notna(at) and at.normalize()==now.normalize()
             and 0<=(now-at).total_seconds()<=1800 and q.get('price',0)>0)
 
-def report(z,stage,coverage,items,times,day,raw,quotes):
+def report(z,stage,coverage,items,times,day,raw,quotes,scope=None):
     out=Path('astar_output')
     out.mkdir(exist_ok=True)
     state=Path('astar_state')
@@ -200,7 +210,9 @@ def report(z,stage,coverage,items,times,day,raw,quotes):
            f'全池 {len(items)} 件 · 成功请求 {len(times)} · 今日K {count} · 昨日有K商品中今日覆盖 {coverage:.1%} · 可用补充挂牌 {len(quotes)}',
            '盘中信号可能撤销。全平台累计量代理 ÷ 前20个完整日成交量中位数，非同时刻量比。报价补充仅作观察。',
            '原榜/精选为日线模型盘中试算，未收盘时排名会变化。偏离按前5日最高收盘计算。无下单。','']
-    if not stage:lines+=['**今日覆盖不足85%或不在三阶段内，以下仅列观察，不登记放量触发。**','']
+    if scope is not None:
+        lines[3]=f'定向刷新 {scope} 件。环境、原榜、精选均取昨日完整日K，未作盘中全市场重排。今日仅核验二波底形、昨日BOLL收口及昨日榜单候选。无今日K的挂牌不核量。'
+    if not stage:lines+=['**环境未放行，仅列观察，不登记触发。**','']
     if not count:lines+=['**接口未返回当日K，无法核验放量。**','']
     log=state/'first.csv'
     events=pd.read_csv(log) if log.exists() else pd.DataFrame()
@@ -231,25 +243,47 @@ def report(z,stage,coverage,items,times,day,raw,quotes):
     if len(events):events.to_csv(out/'first.csv',index=False,encoding='utf-8-sig')
     content='\n'.join(lines)
     (out/'radar.md').write_text(content)
-    print(content[:500])
+    print(content[:1450])
     if os.getenv('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:f.write(content+'\n')
 
 def main():
     items=[i for i in json.loads(Path('firepulse_universe.json').read_text()) if i['id'] and i['name'] not in cfg['exclude']]
     day=clock().normalize()
-    raw,times=collect(items,day)
+    yesterday=day-pd.Timedelta(days=1)
+    rows=[]
+    for item in items:
+        path=Path('research_cache')/(str(item['id'])+'.json.gz')
+        if not path.exists():continue
+        with gzip.open(path) as f:data=json.load(f)['data']
+        rows.extend([[item['name'],*r[:6]] for r in data if isinstance(r,list) and len(r)>=6])
+    hist=normalize(rows,yesterday)
+    prior_day=scope=None
+    if hist[hist.date==yesterday].name.nunique()>=.85*len(items):
+        prev,_,_,_=scan(hist,yesterday,{})
+        ranked=prev.dropna(subset=['原榜']).set_index('name') if len(prev) else pd.DataFrame(columns=['原榜','精选'])
+        focus,stage=scan(hist,day,{},prepare=True)
+        prior_day=(ranked.原榜,ranked.精选,stage)
+        targets=set(focus)|set(ranked.index)
+        scope=len(targets)
+        print('昨日缓存有效，定向扫描',scope,flush=True)
+        live_rows,times=collect([i for i in items if i['name'] in targets],day)
+        raw=pd.concat([hist,live_rows[live_rows.date==day]],ignore_index=True)
+    else:
+        print('昨日缓存不足，按全池模式采集',flush=True)
+        raw,times=collect(items,day)
     if raw.empty or raw[raw.date==day-pd.Timedelta(days=1)].name.nunique()<.85*len(items):
         raise RuntimeError('昨日有效日K不足全池85%，拒绝使用过期数据')
     missing=raw[raw.date==day-pd.Timedelta(days=1)]
     missing=missing[(missing.c>=75)&~missing.name.isin(raw[raw.date==day].name)]
+    if scope is not None:missing=missing[missing.name.isin(targets)]
     quotes={}
     if len(missing) and os.getenv('STEAMDT_API_KEY'):
         from cs2_scorer import live
         q,_=live.fetch_price_batch(missing.name.tolist(),live.get_api_key(),max_seconds=90)
         quotes={n:a for n,a in q.items() if valid_quote(a,clock())}
-    z,stage,coverage,_=scan(raw,day,quotes)
-    report(z,stage,coverage,items,times,day,raw,quotes)
+    z,stage,coverage,_=scan(raw,day,quotes,prior_day)
+    report(z,stage,coverage,items,times,day,raw,quotes,scope)
     if not raw.date.eq(day).any() and not quotes:raise RuntimeError('无当天行情，请检查数据源')
 
 if __name__=='__main__':main()
