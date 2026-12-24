@@ -21,6 +21,11 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install 'numpy>=1.26,<3' 'pandas>=2.2,<3'
+      - uses: actions/cache/restore@v4
+        with:
+          path: research_cache
+          key: firepulse-process-v1-astar-${{ github.run_id }}
+          restore-keys: firepulse-process-v1-
       - uses: actions/cache@v4
         with:
           path: astar_state
