@@ -16,6 +16,167 @@ def _esc(s):
     return str(s).replace("|", "／").replace("\n", " ")
 
 
+def select_top_picks(scored_day, mk_row, max_picks=5):
+    """Distill all tables into a strict, regime-aware Top 3-5 actionable shortlist (>=200 RMB).
+
+    Strictly causal: operates solely on same-day scored_day columns and mk_row.
+    Returns (picks_list, headline_instruction).
+    """
+    reg = str(mk_row["mkt_regime"])
+    if scored_day.empty or "is_wave_pool" not in scored_day.columns:
+        return [], "当日无可用≥200元活跃数据。"
+
+    w = scored_day[scored_day["is_wave_pool"]].copy()
+    if w.empty:
+        return [], "当日无满足流动性要求的≥200元标的。"
+
+    up4_f = float(w["mkt_up4_frac"].iloc[0]) if pd.notna(w["mkt_up4_frac"].iloc[0]) else 0.0
+    is_clx = bool(w["mkt_climax"].iloc[0])
+    mr1 = float(w["mkt_r1_med"].iloc[0]) if pd.notna(w["mkt_r1_med"].iloc[0]) else 0.0
+    breadth_turn = (up4_f >= 0.12) and (mr1 >= 0.01)
+
+    if reg in ("BEAR_DEFENSE", "UNKNOWN") and not breadth_turn:
+        return [], "熊市防御关门（0%新开仓）：所有买点仅作观察，不建议出手。"
+
+    # Exclude sudden >40% 14d news/event gap items from shortlist
+    if "max_r1_14" in w.columns:
+        w = w[w["max_r1_14"].fillna(0) <= C.WAVE_NEWS_SPIKE_CAP].copy()
+    if w.empty:
+        return [], "过滤事件异动后当日无合适标的。"
+
+    # Precompute cross-table membership sets for resonance tagging
+    core_top15 = set(
+        scored_day[scored_day["is_core"] & scored_day["leader_score"].notna()]
+        .sort_values(["leader_score", "score", "name"], ascending=[False, False, True])
+        .head(15)["name"].astype(str)
+    )
+    steady_top15 = set(
+        scored_day[(~scored_day["above_ceiling"]) & (scored_day["not_chasing"])]
+        .sort_values(["score", "pts_pattern", "name"], ascending=[False, False, True])
+        .head(15)["name"].astype(str)
+    )
+
+    def _resonance_info(r):
+        nm = str(r["name"])
+        tags = []
+        if r.get("is_wave_ign"):
+            tags.append(str(r.get("wave_ign_type") or "Day-0首阳"))
+        if r.get("is_wave_pre"):
+            tags.append(f"Day-1潜伏#{int(r['wave_pre_rank'])}" if pd.notna(r.get("wave_pre_rank")) else "Day-1潜伏")
+        if r.get("is_boll_coil_watch"):
+            bw = r.get("boll_bw_prev")
+            p60 = r.get("boll_bw_p60")
+            bw_s = f"{bw*100:.1f}%(p={p60:.2f})" if pd.notna(bw) and pd.notna(p60) else "窄口"
+            tags.append(f"BOLL贴中轨[{bw_s}]")
+        if nm in core_top15:
+            tags.append("核心龙头Top15")
+        if nm in steady_top15:
+            tags.append("稳健低乖离Top15")
+        pat = str(r.get("pattern_text") or "无")
+        if pat != "无":
+            tags.append(f"形态:{pat}")
+        return len(tags), " + ".join(tags)
+
+    picks = []
+    seen = set()
+
+    def _add_row(r, pick_type, advice):
+        nm = str(r["name"])
+        if nm in seen or len(picks) >= max_picks:
+            return
+        seen.add(nm)
+        cnt, reason = _resonance_info(r)
+        picks.append({
+            "row": r,
+            "name": nm,
+            "pick_type": pick_type,
+            "resonance_cnt": cnt,
+            "reason": reason,
+            "advice": advice,
+        })
+
+    def _pref_key(frame, score_col):
+        # Prefer core high-liquidity items & multi-table resonance alongside primary score
+        f = frame.copy()
+        f["_core_b"] = f["is_core"].astype(int)
+        f["_res_b"] = (
+            f["name"].astype(str).isin(core_top15).astype(int)
+            + f["name"].astype(str).isin(steady_top15).astype(int)
+            + (f["pat_cnt"] >= 1).astype(int)
+        )
+        return f.sort_values(["_res_b", "_core_b", score_col, "name"], ascending=[False, False, False, True])
+
+    if is_clx or reg == "OVERHEAT":
+        if is_clx:
+            headline = f"情绪高潮（涨≥4%占{up4_f*100:.1f}%）+ 过热控仓：划掉整张 B 榜禁追首阳，仅轻仓低吸以下多表共振潜伏/BOLL极窄贴中轨标的（≤30%仓）。"
+        else:
+            headline = "大盘过热但单日未高潮：禁追高位连涨首阳，仅轻仓看以下 BOLL收口首阳 / 多表共振低吸标的（≤30%仓）。"
+
+        # 1. If NOT single-day climax, allow fresh BOLL rising mid-band breakout first (max 2)
+        if not is_clx:
+            boll_ign = w[w["is_boll_mid_up"]].sort_values(["wave_ign_score", "name"], ascending=[False, True])
+            for _, r in boll_ign.head(2).iterrows():
+                _add_row(r, str(r["wave_ign_type"]), "轻仓跟进·BOLL低位收口首阳")
+
+        # 2. Multi-table resonant Day-1 pre-ignition pullbacks (highest quality low-risk dips!)
+        pre = w[w["is_wave_pre"]].copy()
+        if not pre.empty:
+            pre_s = _pref_key(pre, "wave_pre_score")
+            # First take those with resonance >= 1 (core/steady/pattern)
+            for _, r in pre_s[pre_s["_res_b"] >= 1].head(3).iterrows():
+                _add_row(r, "🎯多表共振·回踩潜伏", "轻仓低吸·守10日支撑")
+
+        # 3. Tight BOLL rising mid-band coil watch (especially with tight p60 <= 0.30 or pattern)
+        if "is_boll_coil_watch" in w.columns:
+            bw_c = w[w["is_boll_coil_watch"] & ((w["boll_bw_p60"] <= 0.35) | (w["pat_cnt"] >= 1))].sort_values(
+                ["boll_bw_p60", "boll_bw_prev", "name"], ascending=[True, True, True]
+            )
+            for _, r in bw_c.head(2).iterrows():
+                _add_row(r, "⚡BOLL极窄贴中轨", "提前埋伏·等放量首阳点火")
+
+        # 4. Fill remaining slots (up to 5) with clean core steady + pattern items below ceiling, or remaining Day-1 top picks
+        if len(picks) < max_picks:
+            clean_pat = w[(w["is_core"]) & (w["pat_cnt"] >= 1) & (~w["above_ceiling"]) & (w["not_chasing"])].sort_values(
+                ["leader_score", "score", "name"], ascending=[False, False, True]
+            )
+            for _, r in clean_pat.head(max_picks - len(picks)).iterrows():
+                _add_row(r, "🛡️核心大票·低乖离形态", "未超上限·底仓稳健低吸")
+        if len(picks) < max_picks and not pre.empty:
+            for _, r in _pref_key(pre, "wave_pre_score").iterrows():
+                _add_row(r, "Day-1 回踩潜伏", "轻仓低吸观察")
+    else:
+        # Healthy BULL_RIGHT / REPAIR_TRY / early breadth turn (non-climax): offensive wave window OPEN!
+        headline = "健康右侧/修复窗口开放（非高潮）：优先执行以下双共振首阳与主升首阳，搭配回踩潜伏分批建仓。"
+        # 1. Dual resonance BOLL + Wave Ignition (up to 2)
+        dual = w[w["is_wave_ign"] & w["is_boll_mid_up"]].sort_values(["wave_ign_score", "name"], ascending=[False, True])
+        for _, r in dual.head(2).iterrows():
+            _add_row(r, "🔥双共振·BOLL首阳", "最高优先·首阳追击")
+
+        # 2. Top Day-0 W2+ breakout bars (up to 3 total Day-0s)
+        ign_w2 = w[w["is_wave_ign"] & (w["wave_ign_type"] == "W2+_主升首阳")].sort_values(
+            ["wave_ign_score", "name"], ascending=[False, True]
+        )
+        for _, r in ign_w2.head(3).iterrows():
+            if len(picks) >= 3:
+                break
+            _add_row(r, "🚀W2+主升首阳", "放量首日·顺势追击")
+
+        # 3. Remaining Day-0 BOLL or W1 breakouts (1 slot)
+        ign_other = w[w["is_wave_ign"]].sort_values(["wave_ign_score", "name"], ascending=[False, True])
+        for _, r in ign_other.head(2).iterrows():
+            if len(picks) >= 4:
+                break
+            _add_row(r, str(r["wave_ign_type"]), "首阳点火·择优跟进")
+
+        # 4. Fill remaining slots with top resonant Day-1 pre-ignition pullbacks
+        pre = w[w["is_wave_pre"]].copy()
+        if not pre.empty and len(picks) < max_picks:
+            for _, r in _pref_key(pre, "wave_pre_score").iterrows():
+                _add_row(r, "🎯起爆前夜·回踩潜伏", "低吸埋伏·等次日点火")
+
+    return picks, headline
+
+
 def build_daily_report(scored_day, mk_row, asof_date, cn_map=None, live_meta=None):
     """Render concise, actionable Chinese Markdown daily (or live intraday) scoring report."""
     cn_map = cn_map or {}
@@ -45,6 +206,37 @@ def build_daily_report(scored_day, mk_row, asof_date, cn_map=None, live_meta=Non
             f"版本：**{C.EDITION}** (`{C.VERSION}`) ｜ 严格因果（仅用 `{dstr}` 及以前完整日 K）｜ 可评分活跃饰品：**{len(scored_day)}** 件（近14日平价≤35%、价格≥20元）。",
             "",
         ]
+
+    def _display_name(nm):
+        return cn_map.get(str(nm), str(nm))
+
+    # Section 0: 30-Second Actionable Top 3-5 Shortlist (right at the top!)
+    top_picks, pick_headline = select_top_picks(scored_day, mk_row, max_picks=5)
+    L += [
+        "## 零、今日 30 秒精选行动清单（自动交叉筛选，仅看这 3～5 只）",
+        "",
+        f"> **今日结论**：{pick_headline}",
+        "",
+    ]
+    if not top_picks:
+        L.append("_今日无建议新开仓标的，下方各表仅作观察参考。_")
+    else:
+        L += [
+            "| 序号 | 买点类型 | 饰品（≥200元） | 现价 | 参考上限 | 止损参考 | 共振依据（命中哪些表/形态） | 操作建议 |"
+            + (" 在售数 |" if is_live else ""),
+            "|---:|---|---|---:|---:|---:|---|---|" + ("---:|" if is_live else ""),
+        ]
+        for idx, p in enumerate(top_picks, 1):
+            r = p["row"]
+            extra = ""
+            if is_live:
+                sc_v = f"{int(r['live_sell_count'])}" if pd.notna(r.get("live_sell_count")) else "—"
+                extra = f" {sc_v} |"
+            L.append(
+                f"| **{idx}** | {p['pick_type']} | **{_esc(_display_name(r['name']))}** | {r['close']:.1f} | "
+                f"{r['entry_ceiling']:.1f} | {r['stop_ref']:.1f} | {_esc(p['reason'])} | {p['advice']} |{extra}"
+            )
+    L.append("")
 
     L += [
         "## 一、大盘环境闸门（能不能买、控多大仓）",
@@ -82,9 +274,6 @@ def build_daily_report(scored_day, mk_row, asof_date, cn_map=None, live_meta=Non
         " · ".join(f"{k}：{v}件" for k, v in action_counts.items()),
         "",
     ]
-
-    def _display_name(nm):
-        return cn_map.get(str(nm), str(nm))
 
     # Section 1.5 (Track W): >=200 RMB Wave-Ignition Dual Radar (Day -1 Pre-Ignition & Day 0 Breakout)
     w_pool = scored_day[scored_day["is_wave_pool"]].copy() if "is_wave_pool" in scored_day.columns else pd.DataFrame()
@@ -295,38 +484,15 @@ def build_short_summary(scored_day, mk_row, asof_date, cn_map=None, live_meta=No
     ]
     if pd.notna(mk_row.get("broad_close")):
         lines.append(f"SteamDT大盘：{mk_row['broad_close']:.2f}（MA120 {mk_row['broad_ma120']:.2f}）")
-    if "is_wave_pool" in scored_day.columns:
-        wp = scored_day[scored_day["is_wave_pool"]]
-        w_pre = wp[wp["is_wave_pre"]].sort_values(["wave_pre_score", "name"], ascending=[False, True])
-        if len(w_pre):
-            lines.append("≥200元起爆前夜潜伏 Top5（Day-1）：")
-            for i, (_, r) in enumerate(w_pre.head(5).iterrows(), 1):
-                nm = cn_map.get(str(r["name"]), str(r["name"]))
-                lines.append(f"{i}. [{r['wave_pre_score']:.0f}] {nm} 收{r['close']:.0f} (1d{_pct(r['r_1'])}, RS14{_pct(r['rs_14'])})")
-        w_ign = wp[wp["is_wave_ign"]].sort_values(["wave_ign_score", "name"], ascending=[False, True])
-        if len(w_ign):
-            lines.append("≥200元放量首阳追击 Top5（Day-0）：")
-            for i, (_, r) in enumerate(w_ign.head(5).iterrows(), 1):
-                nm = cn_map.get(str(r["name"]), str(r["name"]))
-                lines.append(f"{i}. [{r['wave_ign_score']:.0f}|{r['wave_ign_type'][:3]}] {nm} 收{r['close']:.0f} ({_pct(r['r_1'])}, 前3d{_pct(r['prev_r3'])})")
-    core_day = scored_day[scored_day["is_core"] & scored_day["leader_score"].notna()].sort_values(
-        ["leader_score", "score", "name"], ascending=[False, False, True]
-    )
-    if len(core_day):
-        lines.append("核心龙头蓄势 Top5：")
-        for i, (_, r) in enumerate(core_day.head(5).iterrows(), 1):
+    top_picks, pick_headline = select_top_picks(scored_day, mk_row, max_picks=5)
+    lines.append(f"今日30秒精选：{pick_headline}")
+    if top_picks:
+        for i, p in enumerate(top_picks, 1):
+            r = p["row"]
             nm = cn_map.get(str(r["name"]), str(r["name"]))
-            pat = f" [{r['pattern_text']}]" if r["pattern_text"] != "无" else ""
-            lines.append(f"{i}. [{r['leader_grade']}|{r['leader_score']:.1f}] {nm} 收{r['close']:.1f} (14d{_pct(r['r_14'])}){pat}")
-    clean_pool = scored_day[(~scored_day["above_ceiling"]) & (scored_day["not_chasing"])].sort_values(
-        ["score", "pts_pattern", "name"], ascending=[False, False, True]
-    )
-    if len(clean_pool):
-        lines.append("稳健低乖离回踩 Top3：")
-        for i, (_, r) in enumerate(clean_pool.head(3).iterrows(), 1):
-            nm = cn_map.get(str(r["name"]), str(r["name"]))
-            pat = f" [{r['pattern_text']}]" if r["pattern_text"] != "无" else ""
-            lines.append(f"{i}. [{r['grade']}|{r['score']:.1f}] {nm} 收{r['close']:.1f}/上限{r['entry_ceiling']:.1f}{pat}")
+            lines.append(f"{i}. [{p['pick_type']}] {nm} 现价{r['close']:.0f}/上限{r['entry_ceiling']:.0f} ({p['reason']})")
+    else:
+        lines.append("（今日无建议开仓标的）")
     return "\n".join(lines)
 
 
@@ -442,6 +608,7 @@ def export_outputs(out_dir, scored_day, mk_row, asof_date, cn_map=None, val_dict
 
     # JSON summary
     json_path = os.path.join(out_dir, f"{prefix}{kind}_scores.json")
+    top_picks, pick_headline = select_top_picks(scored_day, mk_row, max_picks=5)
     payload = {
         "edition": C.EDITION,
         "version": C.VERSION,
@@ -456,6 +623,20 @@ def export_outputs(out_dir, scored_day, mk_row, asof_date, cn_map=None, val_dict
             if k != "mkt_regime" and not isinstance(v, str)
         },
         "scored_count": int(len(out_df)),
+        "top5_headline": pick_headline,
+        "top5_actionable": [
+            {
+                "pick_type": p["pick_type"],
+                "cn": cn_map.get(p["name"], p["name"]),
+                "name": p["name"],
+                "close": round(float(p["row"]["close"]), 2),
+                "entry_ceiling": round(float(p["row"]["entry_ceiling"]), 2),
+                "stop_ref": round(float(p["row"]["stop_ref"]), 2),
+                "reason": p["reason"],
+                "advice": p["advice"],
+            }
+            for p in top_picks
+        ],
         "wave_pre_top10": out_df[out_df["is_wave_pre"]].sort_values(["wave_pre_score", "name"], ascending=[False, True]).head(10)[export_cols].assign(
             date=lambda d: d["date"].astype(str)
         ).to_dict(orient="records") if "is_wave_pre" in out_df.columns else [],

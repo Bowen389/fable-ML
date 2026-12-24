@@ -92,6 +92,7 @@ def test_score_bounds_and_report_generation():
     last = scored["date"].max()
     md = build_daily_report(scored[scored["date"] == last], mk.loc[last], last)
     assert "CS2 日线每日打分报告" in md
+    assert "今日 30 秒精选行动清单" in md
     assert "大盘环境闸门" in md
     assert "≥200元波段起爆双雷达" in md
     assert "核心高流动性龙头蓄势榜" in md
