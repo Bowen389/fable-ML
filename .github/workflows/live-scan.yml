@@ -60,7 +60,7 @@ jobs:
         run: |
           MODE="${{ github.event.inputs.live_mode }}"
           if [ -z "$MODE" ]; then MODE="hybrid"; fi
-          ARGS="--repo . --out output --prefix google_ --live --live-mode $MODE"
+          ARGS="--repo . --out output --prefix google_ --live --live-mode $MODE --live-scope wave --live-refine-n 15"
           if [ "${{ github.event.inputs.notify }}" != "false" ]; then
             ARGS="$ARGS --notify"
           fi

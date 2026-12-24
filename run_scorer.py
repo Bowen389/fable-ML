@@ -47,8 +47,14 @@ def _run_live_pipeline(bars, uni, broad, out_dir, live_mode, live_scope, refine_
     # Determine target universe names for live refresh
     all_names = uni["name"].astype(str).tolist()
     if live_scope == "wave":
-        last_prices = bars.sort_values("date").groupby("name")["close"].last()
-        target_names = [n for n in all_names if float(last_prices.get(n, 0.0)) >= 150.0]
+        # Focus on active liquid >=180 RMB pool (~460 items = only 5 price/batch calls!)
+        recent = bars[bars["date"] >= (bars["date"].max() - pd.Timedelta(days=14))]
+        last_prices = recent.sort_values("date").groupby("name")["close"].last()
+        flat_r = recent.assign(_f=(recent["high"] == recent["low"]).astype(float)).groupby("name")["_f"].mean()
+        target_names = [
+            n for n in all_names
+            if float(last_prices.get(n, 0.0)) >= 180.0 and float(flat_r.get(n, 1.0)) <= 0.15
+        ]
         if not target_names:
             target_names = all_names
     else:
@@ -141,11 +147,11 @@ def main():
     )
     parser.add_argument(
         "--live-scope",
-        default="all",
-        choices=["all", "wave"],
-        help="Universe scope for live fetch: all (default, full breadth accuracy) or wave (items >=150 RMB only)",
+        default="wave",
+        choices=["wave", "all"],
+        help="Universe scope for live fetch: wave (default, ~460 active >=180 RMB items = 5 fast batches) or all (full universe)",
     )
-    parser.add_argument("--live-refine-n", type=int, default=30, help="Number of top candidates to refine with exact OHLC kline in hybrid mode")
+    parser.add_argument("--live-refine-n", type=int, default=15, help="Number of top candidates to refine with exact OHLC kline in hybrid mode")
     args = parser.parse_args()
 
     uni = load_universe(args.repo)

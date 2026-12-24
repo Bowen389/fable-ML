@@ -44,7 +44,7 @@ def _base_url():
     return os.environ.get("STEAMDT_BASE_URL", DEFAULT_BASE_URL).rstrip("/")
 
 
-def _post_json(path, body, api_key, retries=4, timeout=30):
+def _post_json(path, body, api_key, retries=3, timeout=25):
     url = _base_url() + path
     headers = {
         "Authorization": f"Bearer {api_key}",
@@ -61,15 +61,18 @@ def _post_json(path, body, api_key, retries=4, timeout=30):
         except urllib.error.HTTPError as e:
             last_err = f"HTTP {e.code}"
             if e.code == 429:
-                time.sleep(min(65, 15 * (attempt + 1)))
+                if attempt + 1 < retries:
+                    time.sleep(62)
                 continue
             if e.code >= 500:
-                time.sleep(3 * (attempt + 1))
+                if attempt + 1 < retries:
+                    time.sleep(3 * (attempt + 1))
                 continue
             return None, last_err
         except Exception as e:
             last_err = f"{type(e).__name__}: {e}"
-            time.sleep(3 * (attempt + 1))
+            if attempt + 1 < retries:
+                time.sleep(3 * (attempt + 1))
             continue
 
         if isinstance(js, dict) and js.get("success"):
@@ -80,7 +83,8 @@ def _post_json(path, body, api_key, retries=4, timeout=30):
             return None, f"API key invalid ({code} {msg})"
         if any(k in msg.lower() for k in ("限", "频", "limit", "rate", "too many")):
             last_err = f"rate_limited: {code} {msg}"
-            time.sleep(min(60, 15 * (attempt + 1)))
+            if attempt + 1 < retries:
+                time.sleep(62)
             continue
         return None, f"API error: {code} {msg}"
     return None, last_err
@@ -121,12 +125,16 @@ def _ts_to_cst_str(ts):
         return ""
 
 
-def fetch_price_batch(names, api_key, chunk=100, sleep_sec=0.6):
+def fetch_price_batch(names, api_key, chunk=100, sleep_sec=1.0, max_seconds=240):
     """Fetch live sellPrice/sellCount/biddingPrice via SteamDT price/batch (100 items per request)."""
     quotes = {}
     errors = []
     uniq = list(dict.fromkeys(str(n) for n in names if n))
+    t0 = time.time()
     for i in range(0, len(uniq), chunk):
+        if (time.time() - t0) > max_seconds:
+            errors.append(f"time_budget({max_seconds}s) reached at {i}/{len(uniq)}")
+            break
         batch = uniq[i : i + chunk]
         data, err = _post_json(PRICE_BATCH_PATH, {"marketHashNames": batch}, api_key)
         if err:
