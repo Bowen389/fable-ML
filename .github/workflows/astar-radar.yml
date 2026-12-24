@@ -1,0 +1,38 @@
+name: 实时起爆雷达（astar开发）
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/astar-radar.yml']
+permissions:
+  contents: read
+concurrency:
+  group: astar-radar-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'numpy>=1.26,<3' 'pandas>=2.2,<3'
+      - uses: actions/cache@v4
+        with:
+          path: astar_state
+          key: astar-first-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: astar-first-v1-
+      - name: 扫描盘中行情并记录首次触发
+        env:
+          STEAMDT_API_KEY: ${{ secrets.STEAMDT_API_KEY }}
+        run: python -u astar_radar.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: astar-radar-${{ github.run_id }}
+          path: astar_output/
+          retention-days: 30
