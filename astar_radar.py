@@ -178,13 +178,15 @@ def scan(raw,day,quotes,prior_day=None,prepare=False):
         if not quoted:
             for label,a in [('二波',strict),('BOLL',boll),('双金叉',gold),('合一',ma),('单针',pin),('吞没',engulf),('V1',v1)]:
                 if a.at[day,n]:tags.append(label)
-        elif base:tags.append('二波底形')
+        else:
+            if base:tags.append('二波底形')
+            if squeeze.iloc[-2][n]:tags.append('昨收口')
         top=n in ranks
-        if not (base or top or 'BOLL' in tags):continue
+        if not (base or top or 'BOLL' in tags or '昨收口' in tags):continue
         fired=base and not quoted and breakout.at[day,n]
         state=('二波放量突破' if fired else 'BOLL中轨放量' if 'BOLL' in tags else
                '突破待核量价' if base and gap>0 else '临近突破' if base and gap>=-.02 else
-               'Top10预选' if top else '潜伏')
+               'Top10预选' if top else '收口待核中轨' if '昨收口' in tags else '潜伏')
         result.append(dict(name=n,状态=state,现价=price,前5日高收=level[n],偏离=gap,
             今日量=v.at[day,n],全天量比=vr.at[day,n],原榜=ranks.get(n),精选=selected.get(n),
             信号='+'.join(tags) or '—',交叉数=len(tags)+int(top),来源='悠悠挂牌' if quoted else 'Firepulse盘中K',
@@ -213,6 +215,7 @@ def report(z,stage,coverage,items,times,day,raw,quotes,scope=None):
     if scope is not None:
         lines[3]=f'定向刷新 {scope} 件。环境、原榜、精选均取昨日完整日K，未作盘中全市场重排。今日仅核验二波底形、昨日BOLL收口及昨日榜单候选。无今日K的挂牌不核量。'
     if not stage:lines+=['**环境未放行，仅列观察，不登记触发。**','']
+    if scope is not None:lines.append(f'定向池返回今日K {count}/{scope}，另有有效挂牌 {len(quotes)}/{scope}。突破待核量价仅说明价格越过前5日最高收盘。')
     if not count:lines+=['**接口未返回当日K，无法核验放量。**','']
     log=state/'first.csv'
     events=pd.read_csv(log) if log.exists() else pd.DataFrame()
@@ -221,12 +224,12 @@ def report(z,stage,coverage,items,times,day,raw,quotes,scope=None):
     else:
         z['饰品']=z.name.map(names)
         z['采集时间']=[quotes[n]['quote_time'] if src=='悠悠挂牌' else str(times[n])[:19] for n,src in zip(z.name,z.来源)]
-        order=['二波放量突破','BOLL中轨放量','突破待核量价','临近突破','Top10预选','潜伏']
+        order=['二波放量突破','BOLL中轨放量','突破待核量价','临近突破','Top10预选','收口待核中轨','潜伏']
         z['排序']=z.状态.map(order.index)
         z=z.sort_values(['排序','交叉数','原榜','偏离'],ascending=[True,False,True,True])
         z.to_csv(out/'radar.csv',index=False,encoding='utf-8-sig')
         if stage:
-            new=z[z.排序<2].copy()
+            new=z[z.排序<=2].copy()
             new['日期']=str(day.date())
             if len(new):
                 events=pd.concat([events,new],ignore_index=True).drop_duplicates(['日期','name','状态'])
@@ -243,7 +246,7 @@ def report(z,stage,coverage,items,times,day,raw,quotes,scope=None):
     if len(events):events.to_csv(out/'first.csv',index=False,encoding='utf-8-sig')
     content='\n'.join(lines)
     (out/'radar.md').write_text(content)
-    print(content[:1450])
+    print(content[:1900])
     if os.getenv('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:f.write(content+'\n')
 
