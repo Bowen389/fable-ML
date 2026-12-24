@@ -1,0 +1,99 @@
+name: Live Scan 实时扫描 (谷歌开发版)
+
+on:
+  workflow_dispatch:
+    inputs:
+      live_mode:
+        description: '实时扫描模式（hybrid=全市场现价+Top30实盘K线精校，fast=极速10秒现价，kline=全量K线，local=仅本地）'
+        type: choice
+        default: 'hybrid'
+        options:
+          - 'hybrid'
+          - 'fast'
+          - 'kline'
+          - 'local'
+      notify:
+        description: '发送推送（TG / Server酱 / Webhook）'
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/live-scan.yml'
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: cs2-live-scan-google
+  cancel-in-progress: true
+
+jobs:
+  live-scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run CS2 Realtime Intraday Scanner (谷歌开发版 · 实时盘中)
+        env:
+          STEAMDT_API_KEY: ${{ secrets.STEAMDT_API_KEY }}
+          PLATFORM: ${{ secrets.PLATFORM || 'ALL' }}
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          SERVERCHAN_KEY: ${{ secrets.SERVERCHAN_KEY }}
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+        run: |
+          MODE="${{ github.event.inputs.live_mode }}"
+          if [ -z "$MODE" ]; then MODE="hybrid"; fi
+          ARGS="--repo . --out output --prefix google_ --live --live-mode $MODE"
+          if [ "${{ github.event.inputs.notify }}" != "false" ]; then
+            ARGS="$ARGS --notify"
+          fi
+          python -u run_scorer.py $ARGS
+
+      - name: Commit & push live scan report (谷歌开发版)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in output/google_live_score*; do
+            [ -e "$f" ] && git add "$f"
+          done
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+            exit 0
+          fi
+          DATE_STR=$(TZ=Asia/Shanghai date +"%F %H:%M")
+          git commit -m "Live scan (谷歌开发版) ${DATE_STR}"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            echo "Push conflict on attempt $i, retrying..."
+            sleep 5
+          done
+          exit 1
+
+      - name: Upload live report artifact (谷歌开发版)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cs2-live-scan-google
+          path: |
+            output/google_live_score_report.md
+            output/google_live_scores.csv
+            output/google_live_scores.json
+          if-no-files-found: ignore
+          retention-days: 7

@@ -205,8 +205,9 @@ def fetch_live_broad_kline(api_key, existing_broad=None):
     return merged, ""
 
 
-def fetch_item_klines(names, api_key, platform="YOUPIN", rate_per_min=50, max_items=None):
+def fetch_item_klines(names, api_key, platform=None, rate_per_min=90, max_items=None):
     """Fetch exact intraday daily K-lines (/open/cs2/item/v1/kline, type=2) for given items."""
+    platform = platform or os.environ.get("PLATFORM", "ALL")
     gap = 60.0 / max(1, rate_per_min)
     uniq = list(dict.fromkeys(str(n) for n in names if n))
     if max_items is not None:
