@@ -44,6 +44,59 @@
     "broad_ma60_slope5": -0.0016
   },
   "scored_count": 912,
+  "top5_headline": "情绪高潮（涨≥4%占42.0%）+ 过热控仓：划掉整张 B 榜禁追首阳，仅轻仓低吸以下多表共振潜伏/BOLL极窄贴中轨标的（≤30%仓）。",
+  "top5_actionable": [
+    {
+      "pick_type": "🎯多表共振·回踩潜伏",
+      "cn": "MP9 | 九头蛇 (崭新出厂)",
+      "name": "MP9 | Hydra (Factory New)",
+      "close": 295.0,
+      "entry_ceiling": 317.4,
+      "stop_ref": 261.33,
+      "reason": "Day-1潜伏#1 + 核心龙头Top15 + 稳健低乖离Top15 + 形态:均线合一",
+      "advice": "轻仓低吸·守10日支撑"
+    },
+    {
+      "pick_type": "🎯多表共振·回踩潜伏",
+      "cn": "AWP | CMYK (崭新出厂)",
+      "name": "AWP | CMYK (Factory New)",
+      "close": 5148.0,
+      "entry_ceiling": 5249.3,
+      "stop_ref": 4082.1,
+      "reason": "Day-1潜伏#9 + 核心龙头Top15 + 稳健低乖离Top15 + 形态:均线合一",
+      "advice": "轻仓低吸·守10日支撑"
+    },
+    {
+      "pick_type": "🎯多表共振·回踩潜伏",
+      "cn": "加利尔AR | 废墟黄昏 (崭新出厂)",
+      "name": "Galil AR | Dusk Ruins (Factory New)",
+      "close": 315.0,
+      "entry_ceiling": 319.07,
+      "stop_ref": 242.32,
+      "reason": "Day-1潜伏#7 + 核心龙头Top15 + 稳健低乖离Top15",
+      "advice": "轻仓低吸·守10日支撑"
+    },
+    {
+      "pick_type": "⚡BOLL极窄贴中轨",
+      "cn": "M4A1消音版 | 二号玩家 (崭新出厂)",
+      "name": "M4A1-S | Player Two (Factory New)",
+      "close": 949.0,
+      "entry_ceiling": 969.0,
+      "stop_ref": 819.9,
+      "reason": "BOLL贴中轨[15.6%(p=0.07)] + 形态:均线合一",
+      "advice": "提前埋伏·等放量首阳点火"
+    },
+    {
+      "pick_type": "Day-1 回踩潜伏",
+      "cn": "M4A1-S | Welcome to the Jungle (Factory New)",
+      "name": "M4A1-S | Welcome to the Jungle (Factory New)",
+      "close": 10199.5,
+      "entry_ceiling": 10258.79,
+      "stop_ref": 8282.41,
+      "reason": "Day-1潜伏#17 + 核心龙头Top15 + 形态:均线合一＋单针承接",
+      "advice": "轻仓低吸观察"
+    }
+  ],
   "wave_pre_top10": [
     {
       "date": "2026-12-23",
