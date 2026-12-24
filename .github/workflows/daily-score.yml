@@ -101,10 +101,14 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ "${{ github.event.inputs.live_scan }}" = "true" ]; then
-            git add output/google_live_score* 2>/dev/null || true
+            for f in output/google_live_score*; do
+              [ -e "$f" ] && git add "$f"
+            done
             MSG_PREFIX="Live scan (谷歌开发版)"
           else
-            git add output/google_daily_score* output/google_validation_* output/history/google_daily_score* 2>/dev/null || true
+            for f in output/google_daily_score* output/google_validation_* output/history/google_daily_score*; do
+              [ -e "$f" ] && git add "$f"
+            done
             MSG_PREFIX="Daily score (谷歌开发版)"
           fi
           if git diff --cached --quiet; then
