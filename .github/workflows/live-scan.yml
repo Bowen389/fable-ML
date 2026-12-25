@@ -20,6 +20,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/live-scan.yml'
+      - '.github/live-scan-trigger.txt'
       - 'cs2_scorer/live.py'
 
 permissions:
