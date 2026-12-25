@@ -213,7 +213,7 @@ def fetch_live_broad_kline(api_key, existing_broad=None):
     return merged, ""
 
 
-def fetch_item_klines(names, api_key, platform=None, rate_per_min=90, max_items=None):
+def fetch_item_klines(names, api_key, platform=None, rate_per_min=90, max_items=None, max_seconds=90):
     """Fetch exact intraday daily K-lines (/open/cs2/item/v1/kline, type=2) for given items."""
     platform = platform or os.environ.get("PLATFORM", "ALL")
     gap = 60.0 / max(1, rate_per_min)
@@ -223,7 +223,11 @@ def fetch_item_klines(names, api_key, platform=None, rate_per_min=90, max_items=
     out_frames = []
     errors = []
     last_t = 0.0
+    t0 = time.time()
     for nm in uniq:
+        if (time.time() - t0) > max_seconds:
+            errors.append(f"kline_budget({max_seconds}s) reached at {len(out_frames)}/{len(uniq)}")
+            break
         wait = gap - (time.time() - last_t)
         if wait > 0:
             time.sleep(wait)
