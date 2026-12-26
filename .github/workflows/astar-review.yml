@@ -27,56 +27,9 @@ jobs:
           python -u - <<'PY'
           from astar_radar import *
           from cs2_scorer import live
-          items=[i for i in json.loads(Path('firepulse_universe.json').read_text()) if i['id'] and i['name'] not in cfg['exclude']]
-          cn={i['name']:i['cn'] for i in items}
-          d=pd.Timestamp('2026-12-25')
-          rows=[]
-          for i in items:
-              p=Path('research_cache')/(i['id']+'.json.gz')
-              if p.exists():
-                  with gzip.open(p) as f:
-                      rows.extend([[i['name'],*r[:6]] for r in json.load(f)['data'] if isinstance(r,list) and len(r)>=6])
-          hist=normalize(rows,d)
-          print('cached',hist.groupby('date').size().tail())
-          def top(day):
-              z,st,co,_=scan(hist,day,{})
-              print('DAY',day,st,co)
-              y=z[z.原榜.notna()|z.状态.eq('二波放量突破')].sort_values('原榜')
-              for _,a in y.iterrows(): print('R',day.day,cn[a['name']],a.原榜,a.精选,a.现价,a.信号,a.状态,round(a.全天量比,2))
-              return z.dropna(subset=['原榜']).set_index('name')
-          a=top(d-pd.Timedelta(days=1))
-          for retry in range(2):
-              got=set(hist[hist.date==d].name)
-              todo=[i for i in items if i['name'] not in got]
-              if not todo or (retry and len(todo)<10):break
-              print('Missing',len(todo))
-              if retry:time.sleep(35)
-              rows=[]
-              with cf.ThreadPoolExecutor(4) as ex:
-                  def get(i):
-                      try:return [[i['name'],*r] for r in fetch(i)]
-                      except Exception:return []
-                  jobs=[]
-                  for i in todo:
-                      jobs.append(ex.submit(get,i))
-                      time.sleep(.67)
-                  for j in jobs:rows.extend(j.result())
-              part=normalize(rows,d)
-              hist=pd.concat([hist,part[part.date==d]]).drop_duplicates(['name','date'],keep='last')
-              print('updated',hist.groupby('date').size().tail())
-          if hist[hist.date==d].name.nunique()<650:raise RuntimeError('low coverage')
-          b=top(d)
-          today=d+pd.Timedelta(days=1)
-          focus,stage=scan(hist,today,{},prepare=True)
-          names=sorted(set(focus)|set(a.index)|set(b.index))
-          q,errs=live.fetch_price_batch(names,live.get_api_key(),max_seconds=120)
-          quotes={n:v for n,v in q.items() if valid_quote(v,clock())}
-          print('NOW',clock(),stage,len(names),len(quotes))
-          for n in names:
-              v=quotes.get(n,{})
-              print('P',cn[n],hist.loc[(hist.name==n)&(hist.date==d),'c'].mean(),v.get('price'),v.get('quote_time'))
-          z,_,_,_=scan(hist,today,quotes,(b.原榜,b.精选,stage))
-          for _,r in z.sort_values('偏离').iterrows():
-              print('L',cn[r['name']],r.状态,r.信号,r.前5日高收,r.现价,round(r.偏离*100,2))
-          
+          wanted=["FN57 | 三位一体 (崭新出厂)","M4A4 | 赛博 (崭新出厂)","FN57 | 铜色星系 (崭新出厂)","AWP | 暴怒野兽 (崭新出厂)","沙漠之鹰 | 钴蓝禁锢 (崭新出厂)","沙漠之鹰 | 纵横波涛 (崭新出厂)","AK-47 | 蓝色层压板 (崭新出厂)","M4A1消音版 | 暴怒野兽 (崭新出厂)","格洛克18型 | 大金牙 (崭新出厂)","USP消音版 | 倒吊人 (崭新出厂)","AK-47 | 黄金藤蔓 (崭新出厂)","AK-47 | 轨道 Mk01 (崭新出厂)","沙漠之鹰 | 星尘拱廊 (崭新出厂)","M4A1消音版 | 梦魇 (崭新出厂)","M4A4 | 破晓 (崭新出厂)","M4A4 | 狮鹫 (崭新出厂)","M4A4 | 地狱烈焰 (崭新出厂)","M4A4 | 炼狱之火 (崭新出厂)","M4A4 | 合纵 (崭新出厂)","MAC-10 | 凝视之眼 (崭新出厂)","P250 | 日式深红涂装 (崭新出厂)","血猎手套（★） | 焦炭 (久经沙场)","裹手（★） | 屠夫 (久经沙场)","M4A1消音版 | 平流层巡航 (崭新出厂)","AWP | 一击碧命 (崭新出厂)","AK-47 | 新红浪潮 (崭新出厂)","摩托手套（★） | 血压 (略有磨损)","摩托手套（★） | 薄荷 (略有磨损)","M4A4 | 皇帝 (崭新出厂)","M4A4 | 多边形编辑 (崭新出厂)","AWP | 剧终 (崭新出厂)","运动手套（★） | 树篱迷宫 (久经沙场)","驾驶手套（★） | 绯红列赞 (略有磨损)","AK-47 | 复古浪潮 (崭新出厂)","M4A4 | 涡轮 (崭新出厂)","M4A4 | 都市 DDPAT (崭新出厂)","MP9 | 九头蛇 (崭新出厂)","P90 | 攻击向量 (崭新出厂)","Tec-9 | 碎蛋白石 (崭新出厂)","MP7 | 海之泡沫 (崭新出厂)","P2000 | 银质 (崭新出厂)","MAC-10 | 冲浪木 (崭新出厂)","P2000 | 致命红蝎 (崭新出厂)","USP消音版 | 脑洞大开 (崭新出厂)","Tec-9 | 钛片 (崭新出厂)","九头蛇手套（★） | 响尾蛇 (久经沙场)","格洛克18型 | 核子花园 (崭新出厂)","AK-47 | 水栽竹 (崭新出厂)","九头蛇手套（★） | 红树林 (久经沙场)","M4A4 | 沙漠精英 (崭新出厂)","AK-47 | 绿色层压板 (崭新出厂)","M4A4 | 死寂空间 (崭新出厂)","M4A1消音版 | 北方森林 (崭新出厂)"]
+          cn={i['name']:i['cn'] for i in json.loads(Path('firepulse_universe.json').read_text()) if i['cn'] in wanted}
+          q,e=live.fetch_price_batch(list(cn),live.get_api_key())
+          print("NOW",clock())
+          for n,v in q.items():print('Q',cn[n],v['price'],v['quote_time'],v['platform'])
           PY
