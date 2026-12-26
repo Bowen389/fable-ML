@@ -1,0 +1,82 @@
+name: astar 1226 historical check
+on:
+  push:
+    branches: ['temporary/astar-review-20261226']
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 32
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'numpy>=1.26,<3' 'pandas>=2.2,<3'
+      - uses: actions/cache/restore@v4
+        with:
+          path: research_cache
+          key: firepulse-process-v1-review-1226
+          restore-keys: firepulse-process-v1-
+      - env:
+          STEAMDT_API_KEY: ${{ secrets.STEAMDT_API_KEY }}
+        run: |
+          python -u - <<'PY'
+          from astar_radar import *
+          from cs2_scorer import live
+          items=[i for i in json.loads(Path('firepulse_universe.json').read_text()) if i['id'] and i['name'] not in cfg['exclude']]
+          cn={i['name']:i['cn'] for i in items}
+          d=pd.Timestamp('2026-12-25')
+          rows=[]
+          for i in items:
+              p=Path('research_cache')/(i['id']+'.json.gz')
+              if p.exists():
+                  with gzip.open(p) as f:
+                      rows.extend([[i['name'],*r[:6]] for r in json.load(f)['data'] if isinstance(r,list) and len(r)>=6])
+          hist=normalize(rows,d)
+          print('cached',hist.groupby('date').size().tail())
+          def top(day):
+              z,st,co,_=scan(hist,day,{})
+              print('DAY',day,st,co)
+              y=z[z.原榜.notna()|z.状态.eq('二波放量突破')].sort_values('原榜')
+              for _,a in y.iterrows(): print('R',day.day,cn[a['name']],a.原榜,a.精选,a.现价,a.信号,a.状态,round(a.全天量比,2))
+              return z.dropna(subset=['原榜']).set_index('name')
+          a=top(d-pd.Timedelta(days=1))
+          for retry in range(2):
+              got=set(hist[hist.date==d].name)
+              todo=[i for i in items if i['name'] not in got]
+              if not todo or (retry and len(todo)<10):break
+              print('Missing',len(todo))
+              if retry:time.sleep(35)
+              rows=[]
+              with cf.ThreadPoolExecutor(4) as ex:
+                  def get(i):
+                      try:return [[i['name'],*r] for r in fetch(i)]
+                      except Exception:return []
+                  jobs=[]
+                  for i in todo:
+                      jobs.append(ex.submit(get,i))
+                      time.sleep(.67)
+                  for j in jobs:rows.extend(j.result())
+              part=normalize(rows,d)
+              hist=pd.concat([hist,part[part.date==d]]).drop_duplicates(['name','date'],keep='last')
+              print('updated',hist.groupby('date').size().tail())
+          if hist[hist.date==d].name.nunique()<650:raise RuntimeError('low coverage')
+          b=top(d)
+          today=d+pd.Timedelta(days=1)
+          focus,stage=scan(hist,today,{},prepare=True)
+          names=sorted(set(focus)|set(a.index)|set(b.index))
+          q,errs=live.fetch_price_batch(names,live.get_api_key(),max_seconds=120)
+          quotes={n:v for n,v in q.items() if valid_quote(v,clock())}
+          print('NOW',clock(),stage,len(names),len(quotes))
+          for n in names:
+              v=quotes.get(n,{})
+              print('P',cn[n],hist.loc[(hist.name==n)&(hist.date==d),'c'].mean(),v.get('price'),v.get('quote_time'))
+          z,_,_,_=scan(hist,today,quotes,(b.原榜,b.精选,stage))
+          for _,r in z.sort_values('偏离').iterrows():
+              print('L',cn[r['name']],r.状态,r.信号,r.前5日高收,r.现价,round(r.偏离*100,2))
+          
+          PY
