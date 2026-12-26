@@ -1,0 +1,58 @@
+{
+  "source": "350ef359bc2d1732d262922e6d426626bf9b9c0d",
+  "check_date": "2026-12-26",
+  "as_of": "2026-12-24",
+  "rules": {
+    "depth": 0.15,
+    "breadth": 0.55,
+    "window": 34,
+    "warmup": 55,
+    "lock": 7,
+    "delay": 1,
+    "fee": 0.025,
+    "slip": 0.005,
+    "budget": 100000,
+    "part": 0.25,
+    "slots": 10,
+    "mode": "cycle"
+  },
+  "stats": {
+    "net": 0.11067712248750002,
+    "dd": -0.04818338991204807,
+    "realized": 8688.787732500012,
+    "unrealized": 2378.92451624999,
+    "index_net": 0.035961644827716466,
+    "rounds": 5,
+    "finished": 4,
+    "wins": 3,
+    "batches": 5,
+    "exposure": 0.030283674720406356,
+    "days": 59,
+    "gaps": 0
+  },
+  "fresh": false,
+  "signal_start": "",
+  "last_intent": "暂停新指令",
+  "trailing": "B 694.38",
+  "pending": [],
+  "controls": {
+    "baskets": {
+      "n": 1000,
+      "actual": 0.11067712248750013,
+      "median": 0.07158238368750018,
+      "p10": 0.04574785830375017,
+      "p90": 0.09767460957750021,
+      "below": 0.963
+    },
+    "matched": 4,
+    "attempted": 1075,
+    "dates": {
+      "n": 1000,
+      "actual": 0.04874676585000008,
+      "median": -0.04280097922499988,
+      "p10": -0.08570142004499991,
+      "p90": 0.012410290316250119,
+      "below": 0.969
+    }
+  }
+}
