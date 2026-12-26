@@ -1,19 +1,18 @@
 {
   "version": "regime-multifactor-v1",
-  "generated_at": "2026-12-25T17:13:23.626590+08:00",
-  "asof": "2026-12-24",
+  "generated_at": "2026-12-26T16:51:30.746357+08:00",
+  "asof": "2026-12-25",
   "items_requested": 773,
   "items_loaded": 724,
-  "rows": 971490,
-  "daily_rows": 643,
+  "rows": 972283,
+  "daily_rows": 681,
   "scoring_pool_status_counts": {
-    "可评分": 643,
+    "可评分": 681,
     "历史不足": 49,
-    "最新日K缺失": 37,
-    "量能条件不足": 28,
+    "量能条件不足": 29,
     "研究品类排除": 43,
-    "平价或数据条件不满足": 1,
-    "低于价格门槛": 15
+    "最新日K缺失": 1,
+    "低于价格门槛": 13
   },
   "failures": [
     {
@@ -25,11 +24,11 @@
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "★ Sport Gloves | Ultra Violent (Field-Tested)",
+      "name": "★ Sport Gloves | Occult (Minimal Wear)",
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "★ Sport Gloves | Occult (Minimal Wear)",
+      "name": "★ Sport Gloves | Ultra Violent (Field-Tested)",
       "error": "Less than 300 valid history rows"
     },
     {
@@ -217,8 +216,8 @@
   "daily_mode": true,
   "validation_asof": "2026-10-22",
   "parameter_search_runs": 0,
-  "calibration_start": "2026-03-29",
-  "validation_start": "2026-09-25",
+  "calibration_start": "2026-03-30",
+  "validation_start": "2026-09-26",
   "profiles": {
     "环境适配": {
       "熊市": [
@@ -310,8 +309,8 @@
     "I3": "强势缩量回踩",
     "I4": "过程结构再启动"
   },
-  "rolling_signal_start": "2026-08-25",
-  "rolling_signal_end": "2026-11-23",
+  "rolling_signal_start": "2026-08-26",
+  "rolling_signal_end": "2026-11-24",
   "total_search_combinations_including_rolling": 0,
   "results": [
     {
