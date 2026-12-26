@@ -1,8 +1,8 @@
 {
   "version": "daily-coil-v1",
-  "asof": "2026-12-24",
-  "generated_at": "2026-12-25T17:15:16.225546+08:00",
-  "expected_completed_date": "2026-12-24",
+  "asof": "2026-12-25",
+  "generated_at": "2026-12-26T16:53:12.372695+08:00",
+  "expected_completed_date": "2026-12-25",
   "status": "ok",
   "loaded": 773,
   "requested": 775,
@@ -16,7 +16,7 @@
       "error": "[Errno 2] No such file or directory: '/home/runner/work/fable-ML/fable-ML/research_cache/8244171592052627335.json.gz'"
     }
   ],
-  "daily_rows": 707,
+  "daily_rows": 750,
   "market_ok": true,
   "buy_validated": false,
   "production_scoring_modified": false,
@@ -27,126 +27,126 @@
   "lists": {
     "sequence": [
       {
-        "name": "MAC-10 | Amber Fade (Factory New)",
-        "cn": "MAC-10 | 渐变琥珀 (崭新出厂)",
-        "close": 127.5,
-        "sequence": 68.22823263863373,
-        "bear_start": 50.78598268487891,
-        "early_coil": 72.03822317304005,
-        "shape_state": "蓄势后量能激活代理",
-        "coverage": 1.0,
-        "penalty": 0.4761904761904761,
-        "reasons": "前期参与代理19.2分；缩量洗盘代理13.8分；量价台阶12.8分"
-      },
-      {
-        "name": "MAC-10 | Toybox (Factory New)",
-        "cn": "MAC-10 | 玩具盒子 (崭新出厂)",
-        "close": 370.0,
-        "sequence": 68.03895799131804,
-        "bear_start": 75.68614566232569,
-        "early_coil": 61.69145503834683,
-        "shape_state": "蓄势后量能激活代理",
-        "coverage": 1.0,
-        "penalty": 1.6666666666666663,
-        "reasons": "持续放量20.0分；量价台阶15.0分；缩量洗盘代理14.8分"
-      },
-      {
-        "name": "★ Driver Gloves | Convoy (Field-Tested)",
-        "cn": "驾驶手套（★） | 护卫 (久经沙场)",
-        "close": 3795.85,
-        "sequence": 62.69176719623048,
-        "bear_start": 73.72987558772046,
-        "early_coil": 59.01767165643208,
-        "shape_state": "局部形态，链条未完整",
-        "coverage": 1.0,
-        "penalty": 0.16772486772486295,
-        "reasons": "前期参与代理18.6分；持续放量18.5分；量价台阶10.7分"
-      },
-      {
-        "name": "★ Moto Gloves | Cool Mint (Field-Tested)",
-        "cn": "摩托手套（★） | 清凉薄荷 (久经沙场)",
-        "close": 7533.0,
-        "sequence": 61.492737706641265,
-        "bear_start": 67.20857333259043,
-        "early_coil": 57.20936387151028,
+        "name": "P250 | Contamination (Factory New)",
+        "cn": "P250 | 核子污染 (崭新出厂)",
+        "close": 65.0,
+        "sequence": 70.87649870485592,
+        "bear_start": 78.01386514246775,
+        "early_coil": 67.01778590359373,
         "shape_state": "蓄势后量能激活代理",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "持续放量17.6分；前期参与代理14.4分；量价台阶11.4分"
-      },
-      {
-        "name": "MP5-SD | Autumn Twilly (Factory New)",
-        "cn": "MP5-SD | 秋季方巾 (崭新出厂)",
-        "close": 79.79,
-        "sequence": 61.45359769423899,
-        "bear_start": 53.35760614318488,
-        "early_coil": 60.60968537721455,
-        "shape_state": "蓄势后量能激活代理",
-        "coverage": 0.8333333333333334,
-        "penalty": 0.0,
-        "reasons": "前期参与代理19.0分；持续放量17.1分；支撑与空间12.0分"
-      }
-    ],
-    "early_coil": [
-      {
-        "name": "MAC-10 | Amber Fade (Factory New)",
-        "cn": "MAC-10 | 渐变琥珀 (崭新出厂)",
-        "close": 127.5,
-        "sequence": 68.22823263863373,
-        "bear_start": 50.78598268487891,
-        "early_coil": 72.03822317304005,
-        "shape_state": "蓄势后量能激活代理",
-        "coverage": 1.0,
-        "penalty": 0.4761904761904761,
-        "reasons": "前期参与代理19.2分；缩量洗盘代理13.8分；量价台阶12.8分"
+        "reasons": "持续放量20.0分；前期参与代理18.2分；量价台阶14.5分"
       },
       {
         "name": "CZ75-Auto | Emerald (Factory New)",
         "cn": "CZ75自动型 | 翡翠色调 (崭新出厂)",
-        "close": 165.0,
-        "sequence": 54.65862718467827,
-        "bear_start": 32.48336525116195,
-        "early_coil": 64.30734739875291,
-        "shape_state": "蓄势观察代理",
+        "close": 169.48,
+        "sequence": 70.50109312322053,
+        "bear_start": 56.89572548241349,
+        "early_coil": 67.87734799579894,
+        "shape_state": "蓄势后量能激活代理",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "前期参与代理18.6分；量价台阶15.0分；支撑与空间10.9分"
+        "reasons": "持续放量18.8分；前期参与代理18.8分；量价台阶14.7分"
+      },
+      {
+        "name": "★ Moto Gloves | Cool Mint (Field-Tested)",
+        "cn": "摩托手套（★） | 清凉薄荷 (久经沙场)",
+        "close": 7950.0,
+        "sequence": 62.2224268176554,
+        "bear_start": 71.23181924136051,
+        "early_coil": 57.43056857408378,
+        "shape_state": "局部形态，链条未完整",
+        "coverage": 1.0,
+        "penalty": 2.2008121665737717,
+        "reasons": "持续放量20.0分；前期参与代理17.9分；量价台阶12.2分"
+      },
+      {
+        "name": "Desert Eagle | Night Heist (Factory New)",
+        "cn": "沙漠之鹰 | 午夜凶匪 (崭新出厂)",
+        "close": 539.49,
+        "sequence": 61.951265032205626,
+        "bear_start": 71.41740951733951,
+        "early_coil": 57.76149862369189,
+        "shape_state": "局部形态，链条未完整",
+        "coverage": 1.0,
+        "penalty": 1.767097320469223,
+        "reasons": "前期参与代理19.8分；持续放量18.8分；量价台阶15.0分"
+      },
+      {
+        "name": "★ Sport Gloves | Hedge Maze (Field-Tested)",
+        "cn": "运动手套（★） | 树篱迷宫 (久经沙场)",
+        "close": 26500.0,
+        "sequence": 61.71215741960184,
+        "bear_start": 64.62450565048668,
+        "early_coil": 58.66807128126905,
+        "shape_state": "蓄势后量能激活代理",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "持续放量17.8分；前期参与代理17.0分；量价台阶11.8分"
+      }
+    ],
+    "early_coil": [
+      {
+        "name": "CZ75-Auto | Emerald (Factory New)",
+        "cn": "CZ75自动型 | 翡翠色调 (崭新出厂)",
+        "close": 169.48,
+        "sequence": 70.50109312322053,
+        "bear_start": 56.89572548241349,
+        "early_coil": 67.87734799579894,
+        "shape_state": "蓄势后量能激活代理",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "持续放量18.8分；前期参与代理18.8分；量价台阶14.7分"
+      },
+      {
+        "name": "P250 | Contamination (Factory New)",
+        "cn": "P250 | 核子污染 (崭新出厂)",
+        "close": 65.0,
+        "sequence": 70.87649870485592,
+        "bear_start": 78.01386514246775,
+        "early_coil": 67.01778590359373,
+        "shape_state": "蓄势后量能激活代理",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "持续放量20.0分；前期参与代理18.2分；量价台阶14.5分"
       },
       {
         "name": "AUG | Sand Storm (Factory New)",
         "cn": "AUG | 夜空沙暴 (崭新出厂)",
-        "close": 195.0,
-        "sequence": 54.18800424653293,
-        "bear_start": 33.23980952029935,
-        "early_coil": 62.03598481302852,
-        "shape_state": "蓄势观察代理",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "前期参与代理17.1分；量价台阶14.4分；缩量洗盘代理9.8分"
-      },
-      {
-        "name": "MAC-10 | Toybox (Factory New)",
-        "cn": "MAC-10 | 玩具盒子 (崭新出厂)",
-        "close": 370.0,
-        "sequence": 68.03895799131804,
-        "bear_start": 75.68614566232569,
-        "early_coil": 61.69145503834683,
+        "close": 194.9,
+        "sequence": 61.43612511787208,
+        "bear_start": 46.387816444910165,
+        "early_coil": 62.51445870399545,
         "shape_state": "蓄势后量能激活代理",
         "coverage": 1.0,
-        "penalty": 1.6666666666666663,
-        "reasons": "持续放量20.0分；量价台阶15.0分；缩量洗盘代理14.8分"
+        "penalty": 0.0,
+        "reasons": "前期参与代理17.1分；持续放量13.3分；量价台阶12.1分"
       },
       {
-        "name": "MP5-SD | Autumn Twilly (Factory New)",
-        "cn": "MP5-SD | 秋季方巾 (崭新出厂)",
-        "close": 79.79,
-        "sequence": 61.45359769423899,
-        "bear_start": 53.35760614318488,
-        "early_coil": 60.60968537721455,
+        "name": "AUG | Fleet Flock (Factory New)",
+        "cn": "AUG | 燕群 (崭新出厂)",
+        "close": 177.0,
+        "sequence": 59.19521811438719,
+        "bear_start": 66.42128032634434,
+        "early_coil": 60.103439976526765,
         "shape_state": "蓄势后量能激活代理",
-        "coverage": 0.8333333333333334,
+        "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "前期参与代理19.0分；持续放量17.1分；支撑与空间12.0分"
+        "reasons": "前期参与代理16.8分；持续放量13.3分；相对同类领先10.0分"
+      },
+      {
+        "name": "★ Sport Gloves | Hedge Maze (Field-Tested)",
+        "cn": "运动手套（★） | 树篱迷宫 (久经沙场)",
+        "close": 26500.0,
+        "sequence": 61.71215741960184,
+        "bear_start": 64.62450565048668,
+        "early_coil": 58.66807128126905,
+        "shape_state": "蓄势后量能激活代理",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "持续放量17.8分；前期参与代理17.0分；量价台阶11.8分"
       }
     ]
   }
