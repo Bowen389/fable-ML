@@ -86,7 +86,7 @@ jobs:
             if [ -z "$MODE" ]; then MODE="hybrid"; fi
             ARGS="$ARGS --live --live-mode $MODE"
           else
-            ARGS="$ARGS --archive"
+            ARGS="$ARGS --archive --shadow"
             if [ "${{ github.event.inputs.validate }}" = "true" ]; then
               ARGS="$ARGS --validate"
             fi
@@ -106,7 +106,7 @@ jobs:
             done
             MSG_PREFIX="Live scan (谷歌开发版)"
           else
-            for f in output/google_daily_score* output/google_validation_* output/history/google_daily_score*; do
+            for f in output/google_daily_score* output/google_validation_* output/google_shadow_* output/history/google_daily_score* output/history/google_shadow_*; do
               [ -e "$f" ] && git add "$f"
             done
             MSG_PREFIX="Daily score (谷歌开发版)"
@@ -136,6 +136,8 @@ jobs:
             output/google_live_score_report.md
             output/google_live_scores.csv
             output/google_live_scores.json
+            output/google_shadow_scoreboard.md
+            output/history/google_shadow_log.csv
             output/google_validation_report.md
           if-no-files-found: ignore
           retention-days: 30

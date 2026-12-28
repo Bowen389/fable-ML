@@ -10,6 +10,7 @@ from cs2_scorer.validation import run_validation
 from cs2_scorer.report import export_outputs, build_short_summary
 from cs2_scorer.notify import send_notification
 from cs2_scorer import live as L
+from cs2_scorer.shadow import run_shadow_ab
 
 
 def _select_live_candidates(scored_day, max_n=30):
@@ -135,6 +136,7 @@ def main():
     parser.add_argument("--date", default=None, help="Optional scoring date YYYY-MM-DD (defaults to latest complete bar date)")
     parser.add_argument("--archive", action="store_true", help="Also freeze immutable EOD daily snapshot under <out>/history/ (ignored in --live mode)")
     parser.add_argument("--validate", action="store_true", help="Also run full historical causal validation & export validation_report.md")
+    parser.add_argument("--shadow", action="store_true", help="Run non-invasive Shadow Challenger A/B scoreboard alongside unchanged Champion V3")
     parser.add_argument("--notify", action="store_true", help="Send push notification if TG/ServerChan/Webhook secrets are configured")
 
     # Realtime / intraday scanning switch (--live)
@@ -161,6 +163,8 @@ def main():
 
     live_meta = None
     val_dict = None
+    scored_all = None
+    mk_all = None
     if args.live:
         scored_day, mk_row, target_date, live_meta = _run_live_pipeline(
             bars, uni, broad, args.out, args.live_mode, args.live_scope, args.live_refine_n
@@ -178,11 +182,18 @@ def main():
             raise SystemExit(f"No scored items on date {target_date.date()}. Latest available: {scored['date'].max().date()}")
         mk_row = mk.loc[target_date]
         val_dict = run_validation(scored, horizons=(7, 14)) if args.validate else None
+        scored_all, mk_all = scored, mk
 
     paths, md_text = export_outputs(
         args.out, scored_day, mk_row, target_date,
         cn_map=cn_map, val_dict=val_dict, prefix=args.prefix, archive=args.archive, live_meta=live_meta,
     )
+
+    if args.shadow and (not args.live) and scored_all is not None:
+        sh_paths, _ = run_shadow_ab(
+            scored_all, mk_all, args.out, target_date, cn_map=cn_map, prefix=args.prefix
+        )
+        paths.update(sh_paths)
 
     # Write directly to GitHub Actions Step Summary when running inside CI
     summary_file = os.environ.get("GITHUB_STEP_SUMMARY")

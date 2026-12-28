@@ -11,6 +11,7 @@ from cs2_scorer.regime import classify_regime_row
 from cs2_scorer.scoring import build_daily_features, score_universe
 from cs2_scorer.report import build_daily_report, export_outputs
 from cs2_scorer import live as L
+from cs2_scorer.shadow import run_shadow_ab, select_challenger_picks
 
 
 def _make_synthetic_bars(n_items=60, n_days=140, seed=42):
@@ -177,4 +178,24 @@ def test_live_exact_kline_overlay_and_output_isolation(tmp_path):
     assert "盘中实时扫描报告" in md
     assert "未收盘" in md
     assert not os.path.exists(os.path.join(str(tmp_path), "history"))
+    assert not os.path.exists(os.path.join(str(tmp_path), "google_daily_score_report.md"))
+
+
+def test_shadow_challenger_isolation_and_scoreboard(tmp_path):
+    """Shadow Challenger must run strictly causally without mutating Champion outputs."""
+    raw = _make_synthetic_bars(n_items=50, n_days=120, seed=321)
+    clean = clean_bars(raw)
+    feat, mk = build_daily_features(clean, include_labels=False)
+    scored = score_universe(feat)
+    last_d = scored["date"].max()
+
+    scored_before = scored.copy(deep=True)
+    sh_paths, sb_md = run_shadow_ab(scored, mk, str(tmp_path), last_d, prefix="google_", backfill_days=15)
+    assert os.path.exists(sh_paths["shadow_md"])
+    assert os.path.exists(sh_paths["shadow_log"])
+    assert "影子修正案 A/B 对照榜" in sb_md
+    assert "Champion" in sb_md and "Challenger" in sb_md
+    # Verify scored DataFrame was never mutated
+    pd.testing.assert_frame_equal(scored, scored_before)
+    # Verify production daily report was NOT created or touched
     assert not os.path.exists(os.path.join(str(tmp_path), "google_daily_score_report.md"))
