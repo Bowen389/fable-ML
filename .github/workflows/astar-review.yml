@@ -16,31 +16,15 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install 'numpy>=1.26,<3' 'pandas>=2.2,<3'
-      - uses: actions/cache/restore@v4
-        with:
-          path: research_cache
-          key: firepulse-process-v1-review-1226
-          restore-keys: firepulse-process-v1-
-      - run: |
+      - env:
+          STEAMDT_API_KEY: ${{ secrets.STEAMDT_API_KEY }}
+        run: |
           python -u - <<'PY'
           from astar_radar import *
-          items=[i for i in json.loads(Path('firepulse_universe.json').read_text()) if i['id'] and i['name'] not in cfg['exclude']]
-          cn={i['name']:i['cn'] for i in items}
-          rows=[]
-          for i in items:
-              p=Path('research_cache')/(i['id']+'.json.gz')
-              if p.exists():
-                  with gzip.open(p) as f:rows.extend([[i['name'],*r[:6]] for r in json.load(f)['data'] if isinstance(r,list) and len(r)>=6])
-          hist=normalize(rows,pd.Timestamp('2026-12-27'))
-          print(hist.groupby('date').size().tail())
-          for day in pd.date_range('2026-12-25','2026-12-27'):
-              z,st,co,_=scan(hist,day,{})
-              print('DAY',day,st,co)
-              y=z[z.原榜.notna()|z.状态.eq('二波放量突破')].sort_values('原榜')
-              for _,a in y.iterrows():print('R',day.day,cn[a['name']],a.原榜,a.精选,a.现价,a.信号,a.状态,round(a.全天量比,2))
-          today=pd.Timestamp('2026-12-28')
-          focus,stage=scan(hist,today,{},prepare=True)
-          quotes={n:dict(price=100) for n in focus}
-          z,_,_,_=scan(hist,today,quotes)
-          for _,a in z.iterrows():print('L',cn[a['name']],a.信号,a.前5日高收)
+          from cs2_scorer import live
+          names=["M4A4 | 荷鲁斯之眼 (崭新出厂)","M4A1消音版 | 次时代 (崭新出厂)","双持贝瑞塔 | 双涡轮 (崭新出厂)","M4A1消音版 | 简报 (崭新出厂)","AK-47 | X 射线 (崭新出厂)","Tec-9 | 核子剧毒 (崭新出厂)","M4A4 | 炼狱之火 (崭新出厂)","FN57 | 铜色星系 (崭新出厂)","M4A4 | 暗之绽放 (崭新出厂)","格洛克18型 | 拉美西斯之触 (崭新出厂)","SG 553 | 次时代 (崭新出厂)","M4A4 | 涡轮 (崭新出厂)","M4A4 | 狮鹫 (崭新出厂)","M4A4 | 战场之星 (崭新出厂)","AK-47 | 复古浪潮 (崭新出厂)","M4A4 | 赛博 (崭新出厂)","AWP | CMYK (崭新出厂)","USP消音版 | 次时代 (崭新出厂)","M4A4 | X 射线 (崭新出厂)","M4A4 | 弹雨 (崭新出厂)","AWP | 冲出重围 (崭新出厂)","MAC-10 | 冲浪木 (崭新出厂)","SCAR-20 | 次时代 (崭新出厂)","AK-47 | 爱神 (崭新出厂)"]
+          cn={i['name']:i['cn'] for i in json.loads(Path('firepulse_universe.json').read_text()) if i['cn'] in names}
+          q,e=live.fetch_price_batch(list(cn),live.get_api_key())
+          print("NOW",clock())
+          for n,v in q.items():print('Q',cn[n],v['price'],v['quote_time'],v['platform'],v['sell_count'],v['bid_price'])
           PY
