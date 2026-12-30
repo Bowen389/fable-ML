@@ -1,8 +1,8 @@
 {
   "version": "daily-coil-v1",
-  "asof": "2026-12-28",
-  "generated_at": "2026-12-29T17:43:20.056163+08:00",
-  "expected_completed_date": "2026-12-28",
+  "asof": "2026-12-29",
+  "generated_at": "2026-12-30T17:31:58.925902+08:00",
+  "expected_completed_date": "2026-12-29",
   "status": "ok",
   "loaded": 773,
   "requested": 775,
@@ -16,7 +16,7 @@
       "error": "[Errno 2] No such file or directory: '/home/runner/work/fable-ML/fable-ML/research_cache/8244171592052627335.json.gz'"
     }
   ],
-  "daily_rows": 688,
+  "daily_rows": 716,
   "market_ok": false,
   "buy_validated": false,
   "production_scoring_modified": false,
@@ -27,126 +27,126 @@
   "lists": {
     "sequence": [
       {
+        "name": "AUG | Navy Murano (Factory New)",
+        "cn": "AUG | 穆拉诺之蓝 (崭新出厂)",
+        "close": 90.8,
+        "sequence": 58.0864085432173,
+        "bear_start": 60.30043244935962,
+        "early_coil": 50.55272483562055,
+        "shape_state": "蓄势后量能激活代理",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "持续放量20.0分；缩量洗盘代理15.6分；支撑与空间13.6分"
+      },
+      {
+        "name": "PP-Bizon | Cobalt Halftone (Factory New)",
+        "cn": "PP-野牛 | 钴蓝半调 (崭新出厂)",
+        "close": 39.79,
+        "sequence": 58.00564689776084,
+        "bear_start": 58.20090391138268,
+        "early_coil": 50.059976269577476,
+        "shape_state": "局部形态，链条未完整",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "持续放量20.0分；前期参与代理14.1分；量价台阶12.1分"
+      },
+      {
+        "name": "P250 | Forest Night (Factory New)",
+        "cn": "P250 | 暮色森林 (崭新出厂)",
+        "close": 99.5,
+        "sequence": 57.160015498075325,
+        "bear_start": 51.793176526648836,
+        "early_coil": 49.92395705303571,
+        "shape_state": "局部形态，链条未完整",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "持续放量18.2分；支撑与空间12.7分；量价台阶12.2分"
+      },
+      {
+        "name": "PP-Bizon | High Roller (Factory New)",
+        "cn": "PP-野牛 | 买定离手 (崭新出厂)",
+        "close": 130.0,
+        "sequence": 56.43140091406058,
+        "bear_start": 52.74985399733133,
+        "early_coil": 50.32488831276041,
+        "shape_state": "局部形态，链条未完整",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "持续放量15.6分；支撑与空间12.9分；量价台阶12.8分"
+      },
+      {
         "name": "M4A4 | Dark Operative (Factory New)",
         "cn": "M4A4 | 暗影特工 (崭新出厂)",
-        "close": 236.99,
-        "sequence": 55.14329217733115,
-        "bear_start": 69.39289850149594,
-        "early_coil": 46.695243967844775,
+        "close": 248.0,
+        "sequence": 54.39703183825752,
+        "bear_start": 70.19634907189149,
+        "early_coil": 45.58904721567446,
         "shape_state": "局部形态，链条未完整",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "持续放量19.2分；量价台阶14.1分；前期参与代理11.9分"
-      },
-      {
-        "name": "FAMAS | Djinn (Factory New)",
-        "cn": "法玛斯 | 爱神 (崭新出厂)",
-        "close": 287.99,
-        "sequence": 53.82498402475679,
-        "bear_start": 59.35592119109417,
-        "early_coil": 54.055454220980415,
-        "shape_state": "局部形态，链条未完整",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "前期参与代理18.0分；量价台阶14.8分；持续放量11.7分"
-      },
-      {
-        "name": "M4A1-S | Fizzy POP (Factory New)",
-        "cn": "M4A1消音版 | 气泡流行 (崭新出厂)",
-        "close": 70.15,
-        "sequence": 49.8501638185723,
-        "bear_start": 42.86915553661825,
-        "early_coil": 57.68968778518803,
-        "shape_state": "局部形态，链条未完整",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "前期参与代理19.0分；量价台阶15.0分；支撑与空间6.8分"
-      },
-      {
-        "name": "USP-S | Kill Confirmed (Factory New)",
-        "cn": "USP消音版 | 枪响人亡 (崭新出厂)",
-        "close": 2294.99,
-        "sequence": 49.46496487222753,
-        "bear_start": 59.15478863094808,
-        "early_coil": 46.9150583791109,
-        "shape_state": "局部形态，链条未完整",
-        "coverage": 1.0,
-        "penalty": 0.2629824561403501,
-        "reasons": "量价台阶15.0分；前期参与代理11.6分；持续放量11.2分"
-      },
-      {
-        "name": "Tec-9 | Avalanche (Factory New)",
-        "cn": "Tec-9 | 坍雪寒裘 (崭新出厂)",
-        "close": 77.0,
-        "sequence": 49.18206474797658,
-        "bear_start": 38.45038517183599,
-        "early_coil": 58.89271289612473,
-        "shape_state": "局部形态，链条未完整",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "前期参与代理19.4分；量价台阶14.7分；支撑与空间10.6分"
+        "reasons": "持续放量20.0分；前期参与代理12.4分；量价台阶12.0分"
       }
     ],
     "early_coil": [
       {
-        "name": "Tec-9 | Avalanche (Factory New)",
-        "cn": "Tec-9 | 坍雪寒裘 (崭新出厂)",
-        "close": 77.0,
-        "sequence": 49.18206474797658,
-        "bear_start": 38.45038517183599,
-        "early_coil": 58.89271289612473,
+        "name": "MP9 | Deadly Poison (Factory New)",
+        "cn": "MP9 | 致命毒药 (崭新出厂)",
+        "close": 34.47,
+        "sequence": 51.34435445545251,
+        "bear_start": 41.6403764573389,
+        "early_coil": 61.94217592403848,
         "shape_state": "局部形态，链条未完整",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "前期参与代理19.4分；量价台阶14.7分；支撑与空间10.6分"
+        "reasons": "前期参与代理19.1分；量价台阶12.9分；支撑与空间9.9分"
       },
       {
-        "name": "M4A1-S | Fizzy POP (Factory New)",
-        "cn": "M4A1消音版 | 气泡流行 (崭新出厂)",
-        "close": 70.15,
-        "sequence": 49.8501638185723,
-        "bear_start": 42.86915553661825,
-        "early_coil": 57.68968778518803,
+        "name": "MP7 | Astrolabe (Factory New)",
+        "cn": "MP7 | 星盘 (崭新出厂)",
+        "close": 44.99,
+        "sequence": 46.32218218764199,
+        "bear_start": 44.13599172228886,
+        "early_coil": 55.93458528841718,
         "shape_state": "局部形态，链条未完整",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "前期参与代理19.0分；量价台阶15.0分；支撑与空间6.8分"
+        "reasons": "前期参与代理19.2分；量价台阶10.5分；支撑与空间9.4分"
       },
       {
-        "name": "CZ75-Auto | Slalom (Factory New)",
-        "cn": "CZ75自动型 | 回转 (崭新出厂)",
-        "close": 97.78,
-        "sequence": 47.81265208864769,
-        "bear_start": 39.86485887571219,
-        "early_coil": 55.88122472414894,
+        "name": "★ Specialist Gloves | Crimson Kimono (Field-Tested)",
+        "cn": "专业手套（★） | 深红和服 (久经沙场)",
+        "close": 10198.99,
+        "sequence": 46.777343338101986,
+        "bear_start": 39.267243126796785,
+        "early_coil": 55.713198259795675,
+        "shape_state": "局部形态，链条未完整",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "前期参与代理16.5分；量价台阶13.3分；支撑与空间8.7分"
+      },
+      {
+        "name": "MP9 | Setting Sun (Factory New)",
+        "cn": "MP9 | 落日 (崭新出厂)",
+        "close": 379.0,
+        "sequence": 45.933942709970765,
+        "bear_start": 45.76234682613644,
+        "early_coil": 55.03413921955802,
         "shape_state": "蓄势观察代理",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "量价台阶14.3分；前期参与代理12.4分；支撑与空间8.0分"
+        "reasons": "前期参与代理13.7分；量价台阶13.2分；相对同类领先10.0分"
       },
       {
-        "name": "MAC-10 | Gold Brick (Factory New)",
-        "cn": "MAC-10 | 金砖 (崭新出厂)",
-        "close": 395.49,
-        "sequence": 47.06603266628418,
-        "bear_start": 43.46854052761846,
-        "early_coil": 55.679027016566664,
+        "name": "MP7 | Vault Heist (Factory New)",
+        "cn": "MP7 | 金库悍匪 (崭新出厂)",
+        "close": 75.0,
+        "sequence": 48.61663814006561,
+        "bear_start": 31.837558836114674,
+        "early_coil": 54.76340750249607,
         "shape_state": "局部形态，链条未完整",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "前期参与代理17.2分；量价台阶15.0分；相对同类领先7.5分"
-      },
-      {
-        "name": "Dual Berettas | Moon in Libra (Factory New)",
-        "cn": "双持贝瑞塔 | 天秤之月 (崭新出厂)",
-        "close": 38.77,
-        "sequence": 46.174003965768335,
-        "bear_start": 38.5762383814115,
-        "early_coil": 55.41404589448952,
-        "shape_state": "局部形态，链条未完整",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "前期参与代理18.5分；量价台阶12.7分；支撑与空间10.0分"
+        "reasons": "前期参与代理16.1分；量价台阶15.0分；支撑与空间15.0分"
       }
     ]
   }
