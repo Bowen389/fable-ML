@@ -1,3 +1,35 @@
+<!-- unified-system:start -->
+## 综合决策（主结论）
+
+市场：反弹衰竭；权限：关闭；研究入场满足 0 件。尚未通过买入验证。
+
+| 商品 | 潜力 | 入场 | 状态 |
+|---|---:|---:|---|
+| M4A4  /  暗影特工 (崭新出厂) | 65.59 | 20.13 | 等待条件 |
+| P250  /  炼狱小镇 (崭新出厂) | 65.21 | 38.13 | 等待条件 |
+| 加利尔AR  /  冷石 (崭新出厂) | 65.01 | 32.65 | 等待条件 |
+| AK-47  /  前线迷雾 (崭新出厂) | 63.99 | 8.62 | 等待条件 |
+| AK-47  /  狩猎网格 (崭新出厂) | 63.77 | 14.36 | 等待条件 |
+
+[综合决策主报告](https://github.com/Bowen389/fable-ML/blob/main/output/decision_latest.md) · [全部商品决策](https://github.com/Bowen389/fable-ML/blob/main/output/decision_latest.csv)
+
+### 底层证据与覆盖
+
+汇总时间：2026-12-30T18:04:53.401979+08:00。原版规则、传统四类买点、蓄势、求购与Whale分别展示，不因叠加证据自动提高买入资格。
+
+| 模块 | 状态 | 数据日期／说明 |
+|---|---|---|
+| 四类传统买点全扫 | ok | 2026-12-29 |
+| 全池报价与在售 | stale | 2026-10-30T15:29:33.904667+08:00 |
+| 求购与大户求购排行 | stale | 2026-10-30 |
+| CSQAQ Whale辅助 | partial | 2026-12-29T20:35:19+00:00 |
+| 蓄势评分 | ok | 2026-12-29 |
+| 原版规则与ML | available | 2026-12-29 |
+
+[查看全部模块总报告](https://github.com/Bowen389/fable-ML/blob/main/output/system_latest.md) · [815件监控与附加信号](https://github.com/Bowen389/fable-ML/blob/main/output/unified_monitor.csv) · [传统四类命中明细](https://github.com/Bowen389/fable-ML/blob/main/output/traditional_hits.csv)
+Whale实采不可用不等于无大户活动；悠悠挂单排行不等于Steam持仓。各模块更新时间分别标注。
+<!-- unified-system:end -->
+
 # 龙头过程评分 · 每日参考与验证报告
 
 截至2026-12-29；数据688/773件；每日评分664件。
