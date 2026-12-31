@@ -1,1 +1,1 @@
-﻿trigger live scan 2026-12-30 21:45 CST
+﻿trigger live scan 2026-12-31 09:05 CST
