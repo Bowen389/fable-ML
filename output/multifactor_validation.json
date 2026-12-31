@@ -1,16 +1,16 @@
 {
   "version": "regime-multifactor-v1",
-  "generated_at": "2026-12-30T17:30:22.020686+08:00",
-  "asof": "2026-12-29",
+  "generated_at": "2026-12-31T17:34:11.364658+08:00",
+  "asof": "2026-12-30",
   "items_requested": 773,
   "items_loaded": 724,
-  "rows": 975136,
-  "daily_rows": 664,
+  "rows": 975838,
+  "daily_rows": 651,
   "scoring_pool_status_counts": {
-    "可评分": 664,
+    "可评分": 651,
+    "量能条件不足": 28,
     "历史不足": 49,
-    "最新日K缺失": 36,
-    "量能条件不足": 14,
+    "最新日K缺失": 35,
     "研究品类排除": 43,
     "低于价格门槛": 10
   },
@@ -108,11 +108,11 @@
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "Glock-18 | Fully Tuned (Factory New)",
+      "name": "★ Driver Gloves | Brocade Crane (Field-Tested)",
       "error": "Less than 300 valid history rows"
     },
     {
-      "name": "★ Driver Gloves | Brocade Crane (Field-Tested)",
+      "name": "Glock-18 | Fully Tuned (Factory New)",
       "error": "Less than 300 valid history rows"
     },
     {
@@ -216,8 +216,8 @@
   "daily_mode": true,
   "validation_asof": "2026-10-22",
   "parameter_search_runs": 0,
-  "calibration_start": "2026-04-03",
-  "validation_start": "2026-09-30",
+  "calibration_start": "2026-04-04",
+  "validation_start": "2026-10-01",
   "profiles": {
     "环境适配": {
       "熊市": [
@@ -309,8 +309,8 @@
     "I3": "强势缩量回踩",
     "I4": "过程结构再启动"
   },
-  "rolling_signal_start": "2026-08-30",
-  "rolling_signal_end": "2026-11-28",
+  "rolling_signal_start": "2026-08-31",
+  "rolling_signal_end": "2026-11-29",
   "total_search_combinations_including_rolling": 0,
   "results": [
     {
