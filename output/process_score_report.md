@@ -1,3 +1,35 @@
+<!-- unified-system:start -->
+## 综合决策（主结论）
+
+市场：止跌蓄势；权限：仅研究试探；研究入场满足 0 件。尚未通过买入验证。
+
+| 商品 | 潜力 | 入场 | 状态 |
+|---|---:|---:|---|
+| 法玛斯  /  纪念碑 (崭新出厂) | 68.17 | 9.17 | 等待条件 |
+| MP7  /  权力之心 (崭新出厂) | 63.74 | 12.46 | 等待条件 |
+| 沙漠之鹰  /  大佬龙 (崭新出厂) | 62.83 | 8.83 | 等待条件 |
+| 摩托手套（★）  /  薄荷 (久经沙场) | 61.93 | 25.23 | 等待条件 |
+| MP9  /  落日 (崭新出厂) | 61.68 | 8.44 | 等待条件 |
+
+[综合决策主报告](https://github.com/Bowen389/fable-ML/blob/main/output/decision_latest.md) · [全部商品决策](https://github.com/Bowen389/fable-ML/blob/main/output/decision_latest.csv)
+
+### 底层证据与覆盖
+
+汇总时间：2026-12-31T18:02:30.749745+08:00。原版规则、传统四类买点、蓄势、求购与Whale分别展示，不因叠加证据自动提高买入资格。
+
+| 模块 | 状态 | 数据日期／说明 |
+|---|---|---|
+| 四类传统买点全扫 | ok | 2026-12-30 |
+| 全池报价与在售 | stale | 2026-10-30T15:29:33.904667+08:00 |
+| 求购与大户求购排行 | stale | 2026-10-30 |
+| CSQAQ Whale辅助 | partial | 2026-12-30T20:08:40+00:00 |
+| 蓄势评分 | ok | 2026-12-30 |
+| 原版规则与ML | available | 2026-12-30 |
+
+[查看全部模块总报告](https://github.com/Bowen389/fable-ML/blob/main/output/system_latest.md) · [815件监控与附加信号](https://github.com/Bowen389/fable-ML/blob/main/output/unified_monitor.csv) · [传统四类命中明细](https://github.com/Bowen389/fable-ML/blob/main/output/traditional_hits.csv)
+Whale实采不可用不等于无大户活动；悠悠挂单排行不等于Steam持仓。各模块更新时间分别标注。
+<!-- unified-system:end -->
+
 # 龙头过程评分 · 每日参考与验证报告
 
 截至2026-12-30；数据689/773件；每日评分651件。
