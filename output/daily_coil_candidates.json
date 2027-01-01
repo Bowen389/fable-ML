@@ -1,8 +1,8 @@
 {
   "version": "daily-coil-v1",
-  "asof": "2026-12-30",
-  "generated_at": "2026-12-31T17:35:43.599701+08:00",
-  "expected_completed_date": "2026-12-30",
+  "asof": "2026-12-31",
+  "generated_at": "2027-01-01T17:59:40.305274+08:00",
+  "expected_completed_date": "2026-12-31",
   "status": "ok",
   "loaded": 773,
   "requested": 775,
@@ -16,7 +16,7 @@
       "error": "[Errno 2] No such file or directory: '/home/runner/work/fable-ML/fable-ML/research_cache/8244171592052627335.json.gz'"
     }
   ],
-  "daily_rows": 704,
+  "daily_rows": 724,
   "market_ok": false,
   "buy_validated": false,
   "production_scoring_modified": false,
@@ -27,126 +27,126 @@
   "lists": {
     "sequence": [
       {
+        "name": "MAC-10 | Amber Fade (Factory New)",
+        "cn": "MAC-10 | 渐变琥珀 (崭新出厂)",
+        "close": 127.5,
+        "sequence": 70.73519934771099,
+        "bear_start": 74.61032824345826,
+        "early_coil": 68.32235961993828,
+        "shape_state": "蓄势后量能激活代理",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "持续放量20.0分；前期参与代理17.2分；缩量洗盘代理16.0分"
+      },
+      {
         "name": "AUG | Navy Murano (Factory New)",
         "cn": "AUG | 穆拉诺之蓝 (崭新出厂)",
         "close": 93.9,
-        "sequence": 60.54217892417254,
-        "bear_start": 63.69016999473081,
-        "early_coil": 54.42610749560111,
+        "sequence": 63.12527999949497,
+        "bear_start": 67.31496686143323,
+        "early_coil": 54.72830197751694,
         "shape_state": "蓄势后量能激活代理",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "持续放量20.0分；缩量洗盘代理15.5分；支撑与空间12.0分"
+        "reasons": "持续放量20.0分；量价台阶10.5分；支撑与空间10.5分"
       },
       {
-        "name": "FAMAS | Commemoration (Factory New)",
-        "cn": "法玛斯 | 纪念碑 (崭新出厂)",
-        "close": 390.49,
-        "sequence": 58.50141954364064,
-        "bear_start": 68.41887290201807,
-        "early_coil": 53.97854408882533,
-        "shape_state": "局部形态，链条未完整",
-        "coverage": 1.0,
-        "penalty": 1.5857294994675197,
-        "reasons": "持续放量15.5分；量价台阶15.0分；前期参与代理12.7分"
-      },
-      {
-        "name": "MP7 | Powercore (Factory New)",
-        "cn": "MP7 | 权力之心 (崭新出厂)",
-        "close": 68.0,
-        "sequence": 58.34504585652478,
-        "bear_start": 57.7961876214887,
-        "early_coil": 53.755685224925585,
-        "shape_state": "蓄势后量能激活代理",
-        "coverage": 1.0,
-        "penalty": 10.0,
-        "reasons": "持续放量18.6分；前期参与代理15.3分；支撑与空间14.3分"
-      },
-      {
-        "name": "★ Sport Gloves | Red Racer (Minimal Wear)",
-        "cn": "运动手套（★） | 赤色追风 (略有磨损)",
-        "close": 1589.5,
-        "sequence": 56.59220731484544,
-        "bear_start": 53.414239728647985,
-        "early_coil": 53.165491523390514,
+        "name": "★ Broken Fang Gloves | Unhinged (Minimal Wear)",
+        "cn": "狂牙手套（★） | 精神错乱 (略有磨损)",
+        "close": 478.0,
+        "sequence": 61.15214400284854,
+        "bear_start": 61.369120497362175,
+        "early_coil": 58.99117298630883,
         "shape_state": "局部形态，链条未完整",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "支撑与空间13.9分；持续放量12.5分；量价台阶12.3分"
+        "reasons": "量价台阶15.0分；支撑与空间11.6分；持续放量11.6分"
       },
       {
-        "name": "P90 | Asiimov (Factory New)",
-        "cn": "P90 | 二西莫夫 (崭新出厂)",
-        "close": 1407.48,
-        "sequence": 53.27826977803991,
-        "bear_start": 39.87730862474912,
-        "early_coil": 64.70319188237762,
-        "shape_state": "蓄势观察代理",
+        "name": "Desert Eagle | Hypnotic (Factory New)",
+        "cn": "沙漠之鹰 | 蛊惑之色 (崭新出厂)",
+        "close": 1127.8,
+        "sequence": 60.996201167775126,
+        "bear_start": 72.69329759445912,
+        "early_coil": 55.21822238814994,
+        "shape_state": "局部形态，链条未完整",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "前期参与代理16.6分；支撑与空间14.1分；缩量洗盘代理12.6分"
+        "reasons": "持续放量17.7分；前期参与代理15.0分；量价台阶14.5分"
+      },
+      {
+        "name": "P250 | Inferno (Factory New)",
+        "cn": "P250 | 炼狱小镇 (崭新出厂)",
+        "close": 73.0,
+        "sequence": 60.980427994260744,
+        "bear_start": 72.95404512689018,
+        "early_coil": 56.132543543935846,
+        "shape_state": "局部形态，链条未完整",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "持续放量18.5分；前期参与代理18.1分；量价台阶12.4分"
       }
     ],
     "early_coil": [
       {
-        "name": "P90 | Asiimov (Factory New)",
-        "cn": "P90 | 二西莫夫 (崭新出厂)",
-        "close": 1407.48,
-        "sequence": 53.27826977803991,
-        "bear_start": 39.87730862474912,
-        "early_coil": 64.70319188237762,
+        "name": "MAC-10 | Amber Fade (Factory New)",
+        "cn": "MAC-10 | 渐变琥珀 (崭新出厂)",
+        "close": 127.5,
+        "sequence": 70.73519934771099,
+        "bear_start": 74.61032824345826,
+        "early_coil": 68.32235961993828,
+        "shape_state": "蓄势后量能激活代理",
+        "coverage": 1.0,
+        "penalty": 0.0,
+        "reasons": "持续放量20.0分；前期参与代理17.2分；缩量洗盘代理16.0分"
+      },
+      {
+        "name": "P250 | Steel Disruption (Factory New)",
+        "cn": "P250 | 钢铁禁锢 (崭新出厂)",
+        "close": 43.9,
+        "sequence": 54.17286772249629,
+        "bear_start": 53.06404756751357,
+        "early_coil": 63.43721472065984,
         "shape_state": "蓄势观察代理",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "前期参与代理16.6分；支撑与空间14.1分；缩量洗盘代理12.6分"
+        "reasons": "前期参与代理15.6分；量价台阶12.0分；支撑与空间12.0分"
       },
       {
-        "name": "PP-Bizon | Seabird (Factory New)",
-        "cn": "PP-野牛 | 海鸟 (崭新出厂)",
-        "close": 39.3,
-        "sequence": 52.69398391690579,
-        "bear_start": 37.89649082039973,
-        "early_coil": 60.42014928901611,
+        "name": "P90 | Asiimov (Factory New)",
+        "cn": "P90 | 二西莫夫 (崭新出厂)",
+        "close": 1404.48,
+        "sequence": 52.122937325256785,
+        "bear_start": 39.48965269220079,
+        "early_coil": 63.11597885700476,
+        "shape_state": "蓄势观察代理",
+        "coverage": 1.0,
+        "penalty": 10.0,
+        "reasons": "前期参与代理16.1分；量价台阶15.0分；支撑与空间13.6分"
+      },
+      {
+        "name": "P2000 | Dispatch (Factory New)",
+        "cn": "P2000 | 绝命密电 (崭新出厂)",
+        "close": 185.0,
+        "sequence": 50.86404956122312,
+        "bear_start": 48.947871400416794,
+        "early_coil": 61.1885891046335,
+        "shape_state": "蓄势观察代理",
+        "coverage": 1.0,
+        "penalty": 5.714285714285716,
+        "reasons": "前期参与代理14.4分；量价台阶12.7分；缩量洗盘代理12.6分"
+      },
+      {
+        "name": "P250 | See Ya Later (Factory New)",
+        "cn": "P250 | 生化短吻鳄 (崭新出厂)",
+        "close": 708.5,
+        "sequence": 54.26917222580305,
+        "bear_start": 51.91260534324212,
+        "early_coil": 59.90682868479894,
         "shape_state": "局部形态，链条未完整",
         "coverage": 1.0,
         "penalty": 0.0,
-        "reasons": "缩量洗盘代理15.4分；量价台阶14.1分；支撑与空间12.3分"
-      },
-      {
-        "name": "★ Specialist Gloves | Crimson Kimono (Minimal Wear)",
-        "cn": "专业手套（★） | 深红和服 (略有磨损)",
-        "close": 15049.5,
-        "sequence": 51.20994551466314,
-        "bear_start": 42.19155998513932,
-        "early_coil": 59.46474987759469,
-        "shape_state": "局部形态，链条未完整",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "前期参与代理16.9分；量价台阶14.1分；支撑与空间12.9分"
-      },
-      {
-        "name": "MP7 | Astrolabe (Factory New)",
-        "cn": "MP7 | 星盘 (崭新出厂)",
-        "close": 44.0,
-        "sequence": 47.91889607131795,
-        "bear_start": 48.60908066519101,
-        "early_coil": 57.266899331301644,
-        "shape_state": "局部形态，链条未完整",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "前期参与代理18.7分；支撑与空间10.5分；量价台阶10.3分"
-      },
-      {
-        "name": "★ Hand Wraps | Constrictor (Minimal Wear)",
-        "cn": "裹手（★） | 蟒蛇 (略有磨损)",
-        "close": 568.5,
-        "sequence": 48.972299376441065,
-        "bear_start": 43.37030119673344,
-        "early_coil": 56.236328860844196,
-        "shape_state": "局部形态，链条未完整",
-        "coverage": 1.0,
-        "penalty": 0.0,
-        "reasons": "量价台阶13.4分；支撑与空间12.7分；前期参与代理12.1分"
+        "reasons": "量价台阶15.0分；支撑与空间14.5分；前期参与代理13.6分"
       }
     ]
   }
